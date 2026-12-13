@@ -1,0 +1,4 @@
+stage,cumulative,P,F,U,slices,candidate_records,solver_errors
+smoke,25,24,0,1,4025,2850,0
+pilot,100,94,3,3,16100,11326,0
+main,2505,2289,106,110,403305,283812,0

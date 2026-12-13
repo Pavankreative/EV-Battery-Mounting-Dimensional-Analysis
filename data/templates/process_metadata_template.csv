@@ -1,0 +1,1 @@
+process_record_id,part_serial,component,operation_id,machine_id,fixture_id,tool_id,supplier_id,site_id,material_id,batch_id,production_utc,shift_id,operator_id,setup_id,tool_life_state,maintenance_state,temperature_C,environment_ref,measurement_instrument_id,calibration_id,datum_simulator_id,drawing_revision,process_revision,sampling_frame_id,selection_ref

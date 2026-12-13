@@ -1,0 +1,24 @@
+{
+  "priority": "Maximise conditional B3 lower bound after shared digital gates",
+  "next_digital_candidate": "E",
+  "round_fallback": "A",
+  "next_gate": "Profile containment, simulator transfer, fastener and support validation before release",
+  "production_selection": "OPEN",
+  "structural_validation": "NOT ESTABLISHED",
+  "footprints": {
+    "head_mm2": {
+      "area_loss": 4.859999999999701,
+      "fraction_loss": 0.035359681070928684,
+      "equal_load_average_ratio": 1.0366558191453001
+    },
+    "seat_mm2": {
+      "area_loss": 4.859999999999616,
+      "fraction_loss": 0.015354700216904216,
+      "equal_load_average_ratio": 1.015594143617287
+    }
+  },
+  "nominal_ligament_mm": {
+    "interior_window": 25.23,
+    "outer_end": 35.230000000000004
+  }
+}

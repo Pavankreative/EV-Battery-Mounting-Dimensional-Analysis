@@ -1,0 +1,8 @@
+{
+  "scenario": "STS-01",
+  "marking": "HYPOTHETICAL / SYNTHETIC / NOT MEASURED / NOT APPROVED FOR PRODUCTION",
+  "order": 80,
+  "geometry_domain": "within DTE-01",
+  "output_pose": "zero-yaw P1 base anchor",
+  "assembly_reliability": null
+}

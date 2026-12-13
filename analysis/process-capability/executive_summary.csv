@@ -1,0 +1,11 @@
+subject,value,basis,evidence_class
+Registered characteristics,216,189 WS-02 records and 27 process/functional measurements and diagnostic measurands.,E6
+Actual production observations,0,Header-only issue templates. No physical process inference.,E9
+Physical B3 pairs,0,No paired metrology or evaluator certificates supplied.,E9
+Qualified MSA readings,0,No fixed-mount or remount observations supplied.,E9
+Service floor (mm),0.2,Minimum radial clearance at every reachable seated pose.,E4
+Production capability,NOT ESTABLISHED,All component/process indices and physical service acceptance held.,E9
+Eligible characteristics,0,"Requires released spec, qualified physical MSA, real data and justified statistical model.",E9
+Candidate A / model lower (mm),0.20461439373524587,Conditional geometric bound. Candidate A is a design proposal.,E6
+Model headroom (mm),0.004614393735245859,Subtract service floor only. Measurement uncertainty allocation still open.,E6
+Framework verification,VERIFIED,"Independent tests, workbook reconciliation and source checks. See verification.json.",E6

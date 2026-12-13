@@ -1,0 +1,9 @@
+id,method_A_mm,method_B_mm,method_C_mm,source,evidence_class
+GAP-RL,2.000000,2.000000,2.000000,source/Operator_statement.txt,OPERATOR REPORTED
+GAP-RR,2.000000,2.000000,2.000000,source/Operator_statement.txt,OPERATOR REPORTED
+GAP-FL,2.000000,2.000000,2.000000,source/Operator_statement.txt,OPERATOR REPORTED
+GAP-FR,2.000000,2.000000,2.000000,source/Operator_statement.txt,OPERATOR REPORTED
+FLUSH-RL,0.000000,0.000000,0.000000,source/Operator_statement.txt,OPERATOR REPORTED
+FLUSH-RR,0.000000,0.000000,0.000000,source/Operator_statement.txt,OPERATOR REPORTED
+FLUSH-FL,0.000000,0.000000,0.000000,source/Operator_statement.txt,OPERATOR REPORTED
+FLUSH-FR,0.000000,0.000000,0.000000,source/Operator_statement.txt,OPERATOR REPORTED

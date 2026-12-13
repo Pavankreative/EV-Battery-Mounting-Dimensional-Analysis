@@ -1,0 +1,10 @@
+code,classification,availability,use
+E1,Actual measured production data,No production observations supplied,"Can supply method or requirement within its scope. Physical production results require E1, approved limits, MSA and study qualification."
+E2,Qualified laboratory measurement,No qualified laboratory observations supplied,"Can supply method or requirement within its scope. Physical production results require E1, approved limits, MSA and study qualification."
+E3,Published or manufacturer-supplied specification,Published methodological references available,"Can supply method or requirement within its scope. Physical production results require E1, approved limits, MSA and study qualification."
+E4,Engineering drawing requirement,Technical project requirements available; production drawing authority open,"Can supply method or requirement within its scope. Physical production results require E1, approved limits, MSA and study qualification."
+E5,Synthetic STS-01 model data,Archived STS-01 only,"Can supply method or requirement within its scope. Physical production results require E1, approved limits, MSA and study qualification."
+E6,Analytical calculation,Source and framework calculations,"Can supply method or requirement within its scope. Physical production results require E1, approved limits, MSA and study qualification."
+E7,Assumption,Model/design assumptions only,"Can supply method or requirement within its scope. Physical production results require E1, approved limits, MSA and study qualification."
+E8,Proposed future measurement,Prospective plans; no observations,"Can supply method or requirement within its scope. Physical production results require E1, approved limits, MSA and study qualification."
+E9,Unresolved evidence,Open,"Can supply method or requirement within its scope. Physical production results require E1, approved limits, MSA and study qualification."

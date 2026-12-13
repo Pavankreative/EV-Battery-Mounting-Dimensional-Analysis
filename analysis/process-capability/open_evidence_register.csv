@@ -1,0 +1,14 @@
+id,evidence_gap,required_closure,proposed_owner,status,evidence_class
+O01,"Physical pin projection, nose lead-in, aperture entry relief, usable depths and axial ends.","Approve working barrel/wall extents before final restricted-feature controls, then qualify entry geometry for path verification.",WS-09 design review,OPEN / inherited disposition: OPEN,E9
+O02,"Seat and underside target footprints, local high spots and effective contact reduction.","Identify actual bearing material, target extent, basic location, contact fixture and effective resultant on both parts.",WS-09 design review,OPEN / inherited disposition: OPEN,E9
+O03,"Crossmember count, join type, attachment extent and entry/underside envelope.",Approve attachment and sweep boundaries in CAD. Identify any newly exposed obstruction.,WS-09 design review,OPEN / inherited disposition: OPEN,E9
+O04,"Usable tray upper land, edge breaks, probe tip and access.","Define usable tray lands, edge breaks, probe tip/access and correlation between scan and contact methods.",WS-09 design review,OPEN / inherited disposition: OPEN,E9
+O05,"Receiver-axis realization, bolt/thread guiding assumption and clamp/head or washer bearing footprint.","Approve receiver/bolt specification, mandrel fit, actual projection/stand-off and bearing envelope.",WS-09 design review,OPEN / inherited disposition: OPEN,E9
+O06,"Formal cradle and tray datums, feature association and reference transfer between inspection setups.","Approve contact association, simulator drawing note/notation, physical witness transfer and repeatability against the licensed ASME standard.",WS-09 design review,OPEN / inherited disposition: OPEN,E9
+O07,"Production sequence, common setups, form resolution and metrology uncertainty.",Qualify measurement uncertainty before pass/fail decisions. Establish process evidence for statistical work.,WS-09 design review,OPEN / inherited disposition: OPEN,E9
+W10-01,Authority and released scalar specifications,"Approve track/edition, characteristic, tolerance zone and inspection operator.",Design authority,OPEN,E9
+W10-02,Actual process genealogy,"Identify machines, suppliers, batches, fixtures, operators and service pairing policy.",Plant quality,OPEN,E9
+W10-03,Qualified physical metrology,"Supply certificates, remount/mandrel study, probe convergence and task-specific U.",Metrology,OPEN,E9
+W10-04,Production sample and stability,Supply ordered representative physical observations and rational groups with signed precision targets.,Process quality,OPEN,E9
+W10-05,Physical validation of service envelope,"Verify continuum domain, depth/contact physics and near-limit coverage using independent physical reference.",Test and validation,OPEN,E9
+W10-06,Manufacturing readiness and release,"Review supplier, PFMEA, control plan and service readiness with design authority.",Program quality,OPEN,E9

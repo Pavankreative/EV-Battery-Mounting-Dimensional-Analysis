@@ -1,0 +1,13 @@
+id,release_subject,evidence_required,proposed_responsibility,status,consequence,evidence_class
+R01,Drawing and standard lock,"Signed drawing revision, tolerances, contract standard/edition, rules and invocations.",Design authority,OPEN,Block supplier acceptance specification.,E9
+R02,Datum simulators,A|B|C and D|E|F physical fixtures with qualified repeatability and transfer envelope.,Dimensional/metrology,OPEN,Registration and Ø0.062 study transfer unqualified.,E9
+R03,Flow and tooling,"Actual routing, machine, tool, special setup, part family and site records.",Manufacturing engineering,OPEN,Cannot define homogeneous production population.,E9
+R04,Control plan and PFMEA,"Signed high-risk operations, action owner, prevention, detection and reaction.",Cross-functional quality,OPEN,No approved production controls.,E9
+R05,Inspection plan,"Probe, mandrel, depth, envelope association, qualification, station coordinates and clamp state.",Metrology,OPEN,Inspection system unapproved.,E9
+R06,MSA and uncertainty,"Bias, crossed remount, variation components, sensitivity and uncertainty coverage.",Quality laboratory,OPEN,Block index and service decisions.,E9
+R07,Supplier approval,"Actual route/lot certificates, incoming traceability and stable supplier studies.",Supplier quality,OPEN,No supplier capability evidence.,E9
+R08,Initial study,"Qualified observations, rational subgroups, stable charts and distribution review.",Process quality,OPEN,Process indices unavailable.,E9
+R09,B3 acceptance,Physical challenge data; qualified all-pose evaluator and independent witness and uncertainty evidence.,Validation engineering,OPEN,Assembly clearance capability unavailable.,E9
+R10,Monitoring and reaction,"Frozen Phase II limits, change alarms, escalation, hold scope, approved restart.",Plant quality,OPEN,No production monitoring authority.,E9
+R11,Containment and traceability,"Quarantine by serial, lot, last known good check and pair; controlled disposition.",Quality and logistics,OPEN,Cannot release or exchange affected parts.,E9
+R12,Change control,"Drawing/recipe revisions, PFMEA update, MSA and requalification triggers; D pair service rule.",Design and service authority,OPEN,Release remains open for every alternative.,E9

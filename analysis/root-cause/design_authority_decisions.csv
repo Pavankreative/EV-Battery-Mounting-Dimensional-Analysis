@@ -1,0 +1,11 @@
+id,finding,action_or_required_evidence,owner_role,status
+DA01,Balanced A is the interchangeable starting candidate,"Approve or decline Ø0.062 cradle and tray intercept-zone candidates, conditional on every other budget term.",Design and manufacturing,OPEN
+DA02,B and C2 are feasible asymmetric study alternatives,"Select by independent process evidence and service interchangeability, retaining whole pattern scope.",Design and manufacturing,OPEN
+DA03,Reject C as a universal DTE allocation,Strict reachable counterexample at 0.185126 mm; original receiver allowance plus proposed tray tightening is insufficient.,Dimensional engineering,Technical finding verified; drawing decision OPEN
+DA04,D requires explicit matching and replacement controls,"Approve a ≤0.063 mm paired radial contrast condition, per-part extents and transfer qualification. Repair/replacement must meet same pair condition.","Design, service and quality",OPEN
+DA05,Establish standard and document authority,"Get signed PO, quality agreement, released drawing/PMI, referenced editions, amendments, units, general tolerances and precedence. Resolve WS03 S01–S06.",Design authority and customer,OPEN
+DA06,Qualify datum model and 0.007 mm bridge,"Release finite pads, P1/P2 working intervals, simulators, permitted shift, stability and quantified mapping to model inputs. Study allowance is not an uncertainty estimate.",Metrology and design,OPEN
+DA07,Confirm actual thread and shank guidance,"Establish class, engagement, mandrel equivalence, stand-off and worst bolt eccentricity/angle over actual working thickness.",Fastener design and metrology,OPEN
+DA08,Retain Ø9 mm nominal bore for current study,"Enlargement requires flange ligament, edge distance, washer/head footprint, contact pressure, preload/load path, fatigue, corrosion and manufacturing assessment.",Structural and product design,OPEN for separate change
+DA09,Approve measurement method and risk rule,"Obtain task-specific covariance, physical validation, three-state decision, acceptable risk and MSA results before product acceptance.",Quality authority,OPEN
+DA10,Preserve original 110 open cases,Proposals are synthetic redesign cases. Obtain additional continuous bounds or strictly reachable violating poses on unchanged physical vectors for any baseline reclassification.,Dimensional engineering,Baseline retained

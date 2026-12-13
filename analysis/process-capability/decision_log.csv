@@ -1,0 +1,8 @@
+id,disposition,basis,owner_or_gate,evidence_class
+D01,Keep the 0.20 mm all-reachable-seated-pose service requirement.,WS-09 B3 F2 technical record.,Design authority must release the physical operator.,E4
+D02,Carry Ø0.062 / Ø0.062 as candidate A; hold all production limits.,"Independent position zones, finite modeled headroom.",Drawing authority and supplier reviews pending.,E6
+D03,Do not identify a factory root cause from a synthetic sensitivity.,STS-01 flags local X contrast; several tooling and measurement mechanisms can generate it.,Collect signed paired data and crossed fixtures.,E6
+D04,"Keep component, contrast, population minimum and service decision separate.","Different frames, units of observation, population and logical quantifier.",Approve estimands before pilot.,E6
+D05,"Withhold all production indices, yield, costs, R&R and supplier ratings.",No measured production or qualified laboratory data supplied.,Physical evidence required.,E9
+D06,Retain two standard tracks; lock one by contract before evaluation/release.,"Physical simulator, material modifiers, restraint and association unresolved.",Design and metrology decision.,E8
+D07,"Authorize measurement planning, pilot design and source preservation.",Synthetic mechanism supports investigation of signed B3 offset.,"No process recentering, scrap, or permanent retooling authorized by this evidence.",E8

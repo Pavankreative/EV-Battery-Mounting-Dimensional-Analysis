@@ -1,0 +1,31 @@
+{
+  "study_id": null,
+  "approver": null,
+  "scope_revision": null,
+  "population": null,
+  "signed_authority_ref": null,
+  "status": "DRAFT",
+  "source_class": null,
+  "inputs": {
+    "MSA_collection_template.csv": null,
+    "paired_B3_measurement_template.csv": null,
+    "process_metadata_template.csv": null,
+    "production_measurement_template.csv": null
+  },
+  "evidence_files": {},
+  "raw_sources": {},
+  "systems": {},
+  "specifications": {},
+  "analysis": {},
+  "msa_design": {},
+  "pair_qualification": {},
+  "pair_population": {},
+  "physical_evaluator_qualified": false,
+  "service_decision_authorized": false,
+  "sampling_approved": false,
+  "stability_reviewed": false,
+  "distribution_reviewed": false,
+  "outliers_investigated": false,
+  "uncertainty_reviewed": false,
+  "metadata_reviewed": false
+}

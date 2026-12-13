@@ -1,0 +1,1 @@
+observation_id,characteristic_id,part_serial,component,frame_id,process_record_id,subgroup_id,sequence,measurement_utc,value,unit,resolution,expanded_U,coverage_factor,instrument_id,calibration_id,msa_id,raw_record_ref,evidence_class

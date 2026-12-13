@@ -1,0 +1,106 @@
+table,field,capture_rule,evidence_class
+production_measurement_template.csv,observation_id,Immutable observation key; one production reading per serial and characteristic.,E8
+production_measurement_template.csv,characteristic_id,Exact characteristic-register ID.,E8
+production_measurement_template.csv,part_serial,Unique physical part at this operation.,E8
+production_measurement_template.csv,component,Retain actual component from the controlled measurement or process record.,E8
+production_measurement_template.csv,frame_id,Approved reference frame/realization and revision.,E8
+production_measurement_template.csv,process_record_id,Foreign key to production operation and genealogy.,E8
+production_measurement_template.csv,subgroup_id,Consecutive independent units from one short homogeneous run.,E8
+production_measurement_template.csv,sequence,Unique integer in production time order for this characteristic.,E8
+production_measurement_template.csv,measurement_utc,Retain actual measurement utc from the controlled measurement or process record.,E8
+production_measurement_template.csv,value,Retain actual value from the controlled measurement or process record.,E8
+production_measurement_template.csv,unit,Must match registered measurand. No silent conversions.,E8
+production_measurement_template.csv,resolution,Instrument step in observation units.,E8
+production_measurement_template.csv,expanded_U,Task-specific expanded uncertainty in the measurand unit.,E8
+production_measurement_template.csv,coverage_factor,Dimensionless k for expanded uncertainty.,E8
+production_measurement_template.csv,instrument_id,Capture exact instrument id and preserve across joins.,E8
+production_measurement_template.csv,calibration_id,Capture exact calibration id and preserve across joins.,E8
+production_measurement_template.csv,msa_id,Capture exact msa id and preserve across joins.,E8
+production_measurement_template.csv,raw_record_ref,Relative path to unedited source file pinned by the approval manifest.,E8
+production_measurement_template.csv,evidence_class,"E1 production, E2 qualified laboratory only within MSA. E5 cannot enter production.",E8
+paired_B3_measurement_template.csv,pair_id,Capture exact pair id and preserve across joins.,E8
+paired_B3_measurement_template.csv,cradle_serial,Capture exact cradle serial and preserve across joins.,E8
+paired_B3_measurement_template.csv,tray_serial,Capture exact tray serial and preserve across joins.,E8
+paired_B3_measurement_template.csv,hardware_serial,Capture exact hardware serial and preserve across joins.,E8
+paired_B3_measurement_template.csv,cradle_process_id,Capture exact cradle process id and preserve across joins.,E8
+paired_B3_measurement_template.csv,tray_process_id,Capture exact tray process id and preserve across joins.,E8
+paired_B3_measurement_template.csv,hardware_process_id,Capture exact hardware process id and preserve across joins.,E8
+paired_B3_measurement_template.csv,assembly_process_id,Capture exact assembly process id and preserve across joins.,E8
+paired_B3_measurement_template.csv,cradle_x_obs,Observation must reference D-CR-REC-3-X on this physical component.,E8
+paired_B3_measurement_template.csv,cradle_y_obs,Observation must reference D-CR-REC-3-Y on this physical component.,E8
+paired_B3_measurement_template.csv,cradle_sx_obs,Observation must reference D-CR-REC-3-SX on this physical component.,E8
+paired_B3_measurement_template.csv,cradle_sy_obs,Observation must reference D-CR-REC-3-SY on this physical component.,E8
+paired_B3_measurement_template.csv,tray_x_obs,Observation must reference D-TR-BORE-3-X on this physical component.,E8
+paired_B3_measurement_template.csv,tray_y_obs,Observation must reference D-TR-BORE-3-Y on this physical component.,E8
+paired_B3_measurement_template.csv,tray_sx_obs,Observation must reference D-TR-BORE-3-SX on this physical component.,E8
+paired_B3_measurement_template.csv,tray_sy_obs,Observation must reference D-TR-BORE-3-SY on this physical component.,E8
+paired_B3_measurement_template.csv,bore_size_obs,Observation must reference D-TR-BORE-3-DIA on this physical component.,E8
+paired_B3_measurement_template.csv,bore_form_obs,Observation must reference D-TR-BORE-3-FORM on this physical component.,E8
+paired_B3_measurement_template.csv,depth_obs,Observation must reference D-TR-FLG-F-T on this physical component.,E8
+paired_B3_measurement_template.csv,shank_obs,Observation must reference D-BL-ENV-3-DIA on this physical component.,E8
+paired_B3_measurement_template.csv,eccentricity_obs,Observation must reference D-BL-THR-3-ECC on this physical component.,E8
+paired_B3_measurement_template.csv,locator_record_ref,Immutable linked evidence for locator record. Bind file to study manifest.,E8
+paired_B3_measurement_template.csv,seat_record_ref,Immutable linked evidence for seat record. Bind file to study manifest.,E8
+paired_B3_measurement_template.csv,transfer_record_ref,"Pair-bound rigid 4×4 frame transforms, local axial references and common section in mm.",E8
+paired_B3_measurement_template.csv,contour_record_ref,Immutable linked evidence for contour record. Bind file to study manifest.,E8
+paired_B3_measurement_template.csv,reachable_set_ref,Evidence for nonempty all-reachable seated domain or recorded seating failure.,E8
+paired_B3_measurement_template.csv,evaluator_validation_ref,Immutable linked evidence for evaluator validation. Bind file to study manifest.,E8
+paired_B3_measurement_template.csv,certificate_ref,"Bound certificate bound to pair, domain, sections, units, numerical enclosure and version.",E8
+paired_B3_measurement_template.csv,witness_ref,Raw evidence of a feasible adverse pose for an upper bound.,E8
+paired_B3_measurement_template.csv,service_rule_id,Capture exact service rule id and preserve across joins.,E8
+paired_B3_measurement_template.csv,lower_mm,Certified global numerical lower bound in mm; no centered substitution.,E8
+paired_B3_measurement_template.csv,witness_upper_mm,Outward-bounded clearance at a verified reachable witness in mm.,E8
+paired_B3_measurement_template.csv,expanded_U_mm,Retain actual expanded U mm from the controlled measurement or process record.,E8
+paired_B3_measurement_template.csv,coverage_factor,Dimensionless k for expanded uncertainty.,E8
+paired_B3_measurement_template.csv,pose_domain,Retain actual pose domain from the controlled measurement or process record.,E8
+paired_B3_measurement_template.csv,seating_state,Retain actual seating state from the controlled measurement or process record.,E8
+paired_B3_measurement_template.csv,global_certified,Retain actual global certified from the controlled measurement or process record.,E8
+paired_B3_measurement_template.csv,witness_reachable,Retain actual witness reachable from the controlled measurement or process record.,E8
+paired_B3_measurement_template.csv,evidence_class,"E1 production, E2 qualified laboratory only within MSA. E5 cannot enter production.",E8
+MSA_collection_template.csv,reading_id,Capture exact reading id and preserve across joins.,E8
+MSA_collection_template.csv,study_id,Capture exact study id and preserve across joins.,E8
+MSA_collection_template.csv,characteristic_id,Exact characteristic-register ID.,E8
+MSA_collection_template.csv,part_serial,Unique physical part at this operation.,E8
+MSA_collection_template.csv,paired_serial,Capture exact paired serial and preserve across joins.,E8
+MSA_collection_template.csv,operator_id,Capture exact operator id and preserve across joins.,E8
+MSA_collection_template.csv,setup_id,Capture exact setup id and preserve across joins.,E8
+MSA_collection_template.csv,fixture_id,Capture exact fixture id and preserve across joins.,E8
+MSA_collection_template.csv,remount_id,Capture exact remount id and preserve across joins.,E8
+MSA_collection_template.csv,repeat_id,"Same mounting, new read. Remount identity is recorded separately.",E8
+MSA_collection_template.csv,mandrel_id,Capture exact mandrel id and preserve across joins.,E8
+MSA_collection_template.csv,orientation_id,Capture exact orientation id and preserve across joins.,E8
+MSA_collection_template.csv,timestamp_utc,Retain actual timestamp utc from the controlled measurement or process record.,E8
+MSA_collection_template.csv,instrument_id,Capture exact instrument id and preserve across joins.,E8
+MSA_collection_template.csv,calibration_id,Capture exact calibration id and preserve across joins.,E8
+MSA_collection_template.csv,resolution,Instrument step in observation units.,E8
+MSA_collection_template.csv,unit,Must match registered measurand. No silent conversions.,E8
+MSA_collection_template.csv,value,Retain actual value from the controlled measurement or process record.,E8
+MSA_collection_template.csv,reference_value,Optional traceable reference value in characteristic units for bias.,E8
+MSA_collection_template.csv,raw_record_ref,Relative path to unedited source file pinned by the approval manifest.,E8
+MSA_collection_template.csv,evidence_class,"E1 production, E2 qualified laboratory only within MSA. E5 cannot enter production.",E8
+process_metadata_template.csv,process_record_id,Foreign key to production operation and genealogy.,E8
+process_metadata_template.csv,part_serial,Unique physical part at this operation.,E8
+process_metadata_template.csv,component,Retain actual component from the controlled measurement or process record.,E8
+process_metadata_template.csv,operation_id,Capture exact operation id and preserve across joins.,E8
+process_metadata_template.csv,machine_id,Capture exact machine id and preserve across joins.,E8
+process_metadata_template.csv,fixture_id,Capture exact fixture id and preserve across joins.,E8
+process_metadata_template.csv,tool_id,Capture exact tool id and preserve across joins.,E8
+process_metadata_template.csv,supplier_id,Capture exact supplier id and preserve across joins.,E8
+process_metadata_template.csv,site_id,Capture exact site id and preserve across joins.,E8
+process_metadata_template.csv,material_id,Capture exact material id and preserve across joins.,E8
+process_metadata_template.csv,batch_id,Capture exact batch id and preserve across joins.,E8
+process_metadata_template.csv,production_utc,Retain actual production utc from the controlled measurement or process record.,E8
+process_metadata_template.csv,shift_id,Capture exact shift id and preserve across joins.,E8
+process_metadata_template.csv,operator_id,Capture exact operator id and preserve across joins.,E8
+process_metadata_template.csv,setup_id,Capture exact setup id and preserve across joins.,E8
+process_metadata_template.csv,tool_life_state,Retain actual tool life state from the controlled measurement or process record.,E8
+process_metadata_template.csv,maintenance_state,Retain actual maintenance state from the controlled measurement or process record.,E8
+process_metadata_template.csv,temperature_C,Retain actual temperature C from the controlled measurement or process record.,E8
+process_metadata_template.csv,environment_ref,Immutable linked evidence for environment. Bind file to study manifest.,E8
+process_metadata_template.csv,measurement_instrument_id,Capture exact measurement instrument id and preserve across joins.,E8
+process_metadata_template.csv,calibration_id,Capture exact calibration id and preserve across joins.,E8
+process_metadata_template.csv,datum_simulator_id,Physical simulator serial/revision with realized contact and restraint.,E8
+process_metadata_template.csv,drawing_revision,Retain actual drawing revision from the controlled measurement or process record.,E8
+process_metadata_template.csv,process_revision,Retain actual process revision from the controlled measurement or process record.,E8
+process_metadata_template.csv,sampling_frame_id,Capture exact sampling frame id and preserve across joins.,E8
+process_metadata_template.csv,selection_ref,"Sampling-frame selection evidence, including missing items.",E8

@@ -1,0 +1,145 @@
+{
+  "budget": {
+    "available": 0.08201448915167618,
+    "guide_motion": 0.19309978745722775,
+    "P1_radius": 0.11500243139143881,
+    "P2_strip": 0.11762434900242608,
+    "receiver_depth": 0.008556687188242382,
+    "bore_depth": 0.0034110831124439067,
+    "registration_height": 6.16686491491812e-05,
+    "tilt_block": 0.0007325755142861573,
+    "hardware": 0.0021213203435596433,
+    "bore_size": 0.008000000000000004,
+    "bore_form": 0.002,
+    "shank_projection": 2.378583410234115e-06,
+    "clock_C": 0.004200046401581781,
+    "clock_T": 0.004200046401581781,
+    "kmax": 1.0000005663293834,
+    "bore_radius": 4.489999999999997,
+    "Hmax": 8.040000000000001,
+    "active_tiles": 12758,
+    "yaw_bands": 256,
+    "lateral_slabs": 96,
+    "FLOAT_GUARD": 1e-08
+  },
+  "options": [
+    {
+      "option": "A",
+      "label": "Balanced independent",
+      "receiver_radius_mm": 0.031,
+      "tray_radius_mm": 0.031,
+      "receiver_zone_diam_mm": 0.062,
+      "tray_zone_diam_mm": 0.062,
+      "matched_vector_max_mm": null,
+      "location_consumption_mm": 0.062,
+      "clock_allowance_mm": 0.008400092803163561,
+      "bridge_allowance_mm": 0.007,
+      "reserve_policy_mm": 0.003330719817425631,
+      "location_pool_mm": 0.06328367653108698,
+      "uniform_lower_mm": 0.20461439373524587,
+      "uniform_proof": "CERTIFIED"
+    },
+    {
+      "option": "B",
+      "label": "Receiver tighter",
+      "receiver_radius_mm": 0.021,
+      "tray_radius_mm": 0.042,
+      "receiver_zone_diam_mm": 0.042,
+      "tray_zone_diam_mm": 0.084,
+      "matched_vector_max_mm": null,
+      "location_consumption_mm": 0.063,
+      "clock_allowance_mm": 0.008400092803163561,
+      "bridge_allowance_mm": 0.007,
+      "reserve_policy_mm": 0.003330719817425631,
+      "location_pool_mm": 0.06328367653108698,
+      "uniform_lower_mm": 0.20361439430157494,
+      "uniform_proof": "CERTIFIED"
+    },
+    {
+      "option": "C",
+      "label": "Legacy receiver retained",
+      "receiver_radius_mm": 0.1351332675546625,
+      "tray_radius_mm": 0.021,
+      "receiver_zone_diam_mm": 0.270266535109325,
+      "tray_zone_diam_mm": 0.042,
+      "matched_vector_max_mm": null,
+      "location_consumption_mm": 0.1561332675546625,
+      "clock_allowance_mm": 0.008400092803163561,
+      "bridge_allowance_mm": 0.007,
+      "reserve_policy_mm": 0.003330719817425631,
+      "location_pool_mm": 0.06328367653108698,
+      "uniform_lower_mm": 0.11048117949098854,
+      "uniform_proof": "UNPROVEN"
+    },
+    {
+      "option": "C2",
+      "label": "Tray tighter, receiver rebalanced",
+      "receiver_radius_mm": 0.042,
+      "tray_radius_mm": 0.021,
+      "receiver_zone_diam_mm": 0.084,
+      "tray_zone_diam_mm": 0.042,
+      "matched_vector_max_mm": null,
+      "location_consumption_mm": 0.063,
+      "clock_allowance_mm": 0.008400092803163561,
+      "bridge_allowance_mm": 0.007,
+      "reserve_policy_mm": 0.003330719817425631,
+      "location_pool_mm": 0.06328367653108698,
+      "uniform_lower_mm": 0.20361439430157494,
+      "uniform_proof": "CERTIFIED"
+    },
+    {
+      "option": "D",
+      "label": "Serialized relative-location control",
+      "receiver_radius_mm": 0.1351332675546625,
+      "tray_radius_mm": 0.1351332675546625,
+      "receiver_zone_diam_mm": 0.270266535109325,
+      "tray_zone_diam_mm": 0.270266535109325,
+      "matched_vector_max_mm": 0.063,
+      "location_consumption_mm": 0.063111656,
+      "clock_allowance_mm": 0.008400092803163561,
+      "bridge_allowance_mm": 0.007,
+      "reserve_policy_mm": 0.003330719817425631,
+      "location_pool_mm": 0.06328367653108698,
+      "uniform_lower_mm": 0.20350273836480898,
+      "uniform_proof": "CERTIFIED"
+    }
+  ],
+  "skill_checks": {
+    "nominal_screen": {
+      "case": "fixed_fastener",
+      "available_diametral_clearance": 0.5999999999999996,
+      "hole_position_tolerance_consumed": 0.0,
+      "fastener_position_tolerance_consumed": 0.0,
+      "projected_tilt_diametral_consumption": 0.0,
+      "total_consumed": 0.0,
+      "remaining_margin": 0.5999999999999996,
+      "passes_budget_check": true,
+      "model_note": "MMC diametral budget; confirm the actual assembly/locator architecture and position-zone conventions."
+    },
+    "signed_legacy_X": {
+      "method": "arithmetic_worst_case",
+      "lower": -0.27,
+      "upper": 0.27,
+      "nominal": 0.0,
+      "contributions": [
+        {
+          "name": "Receiver",
+          "lower_contribution": -0.135,
+          "upper_contribution": 0.135
+        },
+        {
+          "name": "Bore",
+          "lower_contribution": -0.135,
+          "upper_contribution": 0.135
+        }
+      ]
+    },
+    "projected_bore_slope": {
+      "base_zone_diameter": 0.0,
+      "projected_length": 8.04,
+      "angular_tilt_deg": 0.02430853907772959,
+      "radial_tilt_drift": 0.0034110831124439054,
+      "effective_diameter_envelope": 0.006822166224887811
+    }
+  }
+}

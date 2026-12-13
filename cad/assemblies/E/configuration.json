@@ -1,0 +1,191 @@
+{
+  "revision": "0.1",
+  "applies_to": [
+    "E"
+  ],
+  "assembly": "WS13_E_Assembly.step",
+  "length_unit": "mm",
+  "frame": "G",
+  "step_schema": "AP242DIS",
+  "base_parameters_sha256": "efb78d7e9db8edd079bf0fb1d462b8a4ba4a0ceaaf9241da6a4583558fbd8ee3",
+  "tray_feature": "TR-BORE-3",
+  "receiver": "CR-REC-3",
+  "tray_local_xy": [
+    310.0,
+    55.0
+  ],
+  "global_xy": [
+    160.0,
+    0.0
+  ],
+  "receiver_proxy_diameter": 9.0,
+  "width": 9.0,
+  "overall": 9.54,
+  "end_centres_half_pitch": 0.27,
+  "direction": [
+    1,
+    0,
+    0
+  ],
+  "depth": 8.0,
+  "positions": {
+    "ASM": [
+      0,
+      0,
+      0
+    ],
+    "C-FR": [
+      -150.0,
+      -55.0,
+      0.0
+    ],
+    "C-XM": [
+      -150.0,
+      -55.0,
+      0.0
+    ],
+    "C-RL": [
+      0,
+      138.0,
+      0.0
+    ],
+    "C-RR": [
+      0,
+      -138.0,
+      0.0
+    ],
+    "C-XM-R": [
+      -160.0,
+      0,
+      0.0
+    ],
+    "C-XM-F": [
+      160.0,
+      0,
+      0.0
+    ],
+    "C-P1": [
+      -150.0,
+      -55.0,
+      0.0
+    ],
+    "C-P2": [
+      150.0,
+      -55.0,
+      0.0
+    ],
+    "T-TR": [
+      -150.0,
+      -55.0,
+      0.0
+    ],
+    "B-1": [
+      -160.0,
+      -90.0,
+      0.0
+    ],
+    "B-2": [
+      -160.0,
+      90.0,
+      0.0
+    ],
+    "B-3": [
+      160.0,
+      0.0,
+      0.0
+    ]
+  },
+  "local_offsets": {
+    "ASM": [
+      0,
+      0,
+      0
+    ],
+    "C-FR": [
+      -150.0,
+      -55.0,
+      0.0
+    ],
+    "C-XM": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "C-RL": [
+      150.0,
+      193.0,
+      0.0
+    ],
+    "C-RR": [
+      150.0,
+      -83.0,
+      0.0
+    ],
+    "C-XM-R": [
+      -10.0,
+      55.0,
+      0.0
+    ],
+    "C-XM-F": [
+      310.0,
+      55.0,
+      0.0
+    ],
+    "C-P1": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "C-P2": [
+      300.0,
+      0.0,
+      0.0
+    ],
+    "T-TR": [
+      -150.0,
+      -55.0,
+      0.0
+    ],
+    "B-1": [
+      -160.0,
+      -90.0,
+      0.0
+    ],
+    "B-2": [
+      -160.0,
+      90.0,
+      0.0
+    ],
+    "B-3": [
+      160.0,
+      0.0,
+      0.0
+    ]
+  },
+  "native_volumes_mm3": {
+    "C-RL": 120960.0,
+    "C-RR": 120960.0,
+    "C-XM-R": 140397.30964914872,
+    "C-XM-F": 139894.65482457436,
+    "C-P1": 785.3981633974482,
+    "C-P2": 785.3981633974482,
+    "T-TR": 354576.82077163743,
+    "B-1": 1206.3715789784806,
+    "B-2": 1206.3715789784806,
+    "B-3": 1206.3715789784806
+  },
+  "exports": {
+    "WS13_E_Assembly.step": "6e2da01ecb299da94a2cc7d886f6aeb6dd647f37345d5b46f5fe4ebfe9c4351a",
+    "WS13_E_Assembly.stl": "618a5728c272357028d2a7036de68d2b1b5b8e5a67a01cb91d5d4c1f2aba538d",
+    "components/B-1.step": "2d1065d2a87607aad1019523af028aaf32e586427043de3700fa004a7fb0d243",
+    "components/B-2.step": "df81224accbb65f58bc00bb95792c18e1ab99dbcb93e953f7b91dc266a8bc1fc",
+    "components/B-3.step": "e6ff62586d3d43cc066ffe4189badd8654d11f8c762aaeeca582079d0b4045b5",
+    "components/C-P1.step": "2f9214d8d548c16ca37a1df21fe27e56776c56ba6cc97be7a4cce54abd85f2d9",
+    "components/C-P2.step": "a9bdcdf0cf2851dc8de2b52bd14b93a1ba60d32555bcd095a370fc4cf7b4b0e6",
+    "components/C-RL.step": "7786dbead3352b7f1c27d1c23a384d3c244844716e262521e4de3c665e57be82",
+    "components/C-RR.step": "192118fd4ef40817129d85242ce16abf3f7f61eca8e6f61d94e023a68cd2737f",
+    "components/C-XM-F.step": "0486d907adaf7077cba5f01184f010b0dd7a4a4f0ef310e63f37558ced29433b",
+    "components/C-XM-R.step": "7f0051cdd7a45dda4cd1925c406d2004a4f9ac67d2f34eccf1cd343e62ce7529",
+    "components/T-TR.step": "d3b272f544854ee4b0d0281b7f157331f8070c170104c4dc83ac5dd1102a86e4"
+  }
+}
