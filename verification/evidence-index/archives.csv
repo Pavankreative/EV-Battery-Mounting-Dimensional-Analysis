@@ -1,0 +1,13 @@
+key,original_or_parent,bytes,sha256,entries,manifest_entries,location
+10,WS10_Reproducibility.zip,143378196,091bcd1bd6ede7ce54d3625e5c8552914022f718672f6e6fb42dc7e9c05baaae,66,65,External root
+09,10!/baseline/WS09_Reproducibility.zip,141782944,f539d8f75ae8013bbcb4ee1a58af10f39b7678d18c605a1ec1769efacf6454d6,60,59,Nested in 10
+08,09!/inputs/WS08_Reproducibility.zip,126327002,581ebd66531b686d4c4d1b804921c508aa950e7c86c83f74eace7a9956114101,32,31,Nested in 09
+07,08!/WS07_Reproducibility.zip,37065801,4cdf706215895d84c257b8738af10030d5fa6bba740ca102c326c0c47344f89e,26,25,Nested in 08
+06,07!/WS06_Reproducibility.zip,631552,7003bf8e626fac08fdc094b79d3dcaa0ea657c1188f257567f1388a70770628a,23,22,Nested in 07
+TK,09!/inputs/gd-t-metrology-scientist.zip,34683,6b3ca4b069968a8e849a25cab896c5f2b37b55aff0b84be736e7e6e58c7a2fd0,8,0,Nested in 09
+05,10!/baseline/early/WS05_Reproducibility.zip,125874,2ada72d8b8a0d16fdd1e7c4745236c5f0ca2e4a5eb961195c91a6339b35ef3b4,8,0,Nested in 10
+11,WS11_Reproducibility.zip,897463,2add0cdfef2d455f3af361ffcc3771bb9bfd1a6211cd3b9e009eeee6008dd9b2,95,94,evidence/WS11_Reproducibility.zip
+12,WS12_Final_Closure_Archive.zip,1253501,2573d407efc91fad7eb5a847895de568681eb190ea200c25d6d6cb09e42d109a,27,26,evidence/WS12_Final_Closure_Archive.zip
+12R,12!/source/WS12_Complete_Reproducibility.zip,971174,949d7c244d87b8529c57274e27989d183917d5460cb543d62f2949933c895649,40,39,Nested in 12
+12S,12R!/inputs/WS12_Stage2_Reproducibility.zip,244168,02b91c2163eac3ba01dc7502521b39edc9336b0a690d54bfd91d35d58a1b7e2e,26,25,Nested in 12R
+13,WS13_Reproducibility.zip,4913107,5f8b233930a3f30d680fe82d122eab8dff40c2b5a6b387c268f64d4bb0e218c5,135,134,Expanded in engineering/WS13
