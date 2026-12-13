@@ -1,0 +1,348 @@
+{
+  "issue": "WS-14 revision 1.0",
+  "issue_date": "2026-12-13",
+  "disposition": "PROJECT STATUS — COMPLETED WITH ENGINEERING LIMITATIONS",
+  "verified_scope": "Computational portfolio and documentation",
+  "physical": "NOT ESTABLISHED",
+  "native": "PENDING",
+  "approval": "OPEN",
+  "publication": "DEFERRED",
+  "archive": {
+    "name": "WS14_Reproducibility.zip",
+    "bytes": 10664423,
+    "sha256": "2f9fbb25ff5c5201b5ae9454a4511b6638eaac9c1ac6423cf8de28b0d1cd6bc4",
+    "crc": "PASS",
+    "file_entries": 224,
+    "clean_extraction": "PASS",
+    "matched_before_and_after": 224,
+    "payload_bytes": 19762054
+  },
+  "clean_command": "python -B -X utf8 verify_ws14.py --full --receipt ../review.json",
+  "return_code": 0,
+  "detached_sha256": {
+    "WS14_Executive_Summary.docx": "a4b5fe46382328924f38253fafee56d988d7bc2a2e4c24ec5c8d27c60ba1a427",
+    "WS14_Final_Engineering_Project_Report.docx": "f377d2f7b9e77fe1853e64e3901d50da03dda79dbc7e9e48f92dc3695eb3bc7b",
+    "WS14_Project_Directory_Guide.docx": "be549025388ada5f03ee0ba3b4a76f6309786bc1a9f3ed324c056470993a493f",
+    "WS14_Verification_Report.docx": "c5263964111c30e1fd598ebc821a26245f07f8973f8199b6b9ba90dcc123d5a0",
+    "WS14_Evidence_and_Verification_Register.xlsx": "3f86f7b6f7feb8ffb7b04f405a3bcd7e4df8d32cb8aa6c237388a3f132a773e4",
+    "WS14_Final_Deliverables_Register.xlsx": "8e9c5e7f0d0920ebac80bae128adf9fcf9e4ac8731c344f7d069878e7c5204ae",
+    "WS14_Master_Project_Tracker.xlsx": "fd1cf79b6ca2c8bda2ec6514f036e278256fdbf985f3fcb9b6f9c6b5eb5d38c3",
+    "WS14_Open_Items_and_Qualification_Register.xlsx": "fa9ba0470f3dedb1c567053c506c9f18ac257aeb24886e010b0726c73635d965",
+    "WS14_Source_Inventory.xlsx": "75b2f77675b1aff3510efec7811aa7d27a1dff2465b0095d22f25e1cd8b29ac1",
+    "WS14_SHA256SUMS.txt": "b6c6e61827d22e9b99b38ac0f70d6f5cc8ace2fc28295747f567cf72dc299fd7",
+    "WS14_Reproducibility.zip.sha256": "baa627ddf908c8ae72047c2daae2e3145be1fdfcad7239de99311c80acad00d3"
+  },
+  "duration_s": 554.64,
+  "source_audit": "11 original containers through WS-12, 411 file entries and 244 work file matches. Expanded WS-13 adds 135 entries.",
+  "historical_verification": "WS-07/08/09 archive verification groups reviewed. WS-10 verifier passed on a separate original copy. See verification/predecessor_runs.json.",
+  "portable_check": {
+    "project": "PROJECT STATUS — COMPLETED WITH ENGINEERING LIMITATIONS",
+    "revision": "1.0",
+    "start_utc": "2026-12-13T03:04:24.576261+00:00",
+    "python": "3.12.16",
+    "system": "Linux",
+    "integrity": {
+      "payload": 223,
+      "manifest_sha256": "b6c6e61827d22e9b99b38ac0f70d6f5cc8ace2fc28295747f567cf72dc299fd7"
+    },
+    "numbers": {
+      "portable_source_references": 411,
+      "stations": {
+        "RL": {
+          "x": -180,
+          "side": 1,
+          "weights": [
+            -0.16875,
+            1.23125,
+            -0.0625
+          ],
+          "yaw_mm_rad": 180
+        },
+        "RR": {
+          "x": -180,
+          "side": -1,
+          "weights": [
+            1.23125,
+            -0.16875,
+            -0.0625
+          ],
+          "yaw_mm_rad": -180
+        },
+        "FL": {
+          "x": 180,
+          "side": 1,
+          "weights": [
+            -0.73125,
+            0.66875,
+            1.0625
+          ],
+          "yaw_mm_rad": -180
+        },
+        "FR": {
+          "x": 180,
+          "side": -1,
+          "weights": [
+            0.66875,
+            -0.73125,
+            1.0625
+          ],
+          "yaw_mm_rad": 180
+        }
+      },
+      "comparison": {
+        "floors_mm": {
+          "A": 0.20461439373532286,
+          "B": 0.20361439430165193,
+          "C2": 0.20361439430165193,
+          "D": 0.20350273836488597,
+          "E": 0.2545027094821038
+        },
+        "max_difference_mm": 7.69939667577546e-14,
+        "margin_E_um": 54.50270948210378,
+        "head_loss_percent": 3.5359681070930766,
+        "seat_loss_percent": 1.5354700216905413,
+        "volume_loss_mm3": 38.87999999999994,
+        "minimum_bolt_E_mm": 0.22138752553869256
+      },
+      "matched": {
+        "identities": 10000,
+        "original_unresolved": 110,
+        "E_above_A": 8845,
+        "A_above_E": 1155
+      },
+      "status": "PASS"
+    },
+    "documents": {
+      "reports": 4,
+      "chapters": 14,
+      "figures": 7,
+      "native_equations": 14
+    },
+    "registers": {
+      "workbooks": 5,
+      "sheets": 16,
+      "verified_formula_cells": 19,
+      "carried_issues": 27,
+      "actions": {
+        "PENDING": 8,
+        "NOT ESTABLISHED": 6,
+        "DEFERRED": 4
+      }
+    },
+    "replay": {
+      "01": {
+        "command": [
+          "ws01_nominal_check.py"
+        ],
+        "code": 0,
+        "stderr": "",
+        "stdout_sha256": "9b0839e50407d40eb273904e91f1f307e8cc6cc31f43cd1649d5718c06d92206"
+      },
+      "02": {
+        "command": [
+          "verify_ws02.py",
+          "WS02_Architecture_Registers.xlsx"
+        ],
+        "code": 0,
+        "stderr": "",
+        "stdout_sha256": "44d092fa01be1a22596d0f50cc032d23f91d396eafedba6e83937d2e6b89b815"
+      },
+      "03": {
+        "command": [
+          "verify_ws03.py",
+          "WS03_GDT_Registers.xlsx",
+          "--baseline",
+          "../../10/baseline/early/WS02_Architecture_Registers.xlsx",
+          "--self-test"
+        ],
+        "code": 0,
+        "stderr": "",
+        "stdout_sha256": "f6fbd480695d658a216c0f0fe82736bf86794d9dc10c701bae0e213ac4f11495"
+      },
+      "04": {
+        "command": [
+          "verify_ws04.py",
+          "--workbook",
+          "WS04_Dimensional_Stackup_Registers.xlsx",
+          "--self-test"
+        ],
+        "code": 0,
+        "stderr": "",
+        "stdout_sha256": "e5f0bf1e636cab8e6d828f82b441c7528679b5a60401d3a6d3ae58ee6fd816f7"
+      },
+      "05": {
+        "command": [
+          "verify_ws05.py",
+          "--workbook",
+          "WS05_WorstCase_Model_Registers.xlsx"
+        ],
+        "code": 0,
+        "stderr": "",
+        "stdout_sha256": "30ec39034e5c325b008f6f7ebaa63d25d6d4f492328db5801d82504564b3a106"
+      },
+      "06": {
+        "command": [
+          "verify_ws06.py",
+          "--workbook",
+          "WS06_Statistical_Distribution_Registers.xlsx"
+        ],
+        "code": 0,
+        "stderr": "",
+        "stdout_sha256": "8ffad08efa7bd05def8c4762ac11a416a4aaf64d675cec65ca7ee04516b6aff8"
+      },
+      "11": {
+        "command": [
+          "verify_ws11.py"
+        ],
+        "code": 0,
+        "stderr": "",
+        "stdout_sha256": "a2df7279026ba640597e57a60f89f63801a10c395eabe79e8b42812bd0cf4de2"
+      },
+      "12": {
+        "command": [
+          "WS12_Verify_Closure.py"
+        ],
+        "code": 0,
+        "stderr": "",
+        "stdout_sha256": "d2586780318ef157774f4ccba9bdd8085bd29f3c070345570836f98a7284485b"
+      },
+      "13": {
+        "status": "PASS",
+        "scope": "Digital analytic, synthetic and exchanged CAD only",
+        "payload": 134,
+        "stage_snapshots": 7,
+        "manifest_sha256": "12ea72d5bf4c11b82e62228378798d37d6323362e1f48bf5dfd28eb2ff8c14b1",
+        "sources": 37,
+        "python": "3.12.16",
+        "platform": "Linux",
+        "versions": {
+          "cadquery": "2.7.0",
+          "cadquery-ocp": "7.8.1.1.post1",
+          "vtk": "9.3.1",
+          "numpy": "2.3.5",
+          "scipy": "1.17.0"
+        },
+        "native_NX": "PENDING",
+        "physical": "NOT ESTABLISHED",
+        "git": "BLOCKED",
+        "analytic": {
+          "independent_max_absolute_error_mm": 7.702172233337023e-14,
+          "corner_residual_mm": 0.012,
+          "guide_by_clipped_arc_mm": {
+            "1024": 0.19188435429413242,
+            "2048": 0.19168236407452127,
+            "4096": 0.19158134229086998
+          },
+          "strict_legacy_mm": 0.14,
+          "negative_C_upper_mm": 0.18512579956060798
+        },
+        "population": {
+          "trials": 10000,
+          "brackets": 50000,
+          "station_values": 160000,
+          "spot_ids": [
+            1,
+            2,
+            89,
+            223,
+            2997,
+            6503,
+            6762,
+            9959,
+            9978,
+            10000
+          ],
+          "normals": 32768,
+          "station_residual_mm": 4.547473508864641e-13
+        },
+        "operator_template_rows": 108,
+        "regression": [
+          "test_01_sources_and_scope",
+          "test_02_zero_run_recovers_circle",
+          "test_03_reachable_original_failure",
+          "test_04_slot_keeps_transverse_limit",
+          "test_05_insufficient_or_invalid_relief",
+          "test_06_synthetic_control_mapping",
+          "test_07_transfer_sensitivity",
+          "test_08_side_sign",
+          "test_09_inadmissible_part",
+          "test_10_legacy_evidence"
+        ],
+        "office_containers": [
+          "baseline/sources/06/source/WS05_WorstCase_Model_Registers.xlsx",
+          "registers/WS13_Design_Alternatives_Register.xlsx",
+          "registers/WS13_Dimensional_Comparison_Register.xlsx",
+          "registers/WS13_GDT_and_Tolerance_Allocation.xlsx",
+          "registers/WS13_Open_Items_Register.xlsx",
+          "reports/WS13_Design_Improvement_Report.docx",
+          "reports/WS13_Verification_Report.docx",
+          "source_audit/WS13_Source_Audit_Report.docx",
+          "source_audit/WS13_Source_Inventory.xlsx"
+        ],
+        "issued_check": "PASS | Round and E AP242 | 26 nodes, 20 positioned solids, 90 pairs, 12 swept obstacles, 16 stations",
+        "regenerated_vs_issued": {
+          "Round": {
+            "geometry": "PASS",
+            "files": 12,
+            "byte_matches": 12,
+            "differences": []
+          },
+          "E": {
+            "geometry": "PASS",
+            "files": 12,
+            "byte_matches": 12,
+            "differences": []
+          }
+        },
+        "identical_numerical_exports": [
+          "mathematical_models/alternatives.csv",
+          "mathematical_models/enclosure.json",
+          "mathematical_models/profile_sensitivity.csv",
+          "simulations/b3_summary.csv",
+          "simulations/partition.csv",
+          "simulations/prior_unresolved.csv",
+          "simulations/reachable_x_case.csv",
+          "simulations/replay.json",
+          "simulations/sensitivity.json",
+          "simulations/stations.csv",
+          "simulations/transfer.csv",
+          "simulations/trials.csv",
+          "registers/decision.csv",
+          "registers/paired_witness.csv",
+          "registers/selection.json"
+        ],
+        "mode": "FULL"
+      }
+    },
+    "status": "PASS",
+    "mode": "FULL",
+    "finish_utc": "2026-12-13T03:13:36.748125+00:00",
+    "limits": [
+      "Native NX evidence pending",
+      "Windows rebuild operator-reported",
+      "Original 110 unresolved",
+      "Physical and production qualification open"
+    ]
+  },
+  "status": "PASS",
+  "saved_archive_readback": {
+    "sha256": "2f9fbb25ff5c5201b5ae9454a4511b6638eaac9c1ac6423cf8de28b0d1cd6bc4",
+    "bytes": 10664423,
+    "status": "PASS",
+    "checks": [
+      "Pinned saved copy matched whole archive and all extracted members",
+      "All ZIP member CRC checks passed",
+      "File identity checked"
+    ]
+  },
+  "issue_controls": {
+    "report_pages": 21,
+    "reviewed_supplement_pages": 6,
+    "spreadsheet_checks": "Five workbooks passed formatting and formula checks after formula guard corrections.",
+    "document_check": "14 native equations rendered and reviewed. Closing delimiters normalized for cross-renderer display before final sealing.",
+    "negative_controls": "Disposable preflight copies with altered summary bytes, missing decision file or truncated ledger were each rejected.",
+    "source_recheck": "246 historical workspace digests and 134 WS-13 payload digests matched.",
+    "review_scope": "Software and AI-assisted computational and documentation checks. No external reviewer or approval attested.",
+    "issued_utc": "2026-12-13T03:13:41.496948+00:00"
+  }
+}

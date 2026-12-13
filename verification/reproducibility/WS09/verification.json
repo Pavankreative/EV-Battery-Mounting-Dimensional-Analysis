@@ -1,0 +1,120 @@
+{
+  "scope": "Analytical design study; physical validation and drawing release open",
+  "groups": [
+    {
+      "id": "V01",
+      "status": "PASS",
+      "check": "Controlling WS-08 and nested WS-07 manifests and source digests"
+    },
+    {
+      "id": "V02",
+      "status": "PASS",
+      "check": "All 22 predecessor groups and all 19 WS-07 groups; WS-03 replay"
+    },
+    {
+      "id": "V03",
+      "status": "PASS",
+      "check": "10,000 original identities and 123-component vectors"
+    },
+    {
+      "id": "V04",
+      "status": "PASS",
+      "check": "Predecessor 9,701 passes and 189 failures retain their evidence"
+    },
+    {
+      "id": "V05",
+      "status": "PASS",
+      "check": "110 open vectors and both endpoints of every original bracket"
+    },
+    {
+      "id": "V06",
+      "status": "PASS",
+      "check": "Signed local X and Y contrasts and common midpoints"
+    },
+    {
+      "id": "V07",
+      "status": "PASS",
+      "check": "Midpoint-neutral and matched transformations preserve the original pair mean"
+    },
+    {
+      "id": "V08",
+      "status": "PASS",
+      "check": "Non-target primitives and mapped vector digests"
+    },
+    {
+      "id": "V09",
+      "status": "PASS",
+      "check": "3D assembled transformation against physical line/plane intersections"
+    },
+    {
+      "id": "V10",
+      "status": "PASS",
+      "check": "Nominal radius, cylindrical shank, angled service and support budget units"
+    },
+    {
+      "id": "V11",
+      "status": "PASS",
+      "check": "Every component diametral study zone converts to the issued radial extent"
+    },
+    {
+      "id": "V12",
+      "status": "PASS",
+      "check": "Independent disk/strip maximum, signed budgets, reserve and optimal balanced allocation"
+    },
+    {
+      "id": "V13",
+      "status": "PASS",
+      "check": "Conditional covariance and fixed-population accounting"
+    },
+    {
+      "id": "V14",
+      "status": "PASS",
+      "check": "50,000 scenario evaluations, including 550 near-threshold cases and a strict C witness"
+    },
+    {
+      "id": "V15",
+      "status": "PASS",
+      "check": "All PASS classifications use universal bounds; FAIL requires a reachable upper witness"
+    },
+    {
+      "id": "V16",
+      "status": "PASS",
+      "check": "Contractual standards lock and status of every proposed specification"
+    },
+    {
+      "id": "V17",
+      "status": "PASS",
+      "check": "Separate ASME and ISO GPS tracks; no datum self-reference"
+    },
+    {
+      "id": "V18",
+      "status": "PASS",
+      "check": "Inspection operators and stage-to-feature coverage"
+    },
+    {
+      "id": "V19",
+      "status": "PASS",
+      "check": "Uncertainty and MSA plan; three-state provisional metrology decision"
+    },
+    {
+      "id": "V20",
+      "status": "PASS",
+      "check": "Workbook source-cell reconciliation, near cases, formula caches and status"
+    },
+    {
+      "id": "V21",
+      "status": "PASS",
+      "check": "Intentional alterations to hashes, datum order, units, diameter and decision are rejected"
+    }
+  ],
+  "evidence": {
+    "trials": 10000,
+    "options": 50000,
+    "near_options": 550,
+    "max_independent_coordinate_error_mm": 1.4192119701661454e-13,
+    "independent_guide_max_upper_mm": 0.19168237037226518,
+    "witness_C_mm": 0.18512579956060798,
+    "workbook_cells": 7009,
+    "negative_fixtures": 6
+  }
+}

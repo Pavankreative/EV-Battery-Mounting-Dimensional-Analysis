@@ -1,0 +1,330 @@
+{
+  "record": "WS-12 formal engineering closure verification",
+  "revision": "0.2",
+  "issue_date": "2026-12-12",
+  "disposition": "CLOSED WITH LIMITATIONS",
+  "scope": "Nominal CAD record. Signatures and engineering approvals remain pending.",
+  "archive": {
+    "name": "WS12_Final_Closure_Archive.zip",
+    "bytes": 1253501,
+    "sha256": "2573d407efc91fad7eb5a847895de568681eb190ea200c25d6d6cb09e42d109a",
+    "members": 27,
+    "internal_manifest": "SHA256SUMS.txt",
+    "internal_manifest_sha256": "d6eb9d52ab3c52e0b8fe1a321865003937470d69c2eaa296035cb764ffc27a7d",
+    "member_sha256": {
+      "WS12_Verify_Closure.py": "d2e735776c0c759c90594853db1a3911c4bbc923b0a0524da0f0e17b559a5661",
+      "WS12_Formal_Engineering_Closure_Report.docx": "279b57bc5d538c3ccdc33dd558cec078bea161aa4bc59947b036226646096b76",
+      "WS12_Final_Open_Items_Register.xlsx": "a164c5650d279cfe154fd23669c6bd4b256172d8e688291cf341ba5e13b875d9",
+      "WS12_Final_Measurement_Register.xlsx": "a2e87c0fe5f69f474f3c21e3362e5667bf83efb7c5d3682b65d4ce9a1474aeae",
+      "SHA256SUMS.txt": "d6eb9d52ab3c52e0b8fe1a321865003937470d69c2eaa296035cb764ffc27a7d",
+      "README.md": "5105304d34c58a88bfa2668198b916fea4d48c9549a4d59565af4ef14ae6851a",
+      "Master_Project_Tracker.xlsx": "4d5bba08b359acf263d9f1b8c36f6fb74dab4ea5c951cb9044db21f57a49e16a",
+      "source/WS12_Complete_Reproducibility.zip": "949d7c244d87b8529c57274e27989d183917d5460cb543d62f2949933c895649",
+      "source/WS11_workstream_tracker.csv": "6002fe409a7861c3f8b1427556ef29615f5e68ba82035e0f83e7fd61646ed07a",
+      "source/WS11_CAD_Registers.xlsx": "ad9382958686bbb498ba41d6b918b096df0d532384a8129a9a08b790e3eb600a",
+      "source/Operator_statement.txt": "bc58347ac1b415705756329ea2106ffbfeee422288522ecf86a1711b386ee043",
+      "evidence/workstation_evidence.csv": "d031326257113b26b7b917039d819c2bc533f795a42c5768cf3efa50d3154da1",
+      "evidence/rebuilt_reported.csv": "42b526e6a56aafa0721ec7ae7f775f46b81535eed3979e0e46e100736064cafc",
+      "control/audit_originals.py": "33e4315eaf5e58c5a83fc57d73bd810b65d2a4af2c3e7684556d8cbce953af50",
+      "control/WS12_Open_Items.csv": "de50dff1027b9b4e05a9d874d78efa98053b6f85d86b63f2568f75d3caa8b5b8",
+      "control/Master_Project_Tracker.csv": "d5367e37c5cb2e211e5aaf86af68ddb08c22f1f8e7fb70943ca9d79526412498",
+      "control/Evidence_Index.csv": "8c768cf79290d195dd478b587bc9a5994621b140195c8f4cf483f83badf338a8",
+      "evidence/issued_trial/statistics_mm.csv": "760c578e706d1e07c4d8252f30c56b8b8cc69b92541ba1ae5a0d234572ccb7bc",
+      "evidence/issued_trial/run.json": "89035e8ede9eafd2473b0c0c19285f752f430595e7f26a1774647554a53fe747",
+      "evidence/issued_trial/numerical.json": "0a48fb4f3fb8c4a3a1d8a8d7ecd0a07a4a6ab9853d4ea7ce941f6d035c243c31",
+      "evidence/issued_trial/independent.json": "d06f10e3c093b4985fdcfc52631391d3fd7f63bf5edb8bb6cb6c24fb50d634d9",
+      "evidence/issued_trial/extractions.csv": "75d35a1b8087f3dbe44231c548f53e03d924109225f4733e29162b90986c75f6",
+      "evidence/issued_trial/WS12_run_report.txt": "78ab3c0d5d9b4f45133b70b308c6f497963d4dc3c036f3e1e945be51dd608198",
+      "evidence/issued_trial/SHA256SUMS.txt": "adfffc827677cddd13329a10ac0244d85cd21f0204d0572e1d06c310b1fcce41",
+      "evidence/history/working_files.csv": "05176f5f67739bc4f88ee586836f3bfd180f95ae70579907eb9ed3b4663e979e",
+      "evidence/history/stage1_closure_replay.json": "e8bca45e310d60a799094203fef26d5da3eb6a97b79ac0512066229c772476b8",
+      "evidence/history/source_recheck.csv": "bedda37ba6b008ca02a7ddf574c29cd4205e30eef9c241406399bea8358903e2"
+    }
+  },
+  "clean_replay": {
+    "start_utc": "2026-12-12T11:13:47+00:00",
+    "end_utc": "2026-12-12T11:14:23+00:00",
+    "extracted_into_empty_temporary_directory": true,
+    "zip_crc": "PASSED",
+    "duplicate_paths": 0,
+    "all_members_matched_staged_release": true,
+    "internal_payload_hashes_verified": 26,
+    "post_run_content_unchanged": true,
+    "standalone_deliverables_matched_to_archive": [
+      "WS12_Formal_Engineering_Closure_Report.docx",
+      "WS12_Final_Measurement_Register.xlsx",
+      "WS12_Final_Open_Items_Register.xlsx",
+      "Master_Project_Tracker.xlsx"
+    ],
+    "command": "python -B -X utf8 WS12_Verify_Closure.py --project-root <original-workspace>",
+    "exit_code": 0,
+    "standard_error": ""
+  },
+  "verification": {
+    "release_checks": "PASSED",
+    "revision": "0.2",
+    "disposition": "CLOSED WITH LIMITATIONS",
+    "workstream_verification": "PARTIAL",
+    "environment": {
+      "python": "3.12.16",
+      "platform": "Linux x86_64",
+      "cadquery": "2.7.0",
+      "cadquery-ocp": "7.8.1.1.post1",
+      "vtk": "9.3.1",
+      "numpy": "2.3.5",
+      "openpyxl": "3.1.5"
+    },
+    "checks": [
+      {
+        "check": "Full workspace and upstream recheck",
+        "exit_code": 0,
+        "evidence": "Verified 364 source records. Seven workstation entries remain pending."
+      },
+      {
+        "check": "Stage 2 package",
+        "exit_code": 0,
+        "evidence": "VERIFIED | Package payload hashes 25"
+      },
+      {
+        "check": "Stage 2 issued geometry",
+        "exit_code": 0,
+        "evidence": "VERIFIED | Issued comparison only, 13 transforms, 10 valid solids and 16 interior targets"
+      },
+      {
+        "check": "Stage 2 source guards",
+        "exit_code": 0,
+        "evidence": "Ran 3 tests in 0.217s"
+      },
+      {
+        "check": "Original release",
+        "exit_code": 0,
+        "evidence": "VERIFIED | Issued only: 13 nodes, 10 solids, 24 results, 48 points and independent statistics"
+      },
+      {
+        "check": "Revision 0.2 regression tests",
+        "exit_code": 0,
+        "evidence": "Ran 12 tests in 1.947s"
+      },
+      {
+        "check": "Earlier issued trial",
+        "exit_code": 0,
+        "evidence": "COMPLETED AND INDEPENDENTLY VERIFIED ISSUED COMPARISON ONLY 24 automated samples"
+      },
+      {
+        "check": "Fresh extraction",
+        "exit_code": 0,
+        "evidence": "ISSUED COMPARISON ONLY 3bf89d57926de9d3a5f1a9debb190c292fdb07d56ae7044d866f75ba3d1f7315"
+      },
+      {
+        "check": "Fresh verification",
+        "exit_code": 0,
+        "evidence": "COMPLETED AND INDEPENDENTLY VERIFIED ISSUED COMPARISON ONLY 24 automated samples"
+      }
+    ],
+    "manifest_payloads": {
+      "closure": 26,
+      "original": 39,
+      "stage2": 25
+    },
+    "history": {
+      "reference_inventory": 371,
+      "matched": 364,
+      "workstation_pending": 7,
+      "working_files": 54,
+      "mode": "Full audit from external workspace",
+      "evidence_index": 19,
+      "predecessor_manifest_entries": 296,
+      "selected_members": 76
+    },
+    "rebuilt": {
+      "reported_bytes": 196006,
+      "reported_sha256": "1e9948e416f231e56ac1bd3e07ba6b0b2a67273ede94e01ef9d516ab986491d1",
+      "transcribed_cells": 24,
+      "comparison": "All reported cells match issued values at six decimals in mm",
+      "independent_verification": "OPERATOR REPORTED PASS",
+      "current_bytes_and_raw_run": "PENDING"
+    },
+    "issued": {
+      "sha256": "3bf89d57926de9d3a5f1a9debb190c292fdb07d56ae7044d866f75ba3d1f7315",
+      "bytes": 196003,
+      "valid_solids": 10,
+      "nodes": 13,
+      "endpoint_observations": 48,
+      "signed_values_mm": {
+        "GAP-RL": [
+          2.0,
+          2.0,
+          2.0
+        ],
+        "GAP-RR": [
+          2.0,
+          2.0,
+          2.0
+        ],
+        "GAP-FL": [
+          2.0,
+          2.0,
+          2.0
+        ],
+        "GAP-FR": [
+          2.0,
+          2.0,
+          2.0
+        ],
+        "FLUSH-RL": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "FLUSH-RR": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "FLUSH-FL": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "FLUSH-FR": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "independent": {
+        "status": "COMPLETED AND INDEPENDENTLY VERIFIED",
+        "scope": "ISSUED COMPARISON ONLY",
+        "method": "XDE placement and solid membership bisection, same kernel family",
+        "rechecked_rows": 24,
+        "max_point_difference_mm": 8.731149137020111e-10,
+        "threshold_mm": 1e-06,
+        "boundary_check_mm": {
+          "GAP-RL": 1.999999999155989,
+          "GAP-RR": 1.999999999155989,
+          "GAP-FL": 1.999999999155989,
+          "GAP-FR": 1.999999999155989,
+          "FLUSH-RL": -5.820766091346741e-10,
+          "FLUSH-RR": -5.820766091346741e-10,
+          "FLUSH-FL": 0.0,
+          "FLUSH-FR": 0.0
+        },
+        "mean_minus_nominal_mm": {
+          "GAP-RL": 0.0,
+          "GAP-RR": 0.0,
+          "GAP-FL": 0.0,
+          "GAP-FR": 0.0,
+          "FLUSH-RL": 0.0,
+          "FLUSH-RR": 0.0,
+          "FLUSH-FL": 0.0,
+          "FLUSH-FR": 0.0
+        },
+        "outside_numerical_comparison": [],
+        "NX_identity": "NOT ESTABLISHED",
+        "physical_metrology": "NOT ESTABLISHED"
+      },
+      "matched_replay_sha256": {
+        "numerical.json": "0a48fb4f3fb8c4a3a1d8a8d7ecd0a07a4a6ab9853d4ea7ce941f6d035c243c31",
+        "independent.json": "d06f10e3c093b4985fdcfc52631391d3fd7f63bf5edb8bb6cb6c24fb50d634d9",
+        "statistics_mm.csv": "760c578e706d1e07c4d8252f30c56b8b8cc69b92541ba1ae5a0d234572ccb7bc",
+        "WS12_run_report.txt": "78ab3c0d5d9b4f45133b70b308c6f497963d4dc3c036f3e1e945be51dd608198"
+      }
+    },
+    "records": {
+      "report_sections": 12,
+      "blank_sign_off_rows": 4,
+      "tracker_rows": 14,
+      "changed": [
+        "WS-12"
+      ],
+      "WS-13": "NOT STARTED",
+      "workstation_references": 16,
+      "open_items": {
+        "PENDING": 4,
+        "DEFERRED": 6,
+        "NOT ESTABLISHED": 4
+      }
+    },
+    "limits": {
+      "Designcenter_import_and_frame": "PENDING",
+      "human_selections": "DEFERRED",
+      "physical_gauge_RR": "NOT ESTABLISHED",
+      "physical_metrology": "NOT ESTABLISHED",
+      "manufacturing_variation": "NOT ESTABLISHED",
+      "production_capability": "NOT ESTABLISHED",
+      "production_limits": "OPEN",
+      "sign_off": "PENDING"
+    }
+  },
+  "portable_replay": {
+    "start_utc": "2026-12-12T11:13:47+00:00",
+    "end_utc": "2026-12-12T11:14:14+00:00",
+    "extracted_into_empty_temporary_directory": true,
+    "zip_crc": "PASSED",
+    "duplicate_paths": 0,
+    "all_members_matched_staged_release": true,
+    "internal_payload_hashes_verified": 26,
+    "post_run_content_unchanged": true,
+    "standalone_deliverables_matched_to_archive": [
+      "WS12_Formal_Engineering_Closure_Report.docx",
+      "WS12_Final_Measurement_Register.xlsx",
+      "WS12_Final_Open_Items_Register.xlsx",
+      "Master_Project_Tracker.xlsx"
+    ],
+    "command": "python -B -X utf8 WS12_Verify_Closure.py",
+    "exit_code": 0,
+    "standard_error": "",
+    "status": "PASSED",
+    "history_mode": "Reconciled archived audit receipts",
+    "checks": [
+      {
+        "check": "Stage 2 package",
+        "exit_code": 0,
+        "evidence": "VERIFIED | Package payload hashes 25"
+      },
+      {
+        "check": "Stage 2 issued geometry",
+        "exit_code": 0,
+        "evidence": "VERIFIED | Issued comparison only, 13 transforms, 10 valid solids and 16 interior targets"
+      },
+      {
+        "check": "Stage 2 source guards",
+        "exit_code": 0,
+        "evidence": "Ran 3 tests in 0.218s"
+      },
+      {
+        "check": "Original release",
+        "exit_code": 0,
+        "evidence": "VERIFIED | Issued only: 13 nodes, 10 solids, 24 results, 48 points and independent statistics"
+      },
+      {
+        "check": "Revision 0.2 regression tests",
+        "exit_code": 0,
+        "evidence": "Ran 12 tests in 2.304s"
+      },
+      {
+        "check": "Earlier issued trial",
+        "exit_code": 0,
+        "evidence": "COMPLETED AND INDEPENDENTLY VERIFIED ISSUED COMPARISON ONLY 24 automated samples"
+      },
+      {
+        "check": "Fresh extraction",
+        "exit_code": 0,
+        "evidence": "ISSUED COMPARISON ONLY 3bf89d57926de9d3a5f1a9debb190c292fdb07d56ae7044d866f75ba3d1f7315"
+      },
+      {
+        "check": "Fresh verification",
+        "exit_code": 0,
+        "evidence": "COMPLETED AND INDEPENDENTLY VERIFIED ISSUED COMPARISON ONLY 24 automated samples"
+      }
+    ],
+    "same_issued_results_and_controls_as_full_audit": true
+  },
+  "verification_scope": [
+    "Source recheck used the external original workspace for 364 accessible records and 54 working-file comparisons. The standalone replay reconciled the retained audit records.",
+    "The 7 pending historical references are part of the 16 workstation evidence entries. These counts are not additive.",
+    "Independent verification here covers only the issued STEP with a separate algorithm in the same geometry kernel family.",
+    "The reported Windows source metadata and 24 results were checked against the transcription and prior inventory. No rebuilt bytes, raw Windows run, native session or physical observations were inspected.",
+    "SHA-256 digests check data integrity. This is an automated verification record with no sign-off or production release."
+  ]
+}

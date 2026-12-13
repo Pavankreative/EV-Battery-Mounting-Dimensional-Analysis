@@ -1,0 +1,289 @@
+{
+  "project": "PROJECT STATUS \u2014 COMPLETED WITH ENGINEERING LIMITATIONS",
+  "revision": "1.0",
+  "start_utc": "2026-12-13T03:38:25.974040+00:00",
+  "python": "3.12.16",
+  "system": "Linux",
+  "integrity": {
+    "payload": 223,
+    "manifest_sha256": "b6c6e61827d22e9b99b38ac0f70d6f5cc8ace2fc28295747f567cf72dc299fd7"
+  },
+  "numbers": {
+    "portable_source_references": 411,
+    "stations": {
+      "RL": {
+        "x": -180,
+        "side": 1,
+        "weights": [
+          -0.16875,
+          1.23125,
+          -0.0625
+        ],
+        "yaw_mm_rad": 180
+      },
+      "RR": {
+        "x": -180,
+        "side": -1,
+        "weights": [
+          1.23125,
+          -0.16875,
+          -0.0625
+        ],
+        "yaw_mm_rad": -180
+      },
+      "FL": {
+        "x": 180,
+        "side": 1,
+        "weights": [
+          -0.73125,
+          0.66875,
+          1.0625
+        ],
+        "yaw_mm_rad": -180
+      },
+      "FR": {
+        "x": 180,
+        "side": -1,
+        "weights": [
+          0.66875,
+          -0.73125,
+          1.0625
+        ],
+        "yaw_mm_rad": 180
+      }
+    },
+    "comparison": {
+      "floors_mm": {
+        "A": 0.20461439373532286,
+        "B": 0.20361439430165193,
+        "C2": 0.20361439430165193,
+        "D": 0.20350273836488597,
+        "E": 0.2545027094821038
+      },
+      "max_difference_mm": 7.69939667577546e-14,
+      "margin_E_um": 54.50270948210378,
+      "head_loss_percent": 3.5359681070930766,
+      "seat_loss_percent": 1.5354700216905413,
+      "volume_loss_mm3": 38.87999999999994,
+      "minimum_bolt_E_mm": 0.22138752553869256
+    },
+    "matched": {
+      "identities": 10000,
+      "original_unresolved": 110,
+      "E_above_A": 8845,
+      "A_above_E": 1155
+    },
+    "status": "PASS"
+  },
+  "documents": {
+    "reports": 4,
+    "chapters": 14,
+    "figures": 7,
+    "native_equations": 14
+  },
+  "registers": {
+    "workbooks": 5,
+    "sheets": 16,
+    "verified_formula_cells": 19,
+    "carried_issues": 27,
+    "actions": {
+      "PENDING": 8,
+      "NOT ESTABLISHED": 6,
+      "DEFERRED": 4
+    }
+  },
+  "replay": {
+    "01": {
+      "command": [
+        "ws01_nominal_check.py"
+      ],
+      "code": 0,
+      "stderr": "",
+      "stdout_sha256": "9b0839e50407d40eb273904e91f1f307e8cc6cc31f43cd1649d5718c06d92206"
+    },
+    "02": {
+      "command": [
+        "verify_ws02.py",
+        "WS02_Architecture_Registers.xlsx"
+      ],
+      "code": 0,
+      "stderr": "",
+      "stdout_sha256": "44d092fa01be1a22596d0f50cc032d23f91d396eafedba6e83937d2e6b89b815"
+    },
+    "03": {
+      "command": [
+        "verify_ws03.py",
+        "WS03_GDT_Registers.xlsx",
+        "--baseline",
+        "../../10/baseline/early/WS02_Architecture_Registers.xlsx",
+        "--self-test"
+      ],
+      "code": 0,
+      "stderr": "",
+      "stdout_sha256": "f6fbd480695d658a216c0f0fe82736bf86794d9dc10c701bae0e213ac4f11495"
+    },
+    "04": {
+      "command": [
+        "verify_ws04.py",
+        "--workbook",
+        "WS04_Dimensional_Stackup_Registers.xlsx",
+        "--self-test"
+      ],
+      "code": 0,
+      "stderr": "",
+      "stdout_sha256": "e5f0bf1e636cab8e6d828f82b441c7528679b5a60401d3a6d3ae58ee6fd816f7"
+    },
+    "05": {
+      "command": [
+        "verify_ws05.py",
+        "--workbook",
+        "WS05_WorstCase_Model_Registers.xlsx"
+      ],
+      "code": 0,
+      "stderr": "",
+      "stdout_sha256": "30ec39034e5c325b008f6f7ebaa63d25d6d4f492328db5801d82504564b3a106"
+    },
+    "06": {
+      "command": [
+        "verify_ws06.py",
+        "--workbook",
+        "WS06_Statistical_Distribution_Registers.xlsx"
+      ],
+      "code": 0,
+      "stderr": "",
+      "stdout_sha256": "8ffad08efa7bd05def8c4762ac11a416a4aaf64d675cec65ca7ee04516b6aff8"
+    },
+    "11": {
+      "command": [
+        "verify_ws11.py"
+      ],
+      "code": 0,
+      "stderr": "",
+      "stdout_sha256": "a2df7279026ba640597e57a60f89f63801a10c395eabe79e8b42812bd0cf4de2"
+    },
+    "12": {
+      "command": [
+        "WS12_Verify_Closure.py"
+      ],
+      "code": 0,
+      "stderr": "",
+      "stdout_sha256": "42dec2bec0c787a4ef96c22c22ee97d23c2a32696958f69ecbd2d3881c4e9bc7"
+    },
+    "13": {
+      "status": "PASS",
+      "scope": "Digital analytic, synthetic and exchanged CAD only",
+      "payload": 134,
+      "stage_snapshots": 7,
+      "manifest_sha256": "12ea72d5bf4c11b82e62228378798d37d6323362e1f48bf5dfd28eb2ff8c14b1",
+      "sources": 37,
+      "python": "3.12.16",
+      "platform": "Linux",
+      "versions": {
+        "cadquery": "2.7.0",
+        "cadquery-ocp": "7.8.1.1.post1",
+        "vtk": "9.3.1",
+        "numpy": "2.3.5",
+        "scipy": "1.17.0"
+      },
+      "native_NX": "PENDING",
+      "physical": "NOT ESTABLISHED",
+      "git": "BLOCKED",
+      "analytic": {
+        "independent_max_absolute_error_mm": 7.702172233337023e-14,
+        "corner_residual_mm": 0.012,
+        "guide_by_clipped_arc_mm": {
+          "1024": 0.19188435429413242,
+          "2048": 0.19168236407452127,
+          "4096": 0.19158134229086998
+        },
+        "strict_legacy_mm": 0.14,
+        "negative_C_upper_mm": 0.18512579956060798
+      },
+      "population": {
+        "trials": 10000,
+        "brackets": 50000,
+        "station_values": 160000,
+        "spot_ids": [
+          1,
+          2,
+          89,
+          223,
+          2997,
+          6503,
+          6762,
+          9959,
+          9978,
+          10000
+        ],
+        "normals": 32768,
+        "station_residual_mm": 4.547473508864641e-13
+      },
+      "operator_template_rows": 108,
+      "regression": [
+        "test_01_sources_and_scope",
+        "test_02_zero_run_recovers_circle",
+        "test_03_reachable_original_failure",
+        "test_04_slot_keeps_transverse_limit",
+        "test_05_insufficient_or_invalid_relief",
+        "test_06_synthetic_control_mapping",
+        "test_07_transfer_sensitivity",
+        "test_08_side_sign",
+        "test_09_inadmissible_part",
+        "test_10_legacy_evidence"
+      ],
+      "office_containers": [
+        "baseline/sources/06/source/WS05_WorstCase_Model_Registers.xlsx",
+        "registers/WS13_Design_Alternatives_Register.xlsx",
+        "registers/WS13_Dimensional_Comparison_Register.xlsx",
+        "registers/WS13_GDT_and_Tolerance_Allocation.xlsx",
+        "registers/WS13_Open_Items_Register.xlsx",
+        "reports/WS13_Design_Improvement_Report.docx",
+        "reports/WS13_Verification_Report.docx",
+        "source_audit/WS13_Source_Audit_Report.docx",
+        "source_audit/WS13_Source_Inventory.xlsx"
+      ],
+      "issued_check": "PASS | Round and E AP242 | 26 nodes, 20 positioned solids, 90 pairs, 12 swept obstacles, 16 stations",
+      "regenerated_vs_issued": {
+        "Round": {
+          "geometry": "PASS",
+          "files": 12,
+          "byte_matches": 12,
+          "differences": []
+        },
+        "E": {
+          "geometry": "PASS",
+          "files": 12,
+          "byte_matches": 12,
+          "differences": []
+        }
+      },
+      "identical_numerical_exports": [
+        "mathematical_models/alternatives.csv",
+        "mathematical_models/enclosure.json",
+        "mathematical_models/profile_sensitivity.csv",
+        "simulations/b3_summary.csv",
+        "simulations/partition.csv",
+        "simulations/prior_unresolved.csv",
+        "simulations/reachable_x_case.csv",
+        "simulations/replay.json",
+        "simulations/sensitivity.json",
+        "simulations/stations.csv",
+        "simulations/transfer.csv",
+        "simulations/trials.csv",
+        "registers/decision.csv",
+        "registers/paired_witness.csv",
+        "registers/selection.json"
+      ],
+      "mode": "FULL"
+    }
+  },
+  "status": "PASS",
+  "mode": "FULL",
+  "finish_utc": "2026-12-13T03:43:31.866438+00:00",
+  "limits": [
+    "Native NX evidence pending",
+    "Windows rebuild operator-reported",
+    "Original 110 unresolved",
+    "Physical and production qualification open"
+  ]
+}

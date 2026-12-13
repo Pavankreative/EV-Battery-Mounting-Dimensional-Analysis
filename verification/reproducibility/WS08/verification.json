@@ -1,0 +1,112 @@
+[
+  {
+    "id": "V01",
+    "status": "PASS",
+    "check": "The controlling WS-07 digest and all 25 manifest contents match."
+  },
+  {
+    "id": "V02",
+    "status": "PASS",
+    "check": "All 19 accepted WS-07 groups passed, including the full 110,000-evaluation clean replay."
+  },
+  {
+    "id": "V03",
+    "status": "PASS",
+    "check": "Nominal and 0.09540 mm regressions, trial 2102, a passing singleton and an unproven tangency were reproduced."
+  },
+  {
+    "id": "V04",
+    "status": "PASS",
+    "check": "The normalized true-margin concavity check covered 24 slices and 1,512 strictly interior comparisons."
+  },
+  {
+    "id": "V05",
+    "status": "PASS",
+    "check": "All 10,000 original seven-key identities and 123-component vector digests regenerated from the original seed."
+  },
+  {
+    "id": "V06",
+    "status": "PASS",
+    "check": "The 7,412 original universal passes were rechecked; F1, rear-bolt, gap and flush scope is preserved."
+  },
+  {
+    "id": "V07",
+    "status": "PASS",
+    "check": "Each of the 83 original failures retained its exact vector and a reachable B3 witness."
+  },
+  {
+    "id": "V08",
+    "status": "PASS",
+    "check": "Exactly 2,505 original unresolved pairs have one refined record; all 10,000 original decisions are linked."
+  },
+  {
+    "id": "V09",
+    "status": "PASS",
+    "check": "Directed primitive bounds enclosed exact rational corner values; square roots enclosed exact rational squares."
+  },
+  {
+    "id": "V10",
+    "status": "PASS",
+    "check": "Each pair received the complete 125-slice coarse grid and both local resolutions; both ends of every inner interval were retained."
+  },
+  {
+    "id": "V11",
+    "status": "PASS",
+    "check": "All 283,812 candidate records were associated with their exact physical vectors and replayed using WS-05 guide and bolt passage."
+  },
+  {
+    "id": "V12",
+    "status": "PASS",
+    "check": "Every reachable flag and tangency classification matched both original guide enclosures and the strict witness guard."
+  },
+  {
+    "id": "V13",
+    "status": "PASS",
+    "check": "All 106 new failures replayed using the physical 123-component vectors, limiting poses and complete service reading."
+  },
+  {
+    "id": "V14",
+    "status": "PASS",
+    "check": "Every issued lower bound reproduced with continuous-yaw coverage. Independent centre transforms, contact attitudes and 257 disk-section yaw checks per pair supported the enclosures."
+  },
+  {
+    "id": "V15",
+    "status": "PASS",
+    "check": "Every updated upper is the best proven-reachable candidate upper or the inherited upper. No upper increased and no lower decreased."
+  },
+  {
+    "id": "V16",
+    "status": "PASS",
+    "check": "All brackets are ordered and every state follows its proof. Minimum reachable candidate upper minus certificate lower was 0.00335592082 mm."
+  },
+  {
+    "id": "V17",
+    "status": "PASS",
+    "check": "All 22,545 matched diagnostics preserved non-target primitives. Winner, upper margin and guide proof were independently recalculated."
+  },
+  {
+    "id": "V18",
+    "status": "PASS",
+    "check": "Altered trial keys, digests, inverted brackets and fictitious witness or universal classifications were rejected."
+  },
+  {
+    "id": "V19",
+    "status": "PASS",
+    "check": "Both exact binomial intervals, the classification bounds, 10,000-pair denominator and all state counts reconcile."
+  },
+  {
+    "id": "V20",
+    "status": "PASS",
+    "check": "Three dispersed computations across two checkpoint sessions reproduced their full records and repeated completion added no rows."
+  },
+  {
+    "id": "V21",
+    "status": "PASS",
+    "check": "Source-stage denominators, limiting-pose comparisons and numerical-accounting records reconcile."
+  },
+  {
+    "id": "V22",
+    "status": "PASS",
+    "check": "Workbook classifications, bounds, 283,812 candidate records, 22,545 counterfactuals, all new witnesses and tracker reconciled. An altered summary was rejected."
+  }
+]

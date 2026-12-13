@@ -1,0 +1,74 @@
+{
+  "01": {
+    "start": "2026-12-12T16:37:41.199138+00:00",
+    "end": "2026-12-12T16:37:41.230998+00:00",
+    "command": "ws01_nominal_check.py",
+    "code": 0,
+    "stdout": "Seat triangle area                      28800.00 mm^2\nLocator spacing                           300.00 mm\nRound locator radial clearance              0.10 mm\nSlot side clearance                         0.10 mm\nSlot travel per axial direction             2.00 mm\nBolt radial margin, each of 3               0.50 mm\nBolt margin above project minimum           0.30 mm\nSide gap, each of 4 stations                2.00 mm\nFlush, each of 4 stations                   0.00 mm\nPASS: centered nominal geometry and WS-01 hand references agree.\n",
+    "stderr": ""
+  },
+  "02": {
+    "start": "2026-12-12T16:37:41.231305+00:00",
+    "end": "2026-12-12T16:37:41.359658+00:00",
+    "command": "verify_ws02.py WS02_Architecture_Registers.xlsx",
+    "code": 0,
+    "stdout": "PASS  11 component/group records, 57 features, 29 interfaces, 189 contributors and 576 interface\u2013contributor links.\nPASS  Three labelled bolt chains, both 6 mm pin spans, 8 mm flanges and rounded-slot boundary cases.\nPASS  Ideal constraint ranks 3 \u2192 5 \u2192 6, four signed gaps, four paired flush readings and seat-plane extrapolation.\nPASS  Architecture only. All-pose manufacturing conformity and physical inspection remain open.\n",
+    "stderr": ""
+  },
+  "03": {
+    "start": "2026-12-12T16:37:41.359967+00:00",
+    "end": "2026-12-12T16:37:41.660271+00:00",
+    "command": "verify_ws03.py WS03_GDT_Registers.xlsx --baseline ../../10/baseline/early/WS02_Architecture_Registers.xlsx --self-test",
+    "code": 0,
+    "stdout": "PASS  Eight accepted WS-02 field groups, including 57 features, 29 interfaces, 189 contributors, 576 links and four stations.\nPASS  Six datums, 35 provisions, 12 inspection methods, seven open-item dispositions, feature/control ownership and stage status.\nPASS  Ideal ranks 3/5/6, directional clocking, 13 nominal coordinate transfers, slot ends, three centred bolt margins and four gap/flush stations.\nPASS  All 7 deliberate edits were rejected.\nScope: analytical and logical strategy verification. Licensed drawing review and physical qualification remain open.\n",
+    "stderr": ""
+  },
+  "04": {
+    "start": "2026-12-12T16:37:41.660750+00:00",
+    "end": "2026-12-12T16:37:42.206425+00:00",
+    "command": "verify_ws04.py --workbook WS04_Dimensional_Stackup_Registers.xlsx --self-test",
+    "code": 0,
+    "stdout": "Accepted geometry (mm): tray 400 \u00d7 260, opening 264, flange 8, straight guide overlap 6.\nSupport XY: ((-160, -90), (-160, 90), (160, 0))   Pin XY: ((-150, -55), (150, -55))   Hole / pin / slot width / length: 10.20 / 10.00 / 10.20 / 14.00.\nStation       lambda1     lambda2     lambda3        gap     flush\nRL         -0.16875     1.23125    -0.06250       2.00      0.00\nRR          1.23125    -0.16875    -0.06250       2.00      0.00\nFL         -0.73125     0.66875     1.06250       2.00      0.00\nFR          0.66875    -0.73125     1.06250       2.00      0.00\nP1 c=0.10, P2 a=1.90, c=0.10 and axial travel=2.00 mm. All three centred bolt margins=0.50 mm.\nPASS  Independent area/plane, signed perturbations, rounded slot, diagonal bolt case, asymmetric intervals and common causes.\nPASS  189 original contributor records and 29 interface/control mappings. All 69 workbook checks passed.\nPASS  501 signed coefficients checked against positive, negative and central perturbations; 96 symbolic bound groups reconciled.\nPASS  Six altered records rejected in memory. Issued files untouched.\nScope: centred nominal, local scalar derivatives and interval algebra. Manufactured assembly feasibility remains open.\n",
+    "stderr": ""
+  },
+  "05": {
+    "start": "2026-12-12T16:37:42.206664+00:00",
+    "end": "2026-12-12T16:37:43.310838+00:00",
+    "command": "verify_ws05.py --workbook WS05_WorstCase_Model_Registers.xlsx",
+    "code": 0,
+    "stdout": "PASS  Nominal geometry, 123 provisional primitive allocations, input guards and altered-record tests.\nPASS  Independent seat-area weights and signed perturbations, exact seat contacts and shared setup.\nPASS  Rounded end, finite tilt, inclined ellipse, interval angular bounds and nested pose slices.\nPASS  1368 physical sweep points; 25 joint cases; global enclosures and station ordering.\nPASS  Reachable B3 counterexample proves the DTE-01 service verdict is FAIL.\nPASS  Issued workbook, crosswalks, schedule, decision cells and tracker.\n",
+    "stderr": ""
+  },
+  "06": {
+    "start": "2026-12-12T16:37:43.311194+00:00",
+    "end": "2026-12-12T16:37:47.131428+00:00",
+    "command": "verify_ws06.py --workbook WS06_Statistical_Distribution_Registers.xlsx",
+    "code": 0,
+    "stdout": "PASS  V01  Issued sources and traceability  123 / 189 / 501\nPASS  V02  Marginals  2.00502401688965e-16\nPASS  V03  80/128-node quadrature  9.962877745017806e-11\nPASS  V04  Uniform copula identity  -0.06303680217613884\nPASS  V05  12 scenarios \u00d7 4 matrices  0.3945452964573698\nPASS  V06  Deliberately altered matrices  4 rejected; singular PSD accepted\nPASS  V07  8 \u00d7 123 signed geometry derivatives  4.85176052382897e-09\nPASS  V08  Independent seat-plane and covariance identities  Four flush rows, 8 \u00d7 8 covariance and 12 seat/land blocks\nPASS  V09  Keyed generator and reuse  Two distinct synthetic part pair identities\nPASS  V10  B3 isolated contrast  0.004073055735813635\nPASS  V11  Three-state event and WS-05 regression  PASS / UNRESOLVED / FAIL\nPASS  V12  Metrology and outer parameter layers  Repeated readings and mixture identities\nPASS  Issued workbook matrices, crosswalks, checks, station moments and tracker.\nScope: statistical architecture and deterministic checks. Manufacturing evidence and production release remain OPEN.\n",
+    "stderr": ""
+  },
+  "10": {
+    "start": "2026-12-12T16:37:47.131940+00:00",
+    "end": "2026-12-12T16:37:54.664612+00:00",
+    "command": "verify_ws10.py",
+    "code": 0,
+    "stdout": "COMPLETED / VERIFIED \u2014 PROCESS CAPABILITY FRAMEWORK\nPRODUCTION CAPABILITY STATUS: NOT ESTABLISHED\nSYNTHETIC DEMONSTRATION \u2014 NOT PRODUCTION DATA \u2014 NOT A CAPABILITY RESULT.\n\nV01  PASS  All early-source fingerprints and sealed WS-09/08/07/06 manifests match.\nV02  PASS  189 inherited contributor identities, 123 primitives, 501 sensitivities, 216 characteristics, five candidate records and tracker reconcile.\nV03  PASS  All four physical tables are empty. Three production/measurement entry points hold without authority; every index is unavailable.\nV04  PASS  Software-only safeguard tests passed, including changed raw input, invalid origin/units, unqualified MSA, unsupported limits and unstable process.\nV05  PASS  Independent unequal-size pooled variance, overall sample variance, unilateral indices, confidence intervals and planning precision agree.\nV06  PASS  Pair identity, proper common-frame transform, strict witness failure, guarded global conformance, empty seating and centered-pose safeguards verified.\nV07  PASS  19 worksheet bodies, four annexes, summary formula values, filterable registers and tracker reconcile to Python issue tables.\nV08  PASS  Word engineering record opens; original requirements, disposition and evidence boundaries are present.\nV09  PASS  Independent replay reopens all nine workstreams. The normal verifier also checks every issued payload against SHA256SUMS.txt.\n\n16 unit tests; 216 characteristics; 19 sheets; 10471 workbook data cells.\n166 source fingerprints. Zero actual production or qualified laboratory observations.\n65 issued payload checksums matched.\n",
+    "stderr": ""
+  },
+  "11": {
+    "start": "2026-12-12T16:37:54.665240+00:00",
+    "end": "2026-12-12T16:38:04.171834+00:00",
+    "command": "verify_ws11.py",
+    "code": 0,
+    "stdout": "PASS | 94 SHA-256 payload digests\nPASS | 57 features, 29 interfaces, 189 contributors, 576 links, 95 confirmed dimensions and 13 reference points\nPASS | Office containers, report structure and digest, worksheet controls and cached results\nPASS | AP242 assembly and 10 part STEP files, 116 geometric checks, 45 pairs and continuous entry sweep\nVerified scope: packaged nominal CAD and digital evidence. Manual NX and physical validation pending.\n",
+    "stderr": ""
+  },
+  "12": {
+    "start": "2026-12-12T16:38:04.172405+00:00",
+    "end": "2026-12-12T16:38:31.165635+00:00",
+    "command": "WS12_Verify_Closure.py",
+    "code": 0,
+    "stdout": "{\n  \"release_checks\": \"PASSED\",\n  \"revision\": \"0.2\",\n  \"disposition\": \"CLOSED WITH LIMITATIONS\",\n  \"workstream_verification\": \"PARTIAL\",\n  \"environment\": {\n    \"python\": \"3.12.16\",\n    \"platform\": \"Linux x86_64\",\n    \"cadquery\": \"2.7.0\",\n    \"cadquery-ocp\": \"7.8.1.1.post1\",\n    \"vtk\": \"9.3.1\",\n    \"numpy\": \"2.3.5\",\n    \"openpyxl\": \"3.1.5\"\n  },\n  \"checks\": [\n    {\n      \"check\": \"Stage 2 package\",\n      \"exit_code\": 0,\n      \"evidence\": \"VERIFIED | Package payload hashes 25\"\n    },\n    {\n      \"check\": \"Stage 2 issued geometry\",\n      \"exit_code\": 0,\n      \"evidence\": \"VERIFIED | Issued comparison only, 13 transforms, 10 valid solids and 16 interior targets\"\n    },\n    {\n      \"check\": \"Stage 2 source guards\",\n      \"exit_code\": 0,\n      \"evidence\": \"Ran 3 tests in 0.218s\"\n    },\n    {\n      \"check\": \"Original release\",\n      \"exit_code\": 0,\n      \"evidence\": \"VERIFIED | Issued only: 13 nodes, 10 solids, 24 results, 48 points and independent statistics\"\n    },\n    {\n      \"check\": \"Revision 0.2 regression tests\",\n      \"exit_code\": 0,\n      \"evidence\": \"Ran 12 tests in 2.000s\"\n    },\n    {\n      \"check\": \"Earlier issued trial\",\n      \"exit_code\": 0,\n      \"evidence\": \"COMPLETED AND INDEPENDENTLY VERIFIED ISSUED COMPARISON ONLY 24 automated samples\"\n    },\n    {\n      \"check\": \"Fresh extraction\",\n      \"exit_code\": 0,\n      \"evidence\": \"ISSUED COMPARISON ONLY 3bf89d57926de9d3a5f1a9debb190c292fdb07d56ae7044d866f75ba3d1f7315\"\n    },\n    {\n      \"check\": \"Fresh verification\",\n      \"exit_code\": 0,\n      \"evidence\": \"COMPLETED AND INDEPENDENTLY VERIFIED ISSUED COMPARISON ONLY 24 automated samples\"\n    }\n  ],\n  \"manifest_payloads\": {\n    \"closure\": 26,\n    \"original\": 39,\n    \"stage2\": 25\n  },\n  \"history\": {\n    \"reference_inventory\": 371,\n    \"matched\": 364,\n    \"workstation_pending\": 7,\n    \"working_files\": 54,\n    \"mode\": \"Reconciled archived audit receipts\",\n    \"evidence_index\": 19,\n    \"predecessor_manifest_entries\": 296,\n    \"selected_members\": 76\n  },\n  \"rebuilt\": {\n    \"reported_bytes\": 196006,\n    \"reported_sha256\": \"1e9948e416f231e56ac1bd3e07ba6b0b2a67273ede94e01ef9d516ab986491d1\",\n    \"transcribed_cells\": 24,\n    \"comparison\": \"All reported cells match issued values at six decimals in mm\",\n    \"independent_verification\": \"OPERATOR REPORTED PASS\",\n    \"current_bytes_and_raw_run\": \"PENDING\"\n  },\n  \"issued\": {\n    \"sha256\": \"3bf89d57926de9d3a5f1a9debb190c292fdb07d56ae7044d866f75ba3d1f7315\",\n    \"bytes\": 196003,\n    \"valid_solids\": 10,\n    \"nodes\": 13,\n    \"endpoint_observations\": 48,\n    \"signed_values_mm\": {\n      \"GAP-RL\": [\n        2.0,\n        2.0,\n        2.0\n      ],\n      \"GAP-RR\": [\n        2.0,\n        2.0,\n        2.0\n      ],\n      \"GAP-FL\": [\n        2.0,\n        2.0,\n        2.0\n      ],\n      \"GAP-FR\": [\n        2.0,\n        2.0,\n        2.0\n      ],\n      \"FLUSH-RL\": [\n        0.0,\n        0.0,\n        0.0\n      ],\n      \"FLUSH-RR\": [\n        0.0,\n        0.0,\n        0.0\n      ],\n      \"FLUSH-FL\": [\n        0.0,\n        0.0,\n        0.0\n      ],\n      \"FLUSH-FR\": [\n        0.0,\n        0.0,\n        0.0\n      ]\n    },\n    \"independent\": {\n      \"status\": \"COMPLETED AND INDEPENDENTLY VERIFIED\",\n      \"scope\": \"ISSUED COMPARISON ONLY\",\n      \"method\": \"XDE placement and solid membership bisection, same kernel family\",\n      \"rechecked_rows\": 24,\n      \"max_point_difference_mm\": 8.731149137020111e-10,\n      \"threshold_mm\": 1e-06,\n      \"boundary_check_mm\": {\n        \"GAP-RL\": 1.999999999155989,\n        \"GAP-RR\": 1.999999999155989,\n        \"GAP-FL\": 1.999999999155989,\n        \"GAP-FR\": 1.999999999155989,\n        \"FLUSH-RL\": -5.820766091346741e-10,\n        \"FLUSH-RR\": -5.820766091346741e-10,\n        \"FLUSH-FL\": 0.0,\n        \"FLUSH-FR\": 0.0\n      },\n      \"mean_minus_nominal_mm\": {\n        \"GAP-RL\": 0.0,\n        \"GAP-RR\": 0.0,\n        \"GAP-FL\": 0.0,\n        \"GAP-FR\": 0.0,\n        \"FLUSH-RL\": 0.0,\n        \"FLUSH-RR\": 0.0,\n        \"FLUSH-FL\": 0.0,\n        \"FLUSH-FR\": 0.0\n      },\n      \"outside_numerical_comparison\": [],\n      \"NX_identity\": \"NOT ESTABLISHED\",\n      \"physical_metrology\": \"NOT ESTABLISHED\"\n    },\n    \"matched_replay_sha256\": {\n      \"numerical.json\": \"0a48fb4f3fb8c4a3a1d8a8d7ecd0a07a4a6ab9853d4ea7ce941f6d035c243c31\",\n      \"independent.json\": \"d06f10e3c093b4985fdcfc52631391d3fd7f63bf5edb8bb6cb6c24fb50d634d9\",\n      \"statistics_mm.csv\": \"760c578e706d1e07c4d8252f30c56b8b8cc69b92541ba1ae5a0d234572ccb7bc\",\n      \"WS12_run_report.txt\": \"78ab3c0d5d9b4f45133b70b308c6f497963d4dc3c036f3e1e945be51dd608198\"\n    }\n  },\n  \"records\": {\n    \"report_sections\": 12,\n    \"blank_sign_off_rows\": 4,\n    \"tracker_rows\": 14,\n    \"changed\": [\n      \"WS-12\"\n    ],\n    \"WS-13\": \"NOT STARTED\",\n    \"workstation_references\": 16,\n    \"open_items\": {\n      \"PENDING\": 4,\n      \"DEFERRED\": 6,\n      \"NOT ESTABLISHED\": 4\n    }\n  },\n  \"limits\": {\n    \"Designcenter_import_and_frame\": \"PENDING\",\n    \"human_selections\": \"DEFERRED\",\n    \"physical_gauge_RR\": \"NOT ESTABLISHED\",\n    \"physical_metrology\": \"NOT ESTABLISHED\",\n    \"manufacturing_variation\": \"NOT ESTABLISHED\",\n    \"production_capability\": \"NOT ESTABLISHED\",\n    \"production_limits\": \"OPEN\",\n    \"sign_off\": \"PENDING\"\n  }\n}\n",
+    "stderr": ""
+  }
+}

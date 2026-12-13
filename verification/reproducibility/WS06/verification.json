@@ -1,0 +1,86 @@
+[
+  [
+    "V01",
+    "Issued sources and traceability",
+    "123 / 189 / 501",
+    "SHA-256 checks, unique IDs, open production fields",
+    "PASS"
+  ],
+  [
+    "V02",
+    "Marginals",
+    2.00502401688965e-16,
+    "Max relative variance mismatch < 1e-11, five inverse-CDF checks per distinct parameterization",
+    "PASS"
+  ],
+  [
+    "V03",
+    "80/128-node quadrature",
+    9.962877745017806e-11,
+    "Maximum absolute Pearson difference < 3e-9",
+    "PASS"
+  ],
+  [
+    "V04",
+    "Uniform copula identity",
+    -0.06303680217613884,
+    "Pearson = 6 asin(latent rho/2) / pi",
+    "PASS"
+  ],
+  [
+    "V05",
+    "12 scenarios \u00d7 4 matrices",
+    0.3945452964573698,
+    "Positive normalized minimum eigenvalue and Cholesky reconstruction on each",
+    "PASS"
+  ],
+  [
+    "V06",
+    "Deliberately altered matrices",
+    "4 rejected; singular PSD accepted",
+    "No silent jitter or nearest-matrix substitution",
+    "PASS"
+  ],
+  [
+    "V07",
+    "8 \u00d7 123 signed geometry derivatives",
+    4.85176052382897e-09,
+    "\u00b10.002 half-width tests; max error per half-width < 1e-7 mm",
+    "PASS"
+  ],
+  [
+    "V08",
+    "Independent seat-plane and covariance identities",
+    "Four flush rows, 8 \u00d7 8 covariance and 12 seat/land blocks",
+    "Barycentric solve, joint block PSD, full seat/land cross term and factor-space multiplication",
+    "PASS"
+  ],
+  [
+    "V09",
+    "Keyed generator and reuse",
+    "Two distinct synthetic part pair identities",
+    "Same seed replays, unchanged cradle/hardware reused; one physical origin and level per component",
+    "PASS"
+  ],
+  [
+    "V10",
+    "B3 isolated contrast",
+    0.004073055735813635,
+    "Independent density integral; uniform-box triangle law; equal-SD support check",
+    "PASS"
+  ],
+  [
+    "V11",
+    "Three-state event and WS-05 regression",
+    "PASS / UNRESOLVED / FAIL",
+    "Empty Q, false-pass and unreachable-witness tests; 0.14 mm, ~0.09540 mm and lower bounds reproduced",
+    "PASS"
+  ],
+  [
+    "V12",
+    "Metrology and outer parameter layers",
+    "Repeated readings and mixture identities",
+    "Shared remount survives averaging; missing parameters rejected; total covariance = within + between",
+    "PASS"
+  ]
+]

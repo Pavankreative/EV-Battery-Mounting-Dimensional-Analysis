@@ -1,0 +1,97 @@
+[
+  {
+    "id": "V01",
+    "result": "PASS",
+    "check": "Accepted archive and all 22 member hashes matched. An altered manifest was rejected."
+  },
+  {
+    "id": "V02",
+    "result": "PASS",
+    "check": "All 12 WS-06 verification groups and the issued WS-06 workbook audit passed."
+  },
+  {
+    "id": "V03",
+    "result": "PASS",
+    "check": "Fixed seed/ID replay and changed-seed discrimination passed."
+  },
+  {
+    "id": "V04",
+    "result": "PASS",
+    "check": "New cradle, tray or hardware serial changed its own sample and preserved the two reused components."
+  },
+  {
+    "id": "V05",
+    "result": "PASS",
+    "check": "Nominal geometry certified PASS and proven empty Q returned FAIL."
+  },
+  {
+    "id": "V06",
+    "result": "PASS",
+    "check": "The same pair remained UNRESOLVED at a passing trial pose and failed at a certified 0.14 mm B3 pose."
+  },
+  {
+    "id": "V07",
+    "result": "PASS",
+    "check": "Tangency-band and infeasible poses were rejected as failure witnesses."
+  },
+  {
+    "id": "V08",
+    "result": "PASS",
+    "check": "WS-05 B3 search witness reproduced at [0.095398664, 0.095400560] mm."
+  },
+  {
+    "id": "V09",
+    "result": "PASS",
+    "check": "Out-of-domain data and the unbounded-normal geometry scenario were rejected."
+  },
+  {
+    "id": "V10",
+    "result": "PASS",
+    "check": "110,000 distinct scenario/trial records, ordered identity fields, common scenario keys, seeds and within-scenario vector uniqueness verified."
+  },
+  {
+    "id": "V11",
+    "result": "PASS",
+    "check": "All-trial finite/support guards passed in execution. Independently regenerated 104 indices in each scenario and checked all 123 marginal supports."
+  },
+  {
+    "id": "V12",
+    "result": "PASS",
+    "check": "Independent per-trial B3 lower-bound reconstruction matched every certified all-pose PASS. No finite-search pass promotion occurred."
+  },
+  {
+    "id": "V13",
+    "result": "PASS",
+    "check": "Independently audited 46174 candidate poses and their 2 guide, 3 bolt and 8 surface outputs. 2009 stored failures had proven reachability."
+  },
+  {
+    "id": "V14",
+    "result": "PASS",
+    "check": "Every certified failure vector and witness replayed through the sealed WS-05 full-geometry evaluator."
+  },
+  {
+    "id": "V15",
+    "result": "PASS",
+    "check": "All state counts, denominators, solver metrics and 55 convergence prefixes reconcile with raw records. A deliberately altered total failed."
+  },
+  {
+    "id": "V16",
+    "result": "PASS",
+    "check": "Exact binomial endpoints and standard errors matched SciPy binomtest for the issued cases and additional boundary cases."
+  },
+  {
+    "id": "V17",
+    "result": "PASS",
+    "check": "Interrupted and uninterrupted 37-pair runs produced identical full records. Repeating a completed run added no trials. Changed seed rejected."
+  },
+  {
+    "id": "V18",
+    "result": "PASS",
+    "check": "Workbook states for all 110,000 evaluations, primary details, exact bounds, scenario counts and project tracker matched."
+  },
+  {
+    "id": "V19",
+    "result": "PASS",
+    "check": "Full clean replay regenerated all 110,000 realizations, support checks, decisions, poses and five deterministic exports byte for byte."
+  }
+]

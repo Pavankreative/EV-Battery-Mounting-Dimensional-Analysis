@@ -1,0 +1,67 @@
+{
+  "portable_source_references": 411,
+  "stations": {
+    "RL": {
+      "x": -180,
+      "side": 1,
+      "weights": [
+        -0.16875,
+        1.23125,
+        -0.0625
+      ],
+      "yaw_mm_rad": 180
+    },
+    "RR": {
+      "x": -180,
+      "side": -1,
+      "weights": [
+        1.23125,
+        -0.16875,
+        -0.0625
+      ],
+      "yaw_mm_rad": -180
+    },
+    "FL": {
+      "x": 180,
+      "side": 1,
+      "weights": [
+        -0.73125,
+        0.66875,
+        1.0625
+      ],
+      "yaw_mm_rad": -180
+    },
+    "FR": {
+      "x": 180,
+      "side": -1,
+      "weights": [
+        0.66875,
+        -0.73125,
+        1.0625
+      ],
+      "yaw_mm_rad": 180
+    }
+  },
+  "comparison": {
+    "floors_mm": {
+      "A": 0.20461439373532286,
+      "B": 0.20361439430165193,
+      "C2": 0.20361439430165193,
+      "D": 0.20350273836488597,
+      "E": 0.2545027094821038
+    },
+    "max_difference_mm": 7.69939667577546e-14,
+    "margin_E_um": 54.50270948210378,
+    "head_loss_percent": 3.5359681070930766,
+    "seat_loss_percent": 1.5354700216905413,
+    "volume_loss_mm3": 38.87999999999994,
+    "minimum_bolt_E_mm": 0.22138752553869256
+  },
+  "matched": {
+    "identities": 10000,
+    "original_unresolved": 110,
+    "E_above_A": 8845,
+    "A_above_E": 1155
+  },
+  "status": "PASS"
+}

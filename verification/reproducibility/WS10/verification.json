@@ -1,0 +1,74 @@
+{
+  "revision": "0.1",
+  "framework": "COMPLETED / VERIFIED — PROCESS CAPABILITY FRAMEWORK",
+  "production": "PRODUCTION CAPABILITY STATUS: NOT ESTABLISHED",
+  "evidence": "E6 software/archival verification. No E1 or E2 performance measurement supplied.",
+  "software_test_scope": "SYNTHETIC DEMONSTRATION — NOT PRODUCTION DATA — NOT A CAPABILITY RESULT.",
+  "groups": [
+    {
+      "id": "V01",
+      "result": "PASS",
+      "check": "All early-source fingerprints and sealed WS-09/08/07/06 manifests match."
+    },
+    {
+      "id": "V02",
+      "result": "PASS",
+      "check": "189 inherited contributor identities, 123 primitives, 501 sensitivities, 216 characteristics, five candidate records and tracker reconcile."
+    },
+    {
+      "id": "V03",
+      "result": "PASS",
+      "check": "All four physical tables are empty. Three production/measurement entry points hold without authority; every index is unavailable."
+    },
+    {
+      "id": "V04",
+      "result": "PASS",
+      "check": "Software-only safeguard tests passed, including changed raw input, invalid origin/units, unqualified MSA, unsupported limits and unstable process."
+    },
+    {
+      "id": "V05",
+      "result": "PASS",
+      "check": "Independent unequal-size pooled variance, overall sample variance, unilateral indices, confidence intervals and planning precision agree."
+    },
+    {
+      "id": "V06",
+      "result": "PASS",
+      "check": "Pair identity, proper common-frame transform, strict witness failure, guarded global conformance, empty seating and centered-pose safeguards verified."
+    },
+    {
+      "id": "V07",
+      "result": "PASS",
+      "check": "19 worksheet bodies, four annexes, summary formula values, filterable registers and tracker reconcile to Python issue tables."
+    },
+    {
+      "id": "V08",
+      "result": "PASS",
+      "check": "Word engineering record opens; original requirements, disposition and evidence boundaries are present."
+    },
+    {
+      "id": "V09",
+      "result": "PASS",
+      "check": "Independent replay reopens all nine workstreams. The normal verifier also checks every issued payload against SHA256SUMS.txt."
+    }
+  ],
+  "software_tests": 16,
+  "sha256_source_records": 166,
+  "predecessor_manifest_entries": {
+    "WS09": 59,
+    "WS08": 31,
+    "WS07": 25,
+    "WS06": 22
+  },
+  "registered_characteristics": 216,
+  "workbook_sheets": 19,
+  "reconciled_workbook_data_cells": 10471,
+  "report_tables": 9,
+  "physical_rows": {
+    "obs": 0,
+    "pair": 0,
+    "msa": 0,
+    "meta": 0
+  },
+  "WS09_SHA256": "f539d8f75ae8013bbcb4ee1a58af10f39b7678d18c605a1ec1769efacf6454d6",
+  "WS08_SHA256": "581ebd66531b686d4c4d1b804921c508aa950e7c86c83f74eace7a9956114101"
+}
