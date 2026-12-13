@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Cite the engineering study with the commit SHA used for reproduction."
+title: "EV battery mounting assembly — 3D tolerance stack-up, statistical variation and dimensional root-cause analysis"
+authors:
+  - name: "Pavankreative"
+repository-code: "https://github.com/Pavankreative/EV-Battery-Mounting-Dimensional-Analysis"
+date-released: 2026-12-13
+version: "WS-14 revision 1.0"
+type: software

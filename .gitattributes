@@ -1,0 +1,9 @@
+# Preserve issued byte streams on all platforms.
+* -text
+*.zip binary
+*.xlsx binary
+*.docx binary
+*.stl binary
+*.png binary
+*.gif binary
+*.pdf binary
