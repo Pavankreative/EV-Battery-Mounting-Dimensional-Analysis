@@ -1,14 +1,14 @@
-# Master engineering index
+# Engineering project index
 
-**WS-01 through WS-16 · 289 tracked paths · 14 December 2026**
+**Workstreams WS-01 to WS-16 · 289 tracked paths · 14 December 2026**
 
 [Final report](docs/final-engineering-report/WS16_Final_Engineering_Closeout_Report.docx) · [Release notes](RELEASE_NOTES.md) · [Verification manifest](WS16_VERIFICATION_MANIFEST.csv) · [Checksums](verification/checksums/SHA256SUMS.txt)
 
 ## Workstreams
 
-| Stage | Engineering question or method | Technical record | Evidence status |
+| Stage | Engineering question or method | Main report | Closure status |
 |---|---|---|---|
-| [WS-01](workstreams/WS-01_Problem-Definition/README.md) | Problem definition | [Report](workstreams/WS-01_Problem-Definition/WS01_EV_Battery_Tray_Problem_Definition.docx) | Verified within study scope |
+| [WS-01](workstreams/WS-01_Problem-Definition/README.md) | Problem definition | [Report](workstreams/WS-01_Problem-Definition/WS01_EV_Battery_Tray_Problem_Definition.docx) | Verified within stated scope |
 | [WS-02](workstreams/WS-02_Dimensional-Architecture/README.md) | Dimensional architecture | [Report](workstreams/WS-02_Dimensional-Architecture/WS02_Dimensional_Architecture.docx) | Verified within study scope |
 | [WS-03](workstreams/WS-03_GDT-Datum-Strategy/README.md) | GD&T and datums | [Report](workstreams/WS-03_GDT-Datum-Strategy/WS03_GDT_Datum_Strategy.docx) | Verified within study scope |
 | [WS-04](workstreams/WS-04_1D-Stack-Up/README.md) | One-dimensional stacks | [Report](workstreams/WS-04_1D-Stack-Up/WS04_1D_Stackup_Analysis.docx) | Verified within study scope |
@@ -19,19 +19,19 @@
 | [WS-09](workstreams/WS-09_B3-Root-Cause-Tolerance-Allocation/README.md) | B3 root cause and allocation | [Report](workstreams/WS-09_B3-Root-Cause-Tolerance-Allocation/WS09_B3_Root_Cause_and_Functional_Tolerance_Allocation_Report.docx) | Verified within study scope |
 | [WS-10](workstreams/WS-10_Process-Capability/README.md) | Capability framework | [Report](workstreams/WS-10_Process-Capability/WS10_Process_Capability_and_Manufacturing_Readiness_Report.docx) | Verified within study scope |
 | [WS-11](workstreams/WS-11_Parametric-CAD/README.md) | Parametric assembly | [Report](workstreams/WS-11_Parametric-CAD/WS11_CAD_Assembly_Report.docx) | Verified within study scope |
-| [WS-12](workstreams/WS-12_Gap-and-Flush/README.md) | Gap and flush | [Report](workstreams/WS-12_Gap-and-Flush/WS12_Formal_Engineering_Closure_Report.docx) | Partial, closed with limitations |
-| [WS-13](workstreams/WS-13_Design-Improvement/README.md) | Design comparison | [Report](workstreams/WS-13_Design-Improvement/WS13_Design_Improvement_Report.docx) | Digital scope verified |
+| [WS-12](workstreams/WS-12_Gap-and-Flush/README.md) | Gap and flush | [Report](workstreams/WS-12_Gap-and-Flush/WS12_Formal_Engineering_Closure_Report.docx) | Partial, with limitations |
+| [WS-13](workstreams/WS-13_Design-Improvement/README.md) | Design comparison | [Report](workstreams/WS-13_Design-Improvement/WS13_Design_Improvement_Report.docx) | Digital checks completed |
 | [WS-14](workstreams/WS-14_Final-Engineering-Closure/README.md) | Frozen project baseline | [Report](docs/final-engineering-report/WS14_Final_Engineering_Project_Report.docx) | Digital scope verified |
-| [WS-15](workstreams/WS-15_Independent-3D-Variation/README.md) | Independent 3D variation | [Report](workstreams/WS-15_Independent-3D-Variation/WS15_Engineering_Report.docx) | Computational scope verified |
-| [WS-16](workstreams/WS-16_Engineering-Closeout/README.md) | Final closeout | [Report](docs/final-engineering-report/WS16_Final_Engineering_Closeout_Report.docx) | Closed with engineering limitations |
+| [WS-15](workstreams/WS-15_Independent-3D-Variation/README.md) | Independent 3D variation | [Report](workstreams/WS-15_Independent-3D-Variation/WS15_Engineering_Report.docx) | Computational checks completed |
+| [WS-16](workstreams/WS-16_Engineering-Closeout/README.md) | Final closeout | [Report](docs/final-engineering-report/WS16_Final_Engineering_Closeout_Report.docx) | Closed with limitations |
 
-## Review routes
+## Where to start
 
-- **Design selection.** Start with the [five-option comparison](analysis/design-improvement/decision.csv), the [input budget](analysis/design-improvement/enclosure.json) and the [B3 profile controls](docs/methodology/README.md).
-- **Geometry.** Inspect the [Round STEP](cad/assemblies/Round/WS13_Round_Assembly.step) and [E STEP](cad/assemblies/E/WS13_E_Assembly.step). Rotate the [mesh model](visualizations/interactive/assembly.html) and compare the [probe records](analysis/gap-flush/extractions.csv).
-- **Statistics.** Follow the [input schedule](data/synthetic/STS_Parameter_Schedule.csv), [refinement labels](data/synthetic/classification_transitions.csv), [trial crosswalk](data/synthetic/trials.csv), [workbook](registers/tolerance/WS15_Analysis.xlsx) and [fresh dashboard](visualizations/interactive/WS15_Dashboard.html).
-- **Replay.** Use the [instructions](docs/methodology/README.md), [repository gate](tests/verification/check.py), [closure replay](tests/verification/replay.py), [WS-15 comparison](tests/verification/ws16.py) and [machine record](verification/reproducibility/WS16_checks.json).
-- **Provenance.** Read the [archive guide](archive/README.md), [source map](verification/evidence-index/source-to-repository.csv) and [original member ledger](verification/evidence-index/members.csv). Executable layouts are preserved inside the packages. The standalone source tree supports inspection.
+- **Design decision.** Start with the [five-option comparison](analysis/design-improvement/decision.csv), the [input budget](analysis/design-improvement/enclosure.json) and the [B3 profile controls](docs/methodology/README.md).
+- **CAD geometry.** Inspect the [Round STEP](cad/assemblies/Round/WS13_Round_Assembly.step) and [E STEP](cad/assemblies/E/WS13_E_Assembly.step). Rotate the [mesh model](visualizations/interactive/assembly.html) and compare the [probe records](analysis/gap-flush/extractions.csv).
+- **Statistical model.** Follow the [input schedule](data/synthetic/STS_Parameter_Schedule.csv), [refinement labels](data/synthetic/classification_transitions.csv), [trial crosswalk](data/synthetic/trials.csv), [workbook](registers/tolerance/WS15_Analysis.xlsx) and [fresh dashboard](visualizations/interactive/WS15_Dashboard.html).
+- **Reproduction.** Use the [instructions](docs/methodology/README.md), [repository gate](tests/verification/check.py), [closure replay](tests/verification/replay.py), [WS-15 comparison](tests/verification/ws16.py) and [machine record](verification/reproducibility/WS16_checks.json).
+- **Source history.** Read the [archive guide](archive/README.md), [source map](verification/evidence-index/source-to-repository.csv) and [original member ledger](verification/evidence-index/members.csv). Executable layouts are preserved inside the packages. The standalone source tree supports inspection.
 
 ## Inside the WS-15 packages
 
@@ -40,9 +40,9 @@
 | [Primary issue](archive/WS15_Reproducibility.zip) | `run.py`, `verification/verify.py`, `verification/compare_panels.py`, `verification/check_workbook.py` | `dv/` modules, `exchange/` STEP and GEO, `reference/`, `results/` trial tables and three STEP witnesses, `deliverables/` report and workbook. [All 143 paths](verification/evidence-index/WS15_SHA256SUMS.txt) |
 | [Rev02 companion](archive/WS15_Rev02_companion.zip) | `run.py`, `verify_partition.py` and `framework/` with shared WS-14 restored by the wrapper | `config/`, `frozen/WS15_checkpoint01/`, `execution/results/`, `execution/verification/`, `reports/` and the 200-entry original inventory `issued_SHA256SUMS.txt` |
 
-## Repository catalogue
+## Repository contents
 
-Expand a section for exact paths. The [verification manifest](WS16_VERIFICATION_MANIFEST.csv) lists additions, changes and preserved items against the published parent.
+The sections below list the tracked files by type. The [verification manifest](WS16_VERIFICATION_MANIFEST.csv) lists additions, changes and preserved items against the published parent.
 
 <details>
 <summary>Release and attribution · 10</summary>
