@@ -9,19 +9,19 @@
 | Stage | Engineering question or method | Main report | Closure status |
 |---|---|---|---|
 | [WS-01](workstreams/WS-01_Problem-Definition/README.md) | Problem definition | [Report](workstreams/WS-01_Problem-Definition/WS01_EV_Battery_Tray_Problem_Definition.docx) | Verified within stated scope |
-| [WS-02](workstreams/WS-02_Dimensional-Architecture/README.md) | Dimensional architecture | [Report](workstreams/WS-02_Dimensional-Architecture/WS02_Dimensional_Architecture.docx) | Verified within study scope |
-| [WS-03](workstreams/WS-03_GDT-Datum-Strategy/README.md) | GD&T and datums | [Report](workstreams/WS-03_GDT-Datum-Strategy/WS03_GDT_Datum_Strategy.docx) | Verified within study scope |
-| [WS-04](workstreams/WS-04_1D-Stack-Up/README.md) | One-dimensional stacks | [Report](workstreams/WS-04_1D-Stack-Up/WS04_1D_Stackup_Analysis.docx) | Verified within study scope |
-| [WS-05](workstreams/WS-05_Multidimensional-Worst-Case/README.md) | Worst case and feasibility | [Report](workstreams/WS-05_Multidimensional-Worst-Case/WS05_Multidimensional_WorstCase_Analysis.docx) | Verified within study scope |
-| [WS-06](workstreams/WS-06_Statistical-Tolerance-Architecture/README.md) | Statistical assumptions | [Report](workstreams/WS-06_Statistical-Tolerance-Architecture/WS06_Statistical_Tolerance_Architecture.docx) | Verified within study scope |
-| [WS-07](workstreams/WS-07_Monte-Carlo-Simulation/README.md) | Monte Carlo | [Report](workstreams/WS-07_Monte-Carlo-Simulation/WS07_Monte_Carlo_Assembly_Reliability_Report.docx) | Verified within study scope |
-| [WS-08](workstreams/WS-08_Continuous-Yaw-Refinement/README.md) | Continuous yaw | [Report](workstreams/WS-08_Continuous-Yaw-Refinement/WS08_B3_Clearance_Bound_Refinement_Report.docx) | Verified within study scope |
-| [WS-09](workstreams/WS-09_B3-Root-Cause-Tolerance-Allocation/README.md) | B3 root cause and allocation | [Report](workstreams/WS-09_B3-Root-Cause-Tolerance-Allocation/WS09_B3_Root_Cause_and_Functional_Tolerance_Allocation_Report.docx) | Verified within study scope |
-| [WS-10](workstreams/WS-10_Process-Capability/README.md) | Capability framework | [Report](workstreams/WS-10_Process-Capability/WS10_Process_Capability_and_Manufacturing_Readiness_Report.docx) | Verified within study scope |
-| [WS-11](workstreams/WS-11_Parametric-CAD/README.md) | Parametric assembly | [Report](workstreams/WS-11_Parametric-CAD/WS11_CAD_Assembly_Report.docx) | Verified within study scope |
+| [WS-02](workstreams/WS-02_Dimensional-Architecture/README.md) | Dimensional architecture | [Report](workstreams/WS-02_Dimensional-Architecture/WS02_Dimensional_Architecture.docx) | Verified within stated scope |
+| [WS-03](workstreams/WS-03_GDT-Datum-Strategy/README.md) | GD&T and datums | [Report](workstreams/WS-03_GDT-Datum-Strategy/WS03_GDT_Datum_Strategy.docx) | Verified within stated scope |
+| [WS-04](workstreams/WS-04_1D-Stack-Up/README.md) | One-dimensional stacks | [Report](workstreams/WS-04_1D-Stack-Up/WS04_1D_Stackup_Analysis.docx) | Verified within stated scope |
+| [WS-05](workstreams/WS-05_Multidimensional-Worst-Case/README.md) | Worst case and feasibility | [Report](workstreams/WS-05_Multidimensional-Worst-Case/WS05_Multidimensional_WorstCase_Analysis.docx) | Verified within stated scope |
+| [WS-06](workstreams/WS-06_Statistical-Tolerance-Architecture/README.md) | Statistical assumptions | [Report](workstreams/WS-06_Statistical-Tolerance-Architecture/WS06_Statistical_Tolerance_Architecture.docx) | Verified within stated scope |
+| [WS-07](workstreams/WS-07_Monte-Carlo-Simulation/README.md) | Monte Carlo | [Report](workstreams/WS-07_Monte-Carlo-Simulation/WS07_Monte_Carlo_Assembly_Reliability_Report.docx) | Verified within stated scope |
+| [WS-08](workstreams/WS-08_Continuous-Yaw-Refinement/README.md) | Continuous yaw | [Report](workstreams/WS-08_Continuous-Yaw-Refinement/WS08_B3_Clearance_Bound_Refinement_Report.docx) | Verified within stated scope |
+| [WS-09](workstreams/WS-09_B3-Root-Cause-Tolerance-Allocation/README.md) | B3 root cause and allocation | [Report](workstreams/WS-09_B3-Root-Cause-Tolerance-Allocation/WS09_B3_Root_Cause_and_Functional_Tolerance_Allocation_Report.docx) | Verified within stated scope |
+| [WS-10](workstreams/WS-10_Process-Capability/README.md) | Capability framework | [Report](workstreams/WS-10_Process-Capability/WS10_Process_Capability_and_Manufacturing_Readiness_Report.docx) | Verified within stated scope |
+| [WS-11](workstreams/WS-11_Parametric-CAD/README.md) | Parametric assembly | [Report](workstreams/WS-11_Parametric-CAD/WS11_CAD_Assembly_Report.docx) | Verified within stated scope |
 | [WS-12](workstreams/WS-12_Gap-and-Flush/README.md) | Gap and flush | [Report](workstreams/WS-12_Gap-and-Flush/WS12_Formal_Engineering_Closure_Report.docx) | Partial, with limitations |
 | [WS-13](workstreams/WS-13_Design-Improvement/README.md) | Design comparison | [Report](workstreams/WS-13_Design-Improvement/WS13_Design_Improvement_Report.docx) | Digital checks completed |
-| [WS-14](workstreams/WS-14_Final-Engineering-Closure/README.md) | Frozen project baseline | [Report](docs/final-engineering-report/WS14_Final_Engineering_Project_Report.docx) | Digital scope verified |
+| [WS-14](workstreams/WS-14_Final-Engineering-Closure/README.md) | Frozen project baseline | [Report](docs/final-engineering-report/WS14_Final_Engineering_Project_Report.docx) | Digital checks completed |
 | [WS-15](workstreams/WS-15_Independent-3D-Variation/README.md) | Independent 3D variation | [Report](workstreams/WS-15_Independent-3D-Variation/WS15_Engineering_Report.docx) | Computational checks completed |
 | [WS-16](workstreams/WS-16_Engineering-Closeout/README.md) | Final closeout | [Report](docs/final-engineering-report/WS16_Final_Engineering_Closeout_Report.docx) | Closed with limitations |
 
