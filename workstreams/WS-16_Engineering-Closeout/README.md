@@ -4,6 +4,18 @@
 
 [Closeout report](../../docs/final-engineering-report/WS16_Final_Engineering_Closeout_Report.docx) · [Completion matrix](../README.md) · [Engineering index](../../MASTER_ENGINEERING_INDEX.md) · [Release notes](../../RELEASE_NOTES.md) · [Verification manifest](../../WS16_VERIFICATION_MANIFEST.csv) · [Execution evidence](../../verification/reproducibility/WS16_checks.json)
 
+## Evidence status at close
+
+| Item | Status |
+|---|---|
+| Independent Python variation analysis | Verified within the recorded test scope |
+| STEP geometry and CAD regeneration | Verified within the recorded regeneration checks |
+| Native 3DCS simulations | 0 executions |
+| Human-selected NX measurements | Pending operator execution |
+| Browser-specific visual layout | Pending |
+
+The first two rows refer to computational checks in this repository. They do not replace native NX measurements or a licensed 3DCS run.
+
 ## Repository and source files
 
 The audit started from public main at [acfbcd9](https://github.com/Pavankreative/EV-Battery-Mounting-Dimensional-Analysis/commit/acfbcd957ffa0d5e090a825eefcd2fd3a042da93). That tree contained 272 paths and WS-01 through WS-14. The release uses a clean checkout and verified project archives. The Windows project volume was outside the execution environment. The issued STEP is the reproducible WS-12 reference. The operator reported a separate 196,006-byte rebuild with SHA-256 `1e9948e416f231e56ac1bd3e07ba6b0b2a67273ede94e01ef9d516ab986491d1`. The local rebuild and manual selection history require separate evidence.
