@@ -2,6 +2,8 @@
 
 **Revision 0.1 · 12 December 2026 · PENDING OPERATOR EXECUTION**
 
+**Current status:** This file is an operator procedure, not a completed NX measurement record. Human-selected NX measurements have not been entered. Native import, face/entity selection and measurement evidence remain pending until an operator runs the checks in Siemens NX and saves the results.
+
 Use a new verification directory for each import. Keep the source STEP, the two native imports, and the WS-11 and WS-12 records separate. Record the NX edition and build, operator, date, import log, file SHA-256, load status, part units, assembly transform and displayed precision in a copy of `nx_verification/operator_template.csv`. Use millimetres. Blank cells are pending. Retain the original numerical output and screenshots. The numbers below are CAD targets for comparison.
 
 ## 1. Establish identity before selecting faces
@@ -41,5 +43,5 @@ Work in model coordinates. Use fixed-X sections and exact intersections or point
 
 ## 4. Review boundary
 
-Return a copy of the filled CSV, import logs, model identity and screenshots for reconciliation. Manual nominal checks provide import and selection evidence. The all-pose guarantee comes from the analytical model. Gauge R&R, capability, structural validation and drawing release each require their own evidence.
+Return a copy of the filled CSV, import logs, model identity and screenshots for reconciliation. Do not mark the NX workstream complete from the STEP geometry checks alone. The operator must identify the measured entities in NX and retain the displayed numerical results and screenshots. Manual nominal checks provide import and selection evidence. The all-pose guarantee comes from the analytical model. Gauge R&R, capability, structural validation and drawing release each require their own evidence.
 
