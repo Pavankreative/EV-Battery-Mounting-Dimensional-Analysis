@@ -6,7 +6,7 @@ The original tray has a reachable seated pose with **0.140 mm** clearance at B3,
 
 ## Release contents
 
-- The [engineering index] covers all sixteen workstreams and links the reports, registers, code, CAD, results and source archives. The [file manifest](MASTER_ENGINEERING_INDEX.md) connects reports, registers, programs, figures, CAD, numerical exports and source archives. The [file manifest](WS16_VERIFICATION_MANIFEST.csv) describes each check and its limits.
+- The [engineering index](MASTER_ENGINEERING_INDEX.md) links all sixteen workstreams to their reports, registers, code, CAD, results and source archives. The [verification manifest](WS16_VERIFICATION_MANIFEST.csv) lists the release checks and their limits.
 - The [primary WS-15 issue](archive/WS15_Reproducibility.zip) retains its original bytes. The [Rev02 companion](archive/WS15_Rev02_companion.zip) adds an independent implementation, original inputs and selected results. It reuses the tracked WS-14 archive. The two large generated input and screening files regenerate on demand.
 - The [WS-16 replay](tests/verification/ws16.py) checks cross-workstream inputs, 40 common stack fields, two conditional enclosures, the matched diagnostic panels and two distinct populations. [Reproduction](docs/methodology/README.md)
 - The [dashboard](visualizations/interactive/WS15_Dashboard.html) adds 13 distributions and a manipulable assembly. The original [solid viewer](visualizations/interactive/assembly.html) retains Round and E configurations.
