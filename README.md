@@ -1,8 +1,8 @@
-# EV battery mounting assembly | Dimensional analysis
+# EV battery mounting assembly: dimensional analysis
 
-Can a rigid tray seat on its locators and still leave **at least 0.200 mm of radial clearance at every bolt, in every reachable seated pose**?
+This project studies a removable battery tray located by pins and seated on three supports. The main question is whether the tray can reach a seated position while retaining **at least 0.200 mm radial clearance at every bolt, across all reachable seated poses**.
 
-The original round B3 opening admits a pose with just **0.140 mm** of clearance. The selected development design, **Alternative E**, extends the opening along the direction of the mismatch. Its conditional B3 lower bound is **0.254503 mm**. **B2 now governs at 0.221388 mm.**
+The original round B3 opening has a reachable case with **0.140 mm** clearance. Alternative E extends the opening along the X direction. Under the stated profile, registration and fastener assumptions, its conditional B3 lower bound is **0.254503 mm**. B2 becomes the governing location at **0.221388 mm**.
 
 ![Nominal ten-solid tray and cradle in the seated position, with B3 at the front](visualizations/assembly/isometric.png)
 
@@ -20,7 +20,7 @@ The original round B3 opening admits a pose with just **0.140 mm** of clearance.
 
 A removable 400 × 260 mm tray sits between fixed rails with a 264 mm opening. At the centred nominal pose a Ø8 shank has 0.50 mm radial clearance in a Ø9 hole. The pins also allow the seated tray to move. A receiver and bore can each satisfy their individual position assumptions and still lose too much clearance once the tray shifts.
 
-The investigation follows the same interfaces through **16 workstreams**, from nominal geometry and contributor mapping to a reachable counterexample, a design comparison and a reproducible CAD check. [Workstream guide](workstreams/README.md)
+The work is organized into **16 workstreams**. It starts with the interface definition and tolerance contributors, then develops worst-case and statistical models, investigates the B3 failure mechanism, compares design changes and checks the resulting CAD geometry. [Workstream guide](workstreams/README.md)
 
 ## 2. Engineering objectives
 
@@ -170,13 +170,15 @@ The Python solver implements the seated geometry and conditional searches. CAD c
 | Inspect the evidence chain | [Data dictionary](data/data-dictionary/README.md) · [Source mapping](verification/evidence-index/source-to-repository.csv) · [Archive policy](archive/README.md) |
 | Inspect the implementation | [Source](src/) · [Tests](tests/) · [Verification](verification/) |
 
-## 16. Engineering skills demonstrated
+## 16. Methods and tools used
 
-The case combines mechanical design and GD&T with signed stack-up analysis, coupled 3D feasibility, worst-case bounding, Monte Carlo simulation and root-cause investigation. Python automation links the functional allocation to parametric CAD, geometric verification, measurement definitions and traceable technical records.
+The work uses mechanical design, GD&T, signed tolerance stack-ups, constrained 3D geometry, worst-case bounds and Monte Carlo simulation. Python scripts connect the tolerance models to CAD generation, geometry checks and the project records. The repository contains the inputs, source code, generated outputs and verification instructions used in the study.
 
-## 17. Disclaimer
+## 17. Scope and limitations
 
-This portfolio documents a computational engineering study using parametric CAD, analytical geometry, numerical tolerance models and synthetic statistical simulation. Physical datum transfer, metrology, Gauge R&R, structural qualification, manufacturing capability and engineering drawing approval remain outstanding.
+This is a computational engineering study based on parametric CAD, analytical geometry, numerical tolerance models and synthetic statistical populations. It does not report physical validation. Datum-transfer qualification, metrology, Gauge R&R, structural and service qualification, manufacturing capability and engineering drawing approval remain outstanding.
+
+**AI-use note:** AI tools assisted with parts of the coding, analysis workflow and documentation. The repository links the methods, inputs, source files and verification records. Responsibility for the engineering decisions and published claims rests with the project author.
 
 ### References and acknowledgements
 
