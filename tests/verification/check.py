@@ -72,7 +72,7 @@ def integrity():
         if path.endswith((".xlsx",".docx")):
             with ZipFile(ROOT/path) as book:
                 require(book.testzip() is None and "[Content_Types].xml" in book.namelist(), path)
-    print("PASS |",len(ledger),"publication digests, path map, both ZIPs, manifests and Office CRCs")
+    print("PASS |",len(ledger),"publication digests, path map, WS-13/14 manifests and Office CRCs")
     return ledger
 
 
@@ -163,9 +163,29 @@ def presentation(ledger):
                 pic.load()
     require(len(list((ROOT/"animations").rglob("*.gif")))==5,"Animations")
     require(len(list((ROOT/"visualizations").rglob("*.png")))==11,"Views")
-    require(len(list((ROOT/"workstreams").glob("WS-*/README.md")))==14, "Workstream count")
-    require(len(re.findall(r"^## \d+\.",(ROOT/"README.md").read_text(encoding="utf-8"),re.M))==17,"Reader guide")
-    print("PASS |",links,"local Markdown references, 14 workstreams, 11 figures, 5 motion sequences")
+    require(len(list((ROOT/"workstreams").glob("WS-*/README.md")))==16, "Workstream count")
+    readme = (ROOT / "README.md").read_text(encoding="utf-8")
+    sections = re.findall(r"^## (\d+)\.", readme, re.M)
+    require(sections == [str(i) for i in range(1, 18)], "Reader guide")
+    for name in ledger:
+        if name.endswith(".py"):
+            compile((ROOT / name).read_bytes(), name, "exec")
+    report = "docs/final-engineering-report/WS16_Final_Engineering_Closeout_Report.docx"
+    require(report in ledger and "RELEASE_NOTES.md" in ledger, "Closeout documents")
+    master = (ROOT / "MASTER_ENGINEERING_INDEX.md").read_text(encoding="utf-8")
+    records = rows("WS16_VERIFICATION_MANIFEST.csv")
+    require(len(records) == len(ledger) + 1, "File manifest length")
+    require({r["filename"] for r in records} == set(ledger) | {MANIFEST}, "File manifest scope")
+    for r in records:
+        name = r["filename"]
+        require(all(r.values()) and r["evidence_location"] in ledger, name)
+        require("](" + name + ")" in master, "Missing catalogue entry " + name)
+    for n in range(1, 17):
+        require(len(list((ROOT / "workstreams").glob(f"WS-{n:02}_*/README.md"))) == 1, n)
+    package = ROOT / "archive/WS15_Reproducibility.zip"
+    sidecar = Path(str(package) + ".sha256")
+    require(sha256(package.read_bytes()).hexdigest() == sidecar.read_text().split()[0], sidecar)
+    print("PASS |",links,"local Markdown references, 16 workstreams, 11 figures, 5 motion sequences")
 
 
 if __name__=="__main__":

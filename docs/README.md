@@ -1,6 +1,8 @@
 # Reading the technical record
 
-Start with the [one-page decision summary](executive-summary/WS14_Executive_Summary.pdf) or the [21-page engineering report](final-engineering-report/WS14_Final_Engineering_Project_Report.pdf). The PDFs are retained viewing copies. The corresponding [summary DOCX](executive-summary/WS14_Executive_Summary.docx) and [report DOCX](final-engineering-report/WS14_Final_Engineering_Project_Report.docx) are the issued records.
+For the final decision, read the [WS-16 closeout report](final-engineering-report/WS16_Final_Engineering_Closeout_Report.docx) and the [master engineering index](../MASTER_ENGINEERING_INDEX.md).
+
+For the earlier WS-14 baseline, see the [one-page decision summary](executive-summary/WS14_Executive_Summary.pdf) or the [21-page engineering report](final-engineering-report/WS14_Final_Engineering_Project_Report.pdf). The PDFs are retained viewing copies. The corresponding [summary DOCX](executive-summary/WS14_Executive_Summary.docx) and [report DOCX](final-engineering-report/WS14_Final_Engineering_Project_Report.docx) are the issued records.
 
 | Review | Record |
 |---|---|

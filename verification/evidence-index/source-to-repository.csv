@@ -1,10 +1,13 @@
 repository_path,basis,source,bytes,sha256
 .gitattributes,Publication documentation,"WS14 reports, stage records and publication brief",150,e015c19bf0e1107f3604207bc9236e46136142b142719bc8c1bdc86f7a692219
-.gitignore,Publication documentation,"WS14 reports, stage records and publication brief",169,9ae9d5238cdad16f79b90ecbb362bfc92f0cedcd1abc383f3c713de7b3e31885
-CITATION.cff,Publication documentation,"WS14 reports, stage records and publication brief",422,fb78075d37d2ec3b2f02b43b68dbd0442ead817fc418fdcae318c2f940571e20
+.gitignore,Publication documentation,"WS16 / historical WS14 publication, WS15 comparison, verification record and cited vendor material",310,63bbf5b390220d8e42d47f93412df05fc0bbc92bcf7b168a8ace65489f2aa785
+CITATION.cff,Publication documentation,"WS16 / historical WS14 publication, WS15 comparison, verification record and cited vendor material",432,232d41d389bafb7991970a29cbc65ddc81f29396a0a7084a160f58ecaf689f53
 CONTRIBUTING.md,Publication documentation,"WS14 reports, stage records and publication brief",872,4836f05e78430185fe810efa8aacce73d3cef0bca8a2ba74cb6d46af1dfbd5f8
 LICENSE,Publication documentation,"WS14 reports, stage records and publication brief",305,5dde6f7a747a746616f9829f08115ff057a8483f13635cbaf5f71d1fb7f60f6d
-README.md,Publication documentation,"WS14 report, registers, WS13 comparison and verification/reproducibility/publication-full.json",14769,c1e6b173ecf8720587bca526e10063d5d0e3a8431791c51c430f04d9d29ee076
+MASTER_ENGINEERING_INDEX.md,Publication inventory,"WS16 / tracked file census, original ledger and digital verification",34502,c7c5b58835f674828cae6a087fffc2f51b5fd404e1dfb4b70bfff736abfb5f19
+README.md,Publication documentation,"WS16 / historical WS14 publication, WS15 comparison, verification record and cited vendor material",17221,e642031a8250a50144c253af1fca39847c4d6a1b23fa1cc682da6b0e177f18d8
+RELEASE_NOTES.md,Publication documentation,"WS16 / historical WS14 publication, WS15 comparison, verification record and cited vendor material",3960,202d96d7bec34f1e0a8bb6c57d838e1dd6aff710275457db29bd774f5dcda952
+WS16_VERIFICATION_MANIFEST.csv,Publication inventory,"WS16 / tracked file census, original ledger and digital verification",65890,e3d72b63a6dbcf8e6ddba58a2a53f9416bd99de066fa1f8366ff2ee84e05b3a3
 analysis/design-improvement/alternatives.csv,Preserved original,WS14/engineering/WS13/mathematical_models/alternatives.csv,621,0f3cf241884e8d77bb39fb3ce0e1fe89005d4955384eed2e2f56e79474b3fb8f
 analysis/design-improvement/b3_summary.csv,Preserved original,WS14/engineering/WS13/simulations/b3_summary.csv,2313,f21959e2484495c87fa224a7e9babb4e7fd04f725a13ed788f7009536e283bfd
 analysis/design-improvement/decision.csv,Preserved original,WS14/engineering/WS13/registers/decision.csv,1077,76c5a4dc051c51a50c75affa42b30f17fbf8815cb7792d7c74becbeed357706b
@@ -71,9 +74,12 @@ animations/assembly-exploded/assembly-exploded.gif,Publication graphic,src/visua
 animations/insertion-motion/insertion-motion.gif,Publication graphic,src/visualization/plates.py and cited inputs,1070461,a6b3cdc6fda904fc53587aa797c933b52a1ca1a425167bce22a54e922661066b
 animations/locator-constraints/locator-constraints.gif,Publication graphic,src/visualization/plates.py and cited inputs,1038650,4d68ac6f62c851841e7ead52d7235898cf8308da745a681d16f00469b4a62227
 animations/tolerance-variation/tolerance-variation.gif,Publication graphic,src/visualization/plates.py and cited inputs,1060845,58fde557b33cf5fdcaa6d7c832695c152bd9f806e5ea810e4f51ce1b5b74093e
-archive/README.md,Publication documentation,"WS14 reports, stage records and publication brief",2094,1b6beb5471c1441433e0599ae5274f0bef861a1a6dcc55dfc12aeea87378caf4
+archive/README.md,Publication documentation,"WS16 / historical WS14 publication, WS15 comparison, verification record and cited vendor material",3292,6ed0939e8b950c36d07424eb164336dc48a6ac801ec664b5ffeb9ffea7661c98
 archive/WS14_Reproducibility.zip,Preserved original,WS14/WS14_Reproducibility.zip,10664423,2f9fbb25ff5c5201b5ae9454a4511b6638eaac9c1ac6423cf8de28b0d1cd6bc4
 archive/WS14_Reproducibility.zip.sha256,Preserved original,WS14/WS14_Reproducibility.zip.sha256,91,baa627ddf908c8ae72047c2daae2e3145be1fdfcad7239de99311c80acad00d3
+archive/WS15_Reproducibility.zip,Preserved original,WS15 Issue 1.0 / WS15_Reproducibility.zip,6069987,8cea128f1a8807c02b66abe3e5a54ec007d3ce59306aa7d15da023c8d9081954
+archive/WS15_Reproducibility.zip.sha256,Preserved original,WS15 Issue 1.0 / WS15_Reproducibility.zip.sha256,91,489a1ed0c537275d2a6ffe2778d1bbd80d0622466229c6253f89dcd80084f3bc
+archive/WS15_Rev02_companion.zip,Traceable subset,Independent Framework Rev02 / see archive/README.md and the source ZIP digest in WS16_checks.json,1193385,245557078a9747eba6477980b4bf4dba946e81bbf058c24c10f9caf6a567b4be
 archive/archive-index/technical-archives.csv,Publication inventory,"Read-only source audit, canonical member ledger, recovery matches and Git publication tree",3184,dfd7841d2269ec9cf432aa09fbb503e7940c89c06c01ecea794c398cf76b00ae
 archive/predecessor-packages/WS13_Reproducibility.zip,Preserved original,WS13/WS13_Reproducibility.zip,4913107,5f8b233930a3f30d680fe82d122eab8dff40c2b5a6b387c268f64d4bb0e218c5
 archive/predecessor-packages/WS13_Reproducibility.zip.sha256,Preserved original,WS13/WS13_Reproducibility.zip.sha256,91,92ecd03fd7b3ff610939444b4127f9dc328d7933c736aea647140b8cdcdd0233
@@ -112,13 +118,14 @@ data/templates/operator_template.csv,Preserved original,WS14/engineering/WS13/nx
 data/templates/paired_B3_measurement_template.csv,Preserved original,M188 10!/data/paired_B3_measurement_template.csv,583,17233b3d6a07f26e8130afb7d0a13cb53431c5717ec04155f04593048acd1253
 data/templates/process_metadata_template.csv,Preserved original,M189 10!/data/process_metadata_template.csv,360,281af49dca768a1ea3dbd5da9c50a563c5243f1155356ea84a1dfb1904b66d0e
 data/templates/production_measurement_template.csv,Preserved original,M190 10!/data/production_measurement_template.csv,235,64da239ce86b9221b849cd46cc72a8e1633858f2289edae8278854d42ffe6da6
-docs/README.md,Publication documentation,"WS14 reports, stage records and publication brief",1134,1837fb59c15265848ac8a9023635e13c624c889199dcaeb93b2768aacc26119e
+docs/README.md,Publication documentation,"WS16 / historical WS14 publication, WS15 comparison, verification record and cited vendor material",1355,fc6d073ecfe259b502f3aa222e3bba05fff0357fc33635f38f309100ac873064
 docs/engineering-limitations/README.md,Publication documentation,"WS14 reports, stage records and publication brief",1930,09e5f52075b1ee78e8c6bff59a11614a0feb27eb65c18eb366be350179c2d8c4
 docs/executive-summary/WS14_Executive_Summary.docx,Preserved original,WS14/reports/WS14_Executive_Summary.docx,39964,a4b5fe46382328924f38253fafee56d988d7bc2a2e4c24ec5c8d27c60ba1a427
 docs/executive-summary/WS14_Executive_Summary.pdf,Historical rendered review copy,work/ws14/qa/doc1/WS14_Executive_Summary.pdf,90319,f3bdd8befd08390dc63d4996e56f395222d6e9f657a8a2cc650ce4cef57ffbd8
 docs/final-engineering-report/WS14_Final_Engineering_Project_Report.docx,Preserved original,WS14/reports/WS14_Final_Engineering_Project_Report.docx,456681,f377d2f7b9e77fe1853e64e3901d50da03dda79dbc7e9e48f92dc3695eb3bc7b
 docs/final-engineering-report/WS14_Final_Engineering_Project_Report.pdf,Historical rendered review copy,work/ws14/qa/doc0/WS14_Final_Engineering_Project_Report.pdf,865718,4ce450368282b22dc6c18cd7f5fc1f20e63584ab4a8bb1ac14735685ff88d46f
-docs/methodology/README.md,Publication documentation,"WS14 reports, stage records and publication brief",5656,54ea69193b18585dc3499c410d20c3580a84515dcee6ab111ab78d8ad7f0b838
+docs/final-engineering-report/WS16_Final_Engineering_Closeout_Report.docx,Engineering closeout,"WS16 / WS13 design decision, WS14 registers, both WS15 analyses and WS16_checks.json",198277,49acf17d45655bf8ac370472c9e9a6f109b581fb5cbddf9bd9d3cbcba28d90e3
+docs/methodology/README.md,Publication documentation,"WS16 / historical WS14 publication, WS15 comparison, verification record and cited vendor material",7693,927c2b8d4a872aff1fb01f4074e62269f4066693ed89b84bd89cc126124bb6d9
 docs/project-directory-guide/WS14_Project_Directory_Guide.docx,Preserved original,WS14/reports/WS14_Project_Directory_Guide.docx,40993,be549025388ada5f03ee0ba3b4a76f6309786bc1a9f3ed324c056470993a493f
 docs/project-directory-guide/WS14_Project_Directory_Guide.pdf,Historical rendered review copy,work/ws14/qa/doc3/WS14_Project_Directory_Guide.pdf,126258,c6c20408cec1684ccb6b8a5921eff8f95c7e3ee4d41e44ee64f6c29ce23c64d6
 registers/dimensional/WS02_Architecture_Registers.xlsx,Preserved original,M158 10!/baseline/early/WS02_Architecture_Registers.xlsx,68563,5af865b767495f779de1b4f33b69a6d65ab743d76792d66bb2d98cfb1f43fa27
@@ -141,8 +148,9 @@ registers/tolerance/WS06_Statistical_Distribution_Registers.xlsx,Preserved origi
 registers/tolerance/WS07_Monte_Carlo_Results.xlsx,Preserved original,M065 07!/WS07_Monte_Carlo_Results.xlsx,2876627,711a323f1747afc44cb6a8d3ab71eb1f0a476824a328bf173d40158deaa2ce50
 registers/tolerance/WS09_Functional_Tolerance_Allocation.xlsx,Preserved original,M013 09!/WS09_Functional_Tolerance_Allocation.xlsx,133527,07d60fc55478852dbd8859b37d4c769d11d04f04215d3c91872e1541445ecba2
 registers/tolerance/WS10_Process_Capability_Registers.xlsx,Preserved original,M004 10!/WS10_Process_Capability_Registers.xlsx,106233,84b613fd2089a9de44542a3085effb94603d30edefebf127653fcffbd821d970
+registers/tolerance/WS15_Analysis.xlsx,Preserved original,WS15 Issue 1.0 / deliverables/WS15_Analysis.xlsx,59585,b0241d01c03ed427b4151d4177c278fd5be18d89e7b3011ca593b51bc813d987
 registers/verification/WS14_Evidence_and_Verification_Register.xlsx,Preserved original,WS14/registers/WS14_Evidence_and_Verification_Register.xlsx,14467,3f86f7b6f7feb8ffb7b04f405a3bcd7e4df8d32cb8aa6c237388a3f132a773e4
-requirements.txt,Environment,"Full replay runtime, Python package metadata and figure generation",249,dbc71bab953ef881b28e0e1b1c02833f71fe36ab9ee8ccdee044eab2c0286db3
+requirements.txt,Environment,WS14 and WS15 reference environments,349,0cecec9dabef876992697f228a39f5748571fdc173057a3ec69234488e56a67b
 src/README.md,Publication documentation,"WS14 reports, stage records and publication brief",1080,4d4ce7d014f24ed1c963ed063ee0a66f6aeddcbd4a67945427321e5c476d9b4a
 src/analysis/WS01/ws01_nominal_check.py,Preserved original,WS14/evidence/WS01/ws01_nominal_check.py,4248,1a1aba0d9ad1f5bae2a67b95a846dbfaec14908c893d24da8b2824ea4c1db527
 src/analysis/WS05/ws05_analysis.py,Preserved original,M170 05!/ws05_analysis.py,31214,4492fd60816682c56aa77db4bee1fd293c821c4e9a4caa774132456887a4b97d
@@ -200,18 +208,21 @@ tests/verification/WS10/verify_ws10.py,Preserved original,WS14/evidence/WS10/ver
 tests/verification/WS12/WS12_Verify_Closure.py,Preserved original,M325 12!/WS12_Verify_Closure.py,19315,d2e735776c0c759c90594853db1a3911c4bbc923b0a0524da0f0e17b559a5661
 tests/verification/WS13/verify_ws13.py,Preserved original,WS14/engineering/WS13/verify_ws13.py,7332,d79cc3b9fd704ea2974e91bb5c02e0ec649858ada44a920a8fbefd3aac8190a7
 tests/verification/WS14/verify_ws14.py,Preserved original,WS14/verify_ws14.py,11929,1bfc4e644cd69f6907c7703a49e3b1a1ee6dc5ab0e4dcdf99d3054c3fa69d088
-tests/verification/check.py,Publication implementation,Publication brief + WS14 review and model data,9345,a669b9d30b37c95eaca866b500fa2d96c0ef20f0009600ae77c8bf64b84f51b8
+tests/verification/check.py,Publication implementation,WS16 / digital release checks and WS15 contracts,10533,e4454b61ad52fe991bfd95478f49d77d5d44423f12613aafa1dc202a51730bbd
+tests/verification/dashboard.cjs,Publication implementation,WS16 / digital release checks and WS15 contracts,2417,555822146d5f08be23de7ee9c1785fb38533a19a593e7cc2d25d220edc863cbc
 tests/verification/replay.py,Publication implementation,Publication brief + WS14 review and model data,1786,c4510e490b7a43c411d1e09afd85007fd9ef27a0c656048b5ade6df65992a739
 tests/verification/viewer.js,Publication implementation,Publication brief + WS14 review and model data,3398,1eb89b87a14715f0206a5ef713d1887964e457f61d97d1c4145aca796d4869f9
-verification/README.md,Publication documentation,"WS14 reports, stage records and publication brief",2185,d741bf249f571f27dca425e312f0f779341cf08bcd7f4230489752741374e797
-verification/checksums/SHA256SUMS.txt,Publication inventory,"Read-only source audit, canonical member ledger, recovery matches and Git publication tree",,
+tests/verification/ws16.py,Publication implementation,WS16 / digital release checks and WS15 contracts,11915,76720aca3110a41abad892cd5ff6382e770daedb48a11b2e542a0c718b44bfec
+verification/README.md,Publication documentation,"WS16 / historical WS14 publication, WS15 comparison, verification record and cited vendor material",2929,47e160b1cee0dea8ef6f84e612de65e4496f8eb832e78db9ee8d67f1e13ff8cb
+verification/checksums/SHA256SUMS.txt,Publication inventory,"WS16 / tracked file census, original ledger and digital verification",,
 verification/evidence-index/WS13_SHA256SUMS.txt,Preserved original,WS14/engineering/WS13/WS13_SHA256SUMS.txt,14052,12ea72d5bf4c11b82e62228378798d37d6323362e1f48bf5dfd28eb2ff8c14b1
 verification/evidence-index/WS14_SHA256SUMS.txt,Preserved original,WS14/WS14_SHA256SUMS.txt,25704,b6c6e61827d22e9b99b38ac0f70d6f5cc8ace2fc28295747f567cf72dc299fd7
+verification/evidence-index/WS15_SHA256SUMS.txt,Preserved original,WS15 Issue 1.0 / WS15_SHA256SUMS.txt,13067,96706426987513eb047410ce160e6ccfa4b58df0846642fcb691e9f181f53eb9
 verification/evidence-index/archives.csv,Preserved original,WS14/evidence/archives.csv,1700,7361df099ba04a515d60e45311826708059db4cc1e278ede74c1aaf50ab70afe
 verification/evidence-index/members.csv,Preserved original,WS14/evidence/members.csv,101684,5a65e98fac71e3742c8a0554d58e55c3e62df9b2640ee0143b7b9f66b8e2a339
 verification/evidence-index/recovered.csv,Publication inventory,"Read-only source audit, canonical member ledger, recovery matches and Git publication tree",4079,dda68d8fa31c8121cfc232625e2b4030a51d82582dc8179e8432a787484bd1fe
 verification/evidence-index/selected-originals.csv,Publication inventory,"Read-only source audit, canonical member ledger, recovery matches and Git publication tree",59908,1e55bf0261a0f15931c8d550de7c8896387bcf000c01260cb0426342a557b8e8
-verification/evidence-index/source-to-repository.csv,Publication inventory,"Read-only source audit, canonical member ledger, recovery matches and Git publication tree",,
+verification/evidence-index/source-to-repository.csv,Publication inventory,"WS16 / tracked file census, original ledger and digital verification",,
 verification/reproducibility/WS06/verification.json,Preserved original,WS14/evidence/WS06/verification.json,2208,bb763affce327ebade70c709ab9a0e143dcec5dd223b68ef94164dd062abb1b1
 verification/reproducibility/WS07/verification.json,Preserved original,WS14/evidence/WS07/verification.json,3229,3b0446424345f1d8d9466210464462f96d2046f3d9dbd48006a13ebb9dfa95bb
 verification/reproducibility/WS08/verification.json,Preserved original,WS14/evidence/WS08/verification.json,3968,56d5eec363eb608925e11f655d07189bb68ad022a1994ac98b64ff6987200da4
@@ -220,6 +231,7 @@ verification/reproducibility/WS10/verification.json,Preserved original,WS14/evid
 verification/reproducibility/WS12_Final_Closure_Verification_Receipt.json,Preserved original,WS14/evidence/WS12_Final_Closure_Verification_Receipt.json,13060,0148f064b4a2158734ed27fdf545952619de3ae012b9a7912f2eb74b8e3f9163
 verification/reproducibility/WS13_Closure_Verification_Receipt.json,Preserved original,WS13/WS13_Closure_Verification_Receipt.json,3392,5a681b5606459133702590582d074c24d542e0da5df69895da2fe61e5ec8278c
 verification/reproducibility/WS14_Closure_Verification_Receipt.json,Preserved original,WS14/WS14_Closure_Verification_Receipt.json,11930,a71adf220a2ddee9073e501dcd8460e2c077c3cb9e9fda3f843c51b52fddad1b
+verification/reproducibility/WS16_checks.json,New verification receipt,"WS16 / fresh execution of sealed packages, CAD and display checks",21611,87879e1d7c1766d1a5a877d227cee461c4cb81714de5d274d208cf6f737cc697
 verification/reproducibility/portable_full.json,Preserved original,WS14/verification/portable_full.json,5185,5a978cf0ae9fd806c4234a8e8b471df327bb37e5b6360fa0276903ea9b105837
 verification/reproducibility/predecessor_runs.json,Preserved original,WS14/verification/predecessor_runs.json,14261,1d29fa20d3440bc70aa8e140d0ba1f2736601789c34a3226ab3d6e65e3b35aa8
 verification/reproducibility/publication-full.json,New verification receipt,tests/verification/replay.py --full on sealed WS14,7915,e5c8de32c2ba7fd6fea5ec6af2d91bd02ba1c978f147e3bd77bce6dbb8d9cd72
@@ -239,11 +251,12 @@ visualizations/datum-architecture/features.png,Publication graphic,src/visualiza
 visualizations/design-comparison/floors.png,Publication graphic,src/visualization/graphs.py and cited inputs,129095,febcaff52fd8aae7fc4930bfd2c8259ed380b3b446a6f956e0e4e1adad501a96
 visualizations/gap-flush/nominals.png,Publication graphic,src/visualization/graphs.py and cited inputs,129328,2b32cbb46d2a738ffd04971ceec55d880d6592d10d72186dba6a9af000467b6d
 visualizations/gap-flush/top.png,Publication graphic,src/visualization/plates.py and cited inputs,57454,f388b619c1e5b4b89fbbe16c59e7f4d09faaca8ab71795acf93ced31ad926aad
+visualizations/interactive/WS15_Dashboard.html,Preserved original,WS15 Issue 1.0 / results/Dashboard.html,220958,b972a79da755ffdd8f570f3eba86afcfcade3e9d56d18a4024dfc69af9cb7fd0
 visualizations/interactive/assembly.html,CAD display mesh,"src/visualization/mesh.py + controls.js, renderer.js and viewer.template using cad/components and assembly transforms",405630,cbe1f1e7880438961b7013541589fe48709ab4828e6d2d156ab165c9aa2a27ff
 visualizations/root-cause/b3.png,Publication graphic,src/visualization/graphs.py and cited inputs,134930,0fbdd7255384fa17c47db04819ac2f72608ec6aa6e70bffb32f20e1234c2946c
 visualizations/statistical-analysis/classification.png,Publication graphic,src/visualization/graphs.py and cited inputs,126104,cbb22b81c4a3f53aee8507d05cc60e78f346bb77f2a0f71e67bf57c5297349f1
 visualizations/tolerance-stack-up/weights.png,Publication graphic,src/visualization/graphs.py and cited inputs,144313,a99322a0c9fd8f2c39615510aa1846ace86a289d3eae78449016ed4d3e027461
-workstreams/README.md,Publication documentation,WS14 tracker + WS14 project report,2668,4543a03d5928c33a496a0e0bc8606cda847b87dd0bdb2b0b67348baa4afb7d1d
+workstreams/README.md,Publication documentation,"WS16 / historical WS14 publication, WS15 comparison, verification record and cited vendor material",3164,06379da73dc186ba06973f0c92af49be7d451700cfe96306dce8652fc884601c
 workstreams/WS-01_Problem-Definition/README.md,Publication documentation,WS14 tracker + workstreams/WS-01_Problem-Definition/WS01_EV_Battery_Tray_Problem_Definition.docx,1277,f9e1004761f2c3a8861d22290304520f1b359c4e62b5d28573efeeb957ce11aa
 workstreams/WS-01_Problem-Definition/WS01_EV_Battery_Tray_Problem_Definition.docx,Preserved original,M157 10!/baseline/early/WS01_EV_Battery_Tray_Problem_Definition.docx,178745,c857a45e4d33fa7aca27016169250e567e3375f344e41ffd21473d68966fc274
 workstreams/WS-02_Dimensional-Architecture/README.md,Publication documentation,WS14 tracker + workstreams/WS-02_Dimensional-Architecture/WS02_Dimensional_Architecture.docx,1172,344a45930b23cd70ef59c359e51c59bf305c0171cf1973fe5c62b2876f5b6dd3
@@ -271,3 +284,7 @@ workstreams/WS-12_Gap-and-Flush/WS12_Formal_Engineering_Closure_Report.docx,Pres
 workstreams/WS-13_Design-Improvement/README.md,Publication documentation,WS14 tracker + workstreams/WS-13_Design-Improvement/WS13_Design_Improvement_Report.docx,1386,a7007978dc2d4a7a73c89c622bfb7118af4c47274c5d9cf254170d64bab66934
 workstreams/WS-13_Design-Improvement/WS13_Design_Improvement_Report.docx,Preserved original,M500 13!/WS13/reports/WS13_Design_Improvement_Report.docx,332924,5be87939dd0471a09dd303c3d04891850fd29463e4b09a4aec98480f657530da
 workstreams/WS-14_Final-Engineering-Closure/README.md,Publication documentation,WS14 tracker + WS14 project report,1456,822d80ff432b81cd6461d066dc87fd425dd4bc6ad8b7f64734bf93d082cb6922
+workstreams/WS-15_Independent-3D-Variation/README.md,Publication documentation,"WS16 / historical WS14 publication, WS15 comparison, verification record and cited vendor material",4680,6ef3d668fda8e4b59d2aeafee4d1d1baa163a5248f10e02b88ef0205071877ca
+workstreams/WS-15_Independent-3D-Variation/WS15_Engineering_Report.docx,Preserved original,WS15 Issue 1.0 / deliverables/WS15_Engineering_Report.docx,286414,bcd33f2bb59eccb167d64c0adfa78b2ac3a33a0195a52550d2bd99683eb2bc11
+workstreams/WS-15_Independent-3D-Variation/WS15_Limitations.csv,Preserved original,WS15 Issue 1.0 / deliverables/WS15_Limitations.csv,2054,d5aa9b72da7f3f3a3a81f868595ec3191a675c75c561c9e86731c62e0ceba199
+workstreams/WS-16_Engineering-Closeout/README.md,Publication documentation,"WS16 / historical WS14 publication, WS15 comparison, verification record and cited vendor material",4937,6f68e69d9b1950b1b8cdbe3028f5a553ea74ad68484b4e881e3b16486320231d

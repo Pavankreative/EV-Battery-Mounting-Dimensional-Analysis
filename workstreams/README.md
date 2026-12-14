@@ -1,6 +1,6 @@
 # Engineering workstreams
 
-Follow a stage for its objective, inputs, method, evidence, replay scope and limitations. Dispositions below come from the WS-14 master tracker.
+Follow a stage for its objective, inputs, method, evidence, replay scope and limitations. The WS-14 tracker controls the first fourteen rows. WS-15 adds separate computational evidence. WS-16 closes the digital investigation with engineering limitations.
 
 | Record | Workstream | Verification at closure | Main report |
 |---|---|---|---|
@@ -18,3 +18,5 @@ Follow a stage for its objective, inputs, method, evidence, replay scope and lim
 | [WS-12](WS-12_Gap-and-Flush/README.md) | Gap and flush | PARTIAL | [DOCX](WS-12_Gap-and-Flush/WS12_Formal_Engineering_Closure_Report.docx) |
 | [WS-13](WS-13_Design-Improvement/README.md) | Design improvement | DIGITAL SCOPE VERIFIED | [DOCX](WS-13_Design-Improvement/WS13_Design_Improvement_Report.docx) |
 | [WS-14](WS-14_Final-Engineering-Closure/README.md) | Consolidation and formal closure | DIGITAL SCOPE VERIFIED | [DOCX](../docs/final-engineering-report/WS14_Final_Engineering_Project_Report.docx) |
+| [WS-15](WS-15_Independent-3D-Variation/README.md) | Independent three-dimensional variation | COMPUTATIONAL SCOPE VERIFIED | [DOCX](WS-15_Independent-3D-Variation/WS15_Engineering_Report.docx) |
+| [WS-16](WS-16_Engineering-Closeout/README.md) | Integration and release | CLOSED WITH LIMITATIONS | [DOCX](../docs/final-engineering-report/WS16_Final_Engineering_Closeout_Report.docx) |

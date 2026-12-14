@@ -16,3 +16,10 @@ Thumbs.db
 /replay-output/
 /WS13/
 /WS14/
+
+# Disposable extraction directories and local coverage output
+/WS15_3D_Dimensional_Variation/
+/WS15_Rev02/
+/ws15_replay/
+.coverage
+htmlcov/

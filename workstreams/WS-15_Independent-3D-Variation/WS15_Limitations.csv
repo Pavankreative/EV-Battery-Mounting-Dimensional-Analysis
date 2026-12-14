@@ -1,0 +1,11 @@
+ID,Subject,State,Proposed owner,Closure evidence needed,Consequence
+L01,Native package,OPEN,Analysis owner,"Confirm legal host integration, build, licence and point import. Save and reopen an actual 3DCS project.",No native execution or proficiency claim.
+L02,Physical validation,NOT ESTABLISHED,Metrology lead,"Qualify fixtures, probes and traceability. Capture paired CMM results and repeated removals with operators.",No Gage R&R or physical uncertainty interval.
+L03,Production controls,OPEN,Drawing authority,"Approve standard, simulator boundaries, limits, inspection definitions and transfer budget.",Study limits only. ISO GPS needs separate interpretation.
+L04,Material and service,OPEN,Mechanical design,"Check local bearing, clamp, fatigue, assembly tool access and coating effects for E.",No hardware release.
+L05,Synthetic inputs,ASSUMED,Process engineering,Establish marginals and common causes from actual paired parts. Confirm FL profile and FR land ranges.,"No yield, Cpk or production frequency inference."
+L06,Pose coverage,PARTIAL,Analysis owner,Keep 110 historical assemblies unresolved pending certified search. Qualify non-ideal seating and pose selection.,Seven probes cannot establish all-pose outcomes.
+L07,Geometric abstraction,LIMITED,CAD and analysis,"Confirm effective target areas, receiver guidance, swept cap, actual form spectra and joint flexibility.",Three rigid effective contacts. No preload or deformation solution.
+L08,Numerics,CONDITIONAL,Verification lead,"Recheck yaw, tilt, projection and clock assumptions. Use directed rounding for formal certification.",Engineering bounds with declared guards.
+L09,Source environment,OPEN,Configuration owner,Reconcile the H-drive rebuild against issued STEP hashes and verify installed CAD imports when available.,Source is archived WS-13 CAD. Windows workspace unavailable.
+L10,Interactive browser,PARTIAL,Application owner,Review offline HTML on the target browser and compare against Qt and the CSV exports.,JS test passed. In-browser rendering unconfirmed.

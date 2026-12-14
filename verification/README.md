@@ -16,3 +16,9 @@ The clean replay matched 24 regenerated CAD exports and 15 numerical exports to 
 Every published payload is included in the SHA-256 list. The list excludes its own digest. The mapping leaves its own hash and the checksum-list hash empty to avoid circular references. Git binds both to the tree. Paths beginning M followed by three digits resolve via the canonical ledger. Source copies retain their original timestamps within the sealed archives. Generated documentation and mesh displays are publication aids.
 
 For the historical CAD and capability boundaries see [open evidence](../docs/engineering-limitations/README.md).
+
+## Final digital closeout
+
+The [WS-16 execution record](reproducibility/WS16_checks.json) covers WS-01 through WS-15, including the historical external verifier runs. The [file manifest](../WS16_VERIFICATION_MANIFEST.csv) identifies the check applicable to each path. Inspection copies have byte integrity and source mapping. Tests use the complete dependency layouts. The [primary WS-15 list](evidence-index/WS15_SHA256SUMS.txt) refers to the extracted study root.
+
+Run [the WS-16 comparison](../tests/verification/ws16.py) with `--full` for new outputs. Two implementations share geometric inputs and a statistical law, so their agreement tests implementation consistency. The common input assumptions require independent physical evidence.

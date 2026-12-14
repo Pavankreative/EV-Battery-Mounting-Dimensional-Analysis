@@ -51,3 +51,21 @@ node tests/verification/viewer.js
 ```
 
 The Node test executes the embedded JavaScript and software rasterizer using an in-memory DOM adapter. It checks input handling and the pixel buffer. Browser layout, graphics in a specific client and human CAD selections require separate checks.
+
+## Final comparison and visual tests
+
+From the repository root with the environment above, choose new receipt filenames outside the checkout.
+
+```sh
+python -B tests/verification/ws16.py
+python -B tests/verification/ws16.py --full --receipt ../WS16_replay.json
+node tests/verification/viewer.js
+npm install --no-save --no-package-lock @napi-rs/canvas@0.1.100
+node tests/verification/dashboard.cjs
+```
+
+The short check unpacks the sealed primary issue and a curated Rev02 companion, validates their hashes and runs the primary audit, workbook check, common geometry and stack comparisons, and 16 companion tests. The full check adds the 20 primary tests, the 34-file exact replay, both paired-panel exports, the Rev02 numerical campaign and the inherited five-design partition. Allow a writable temporary directory. Assertion optimization must be off. The solver uses the environment in [requirements.txt](../../requirements.txt). The Node checks used v24.24.0. The canvas package is optional for the separate dashboard test.
+
+The six cross-interpreter CSV comparisons use an absolute numerical guard of 10⁻¹² in each column’s native units. String labels, identity fields and classifications must match. This guard controls floating-point replay only. It carries no engineering tolerance. Exact hashing applies to the remaining twelve result files, including regenerated sample inputs, plus four verification files. The [workstream guide](../../workstreams/WS-15_Independent-3D-Variation/README.md) distinguishes the samplers and outcomes.
+
+The original external WS-07–10 archives each have a separate working root. With the [archive digests](../../verification/evidence-index/archives.csv) checked, extract each into its own fresh directory and run the command for that root from [the WS-16 receipt](../../verification/reproducibility/WS16_checks.json). The published record includes their verifier evidence and trial crosswalk. The public integrated checks cover the distributed inputs. The large historical ZIPs stay external.

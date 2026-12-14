@@ -9,3 +9,8 @@ scipy==1.17.0
 # Optional for rebuilding the presentation graphics.
 matplotlib==3.10.8
 pillow==13.0.0
+
+# WS-15 CAD environment used for the verified replay.
+nlopt==2.11.0
+multimethod==1.12
+ezdxf==1.4.5

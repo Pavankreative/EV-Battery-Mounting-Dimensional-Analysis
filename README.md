@@ -6,7 +6,9 @@ The original round B3 opening admits a pose with just **0.140 mm** of clearance.
 
 ![Nominal ten-solid tray and cradle in the seated position, with B3 at the front](visualizations/assembly/isometric.png)
 
-[Executive summary](docs/executive-summary/WS14_Executive_Summary.pdf) · [Full report](docs/final-engineering-report/WS14_Final_Engineering_Project_Report.pdf) · [Interactive 3D model](visualizations/interactive/assembly.html) · [E assembly STEP](cad/assemblies/E/WS13_E_Assembly.step) · [Reproduce the study](docs/methodology/README.md)
+[WS-16 closeout](docs/final-engineering-report/WS16_Final_Engineering_Closeout_Report.docx) · [Engineering index](MASTER_ENGINEERING_INDEX.md) · [Release notes](RELEASE_NOTES.md) · [Verification manifest](WS16_VERIFICATION_MANIFEST.csv)
+
+[WS-14 summary](docs/executive-summary/WS14_Executive_Summary.pdf) · [WS-14 report](docs/final-engineering-report/WS14_Final_Engineering_Project_Report.pdf) · [Interactive 3D model](visualizations/interactive/assembly.html) · [E assembly STEP](cad/assemblies/E/WS13_E_Assembly.step) · [Reproduce the study](docs/methodology/README.md)
 
 **Scope — completed with engineering limitations.** This independent computational study uses a hypothetical tolerance envelope and synthetic populations. The clearance bounds depend on profile containment, registration and fastener assumptions. Physical qualification and drawing release remain open.
 
@@ -18,7 +20,7 @@ The original round B3 opening admits a pose with just **0.140 mm** of clearance.
 
 A removable 400 × 260 mm tray sits between fixed rails with a 264 mm opening. At the centred nominal pose a Ø8 shank has 0.50 mm radial clearance in a Ø9 hole. The pins also allow the seated tray to move. A receiver and bore can each satisfy their individual position assumptions and still lose too much clearance once the tray shifts.
 
-The investigation follows the same interfaces through **14 workstreams**, from nominal geometry and contributor mapping to a reachable counterexample, a design comparison and a reproducible CAD check. [Workstream guide](workstreams/README.md)
+The investigation follows the same interfaces through **16 workstreams**, from nominal geometry and contributor mapping to a reachable counterexample, a design comparison and a reproducible CAD check. [Workstream guide](workstreams/README.md)
 
 ## 2. Engineering objectives
 
@@ -33,7 +35,7 @@ F2–F4 apply to the **same assembly and common pose**. The limits above are stu
 
 ## 3. Assembly architecture
 
-Global +X points forward, +Y to vehicle left and +Z upward. Three non-collinear supports define a 28,800 mm² triangle. P1 limits X and Y translation. P2, 300 mm from P1, uses the straight flanks of an X-directed slot to limit yaw. The ideal constraint rank rises from three to five to six.
+Global +X points forward, +Y to vehicle left and +Z upward. Three non-collinear supports define a 28,800 mm² triangle. P1 limits X and Y translation. P2, 300 mm from P1, uses the straight flanks of an X-directed slot to limit yaw. The ideal centred rank rises from three to five to six. At a seated pose inside the guide clearances, two planar translations and yaw can still vary.
 
 ![Seat triangle with the two opposed guide features in the cradle](visualizations/datum-architecture/features.png)
 
@@ -126,6 +128,14 @@ The design decision maximized the conditional B3 floor after common checks. E no
 
 [Decision register](analysis/design-improvement/decision.csv) · [Design study](workstreams/WS-13_Design-Improvement/WS13_Design_Improvement_Report.docx)
 
+### What the independent WS-15 checks added
+
+The seven-pose screen found **34 failing pose evaluations on 20 distinct original assemblies** out of 10,000. Checking the centred pose alone found zero. A and E each had zero detected failures in this screen. Each assembly contributes once to its design count. The all-pose design argument comes from the conditional bounds in section 9.
+
+A separate Rev02 implementation verified 1,024 selected poses per design. Both analyses use seed `20261213`. They draw the shared and individual errors in different orders. The two populations have different SHA-256 identities. All 40 matched gap and flush stack-up fields agreed within 10⁻¹² mm.
+
+[WS-15 study](workstreams/WS-15_Independent-3D-Variation/README.md) · [Interactive distributions](visualizations/interactive/WS15_Dashboard.html) · [Calculation workbook](registers/tolerance/WS15_Analysis.xlsx) · [WS-16 check record](verification/reproducibility/WS16_checks.json)
+
 ## 13. Verification and reproducibility
 
 The frozen [WS-14 package](archive/WS14_Reproducibility.zip) contains 224 entries including its manifest. The replay checks its SHA-256, CRC and 223 payload hashes before reconciling the numerical and Office records. The full run also rebuilds both design configurations and compares their numerical exports.
@@ -137,9 +147,10 @@ python -m pip install -r requirements.txt
 python -B tests/verification/check.py
 python -B tests/verification/replay.py
 python -B tests/verification/replay.py --full
+python -B tests/verification/ws16.py --full
 ```
 
-Use Python 3.12 in an isolated environment. [Setup and extraction](docs/methodology/README.md) · [Source inventory](registers/project-management/WS14_Source_Inventory.xlsx) · [Checksums](verification/checksums/SHA256SUMS.txt) · [Full replay receipt](verification/reproducibility/publication-full.json) · [Verification reports](verification/verification-reports/)
+Use Python 3.12 in an isolated environment. The last command regenerates WS-15, audits the complementary Rev02 numerical run and checks the matched sensitivity panels. The original WS-07–10 campaign verifiers require the [external archives](archive/README.md). [Setup and extraction](docs/methodology/README.md) · [Source inventory](registers/project-management/WS14_Source_Inventory.xlsx) · [Checksums](verification/checksums/SHA256SUMS.txt) · [Full replay receipt](verification/reproducibility/publication-full.json) · [Verification reports](verification/verification-reports/)
 
 ## 14. Engineering limitations and qualification
 
@@ -147,11 +158,13 @@ WS-14 consolidated 27 inherited issues into 18 actions. Open engineering work in
 
 WS-10 registered 216 characteristics with zero qualified production observations. Cp, Cpk, Pp, Ppk and supplier capability remain unestablished. [Qualification register](registers/project-management/WS14_Open_Items_and_Qualification_Register.xlsx) · [Unresolved cases](analysis/design-improvement/prior_unresolved.csv) · [Evidence limits](docs/engineering-limitations/README.md)
 
+The Python solver implements the seated geometry and conditional searches. CAD checks use neutral AP242 STEP and Open CASCADE. Native 3DCS/NX execution and the exact host pairing remain open. [Host compatibility and verification scope](workstreams/WS-16_Engineering-Closeout/README.md)
+
 ## 15. Repository navigation
 
 | Review task | Start here |
 |---|---|
-| Read the project in order | [14 workstreams](workstreams/README.md) · [Tracker](registers/project-management/WS14_Master_Project_Tracker.xlsx) |
+| Read the project in order | [16 workstreams](workstreams/README.md) · [WS-14 tracker](registers/project-management/WS14_Master_Project_Tracker.xlsx) |
 | Review the design decision | [Reports](docs/) · [Registers](registers/) · [Analysis](analysis/) |
 | Inspect geometry and motion | [CAD](cad/) · [Figures](visualizations/) · [Animations](animations/) |
 | Inspect the evidence chain | [Data dictionary](data/data-dictionary/README.md) · [Source mapping](verification/evidence-index/source-to-repository.csv) · [Archive policy](archive/README.md) |
@@ -163,4 +176,8 @@ The case combines mechanical design and GD&T with signed stack-up analysis, coup
 
 ## 17. Disclaimer
 
-This portfolio documents a computational engineering study using parametric CAD, analytical geometry, numerical tolerance models and synthetic statistical simulation. It is not a physically validated production design. Physical datum transfer, metrology, Gauge R&R, structural qualification, manufacturing capability and engineering drawing approval remain outstanding.
+This portfolio documents a computational engineering study using parametric CAD, analytical geometry, numerical tolerance models and synthetic statistical simulation. Physical datum transfer, metrology, Gauge R&R, structural qualification, manufacturing capability and engineering drawing approval remain outstanding.
+
+### References and acknowledgements
+
+The [engineering index](MASTER_ENGINEERING_INDEX.md) connects the stage reports, model inputs and original verifiers. The study uses NumPy and SciPy for computation, CadQuery and Open CASCADE for solid geometry, and openpyxl and python-docx for technical records. The independent portfolio has no implied vehicle manufacturer or software vendor endorsement. See [citation](CITATION.cff), [rights and attribution](LICENSE), [DCS release notes](https://community.3dcs.com/help_manual/whatsnewinthisrelease_8002.htm) and the [NX support table](https://community.3dcs.com/help_manual/nx-general-information.htm).

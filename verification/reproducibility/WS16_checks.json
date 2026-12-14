@@ -1,0 +1,667 @@
+{
+  "issue": "WS-16 • 2026-12-14",
+  "decision": "CLOSED WITH ENGINEERING LIMITATIONS",
+  "boundary": "Computational and exchanged CAD only. Study requirements and synthetic data. No commercial simulation, drawing approval, capability, Gauge R&R or physical measurements.",
+  "parent": "acfbcd957ffa0d5e090a825eefcd2fd3a042da93",
+  "parent_files": 272,
+  "host": {
+    "system": "Linux",
+    "python": "3.12.16",
+    "node": "24.24.0",
+    "@napi-rs/canvas": "0.1.100",
+    "dependencies": {
+      "numpy": "2.3.5",
+      "scipy": "1.17.0",
+      "cadquery": "2.7.0",
+      "cadquery-ocp": "7.8.1.1.post1",
+      "vtk": "9.3.1",
+      "openpyxl": "3.1.5",
+      "python-docx": "1.2.0",
+      "pillow": "13.0.0",
+      "nlopt": "2.11.0",
+      "multimethod": "1.12",
+      "ezdxf": "1.4.5",
+      "matplotlib": "3.10.8"
+    },
+    "dependency_check": "python -m pip install --no-index --dry-run -r requirements.txt on the installed environment. New machine wheel availability is outside scope."
+  },
+  "source_archives": [
+    {
+      "workstream": "05",
+      "file": "WS05_Reproducibility.zip",
+      "size": 125874,
+      "sha256": "2ada72d8b8a0d16fdd1e7c4745236c5f0ca2e4a5eb961195c91a6339b35ef3b4",
+      "entries": 8,
+      "crc": "PASS"
+    },
+    {
+      "workstream": "06",
+      "file": "WS06_Reproducibility.zip",
+      "size": 631552,
+      "sha256": "7003bf8e626fac08fdc094b79d3dcaa0ea657c1188f257567f1388a70770628a",
+      "entries": 23,
+      "crc": "PASS"
+    },
+    {
+      "workstream": "07",
+      "file": "WS07_Reproducibility.zip",
+      "size": 37065801,
+      "sha256": "4cdf706215895d84c257b8738af10030d5fa6bba740ca102c326c0c47344f89e",
+      "entries": 26,
+      "crc": "PASS"
+    },
+    {
+      "workstream": "08",
+      "file": "WS08_Reproducibility.zip",
+      "size": 126327002,
+      "sha256": "581ebd66531b686d4c4d1b804921c508aa950e7c86c83f74eace7a9956114101",
+      "entries": 32,
+      "crc": "PASS"
+    },
+    {
+      "workstream": "09",
+      "file": "WS09_Reproducibility.zip",
+      "size": 141782944,
+      "sha256": "f539d8f75ae8013bbcb4ee1a58af10f39b7678d18c605a1ec1769efacf6454d6",
+      "entries": 60,
+      "crc": "PASS"
+    },
+    {
+      "workstream": "10",
+      "file": "WS10_Reproducibility.zip",
+      "size": 143378196,
+      "sha256": "091bcd1bd6ede7ce54d3625e5c8552914022f718672f6e6fb42dc7e9c05baaae",
+      "entries": 66,
+      "crc": "PASS"
+    },
+    {
+      "workstream": "11",
+      "file": "WS11_Reproducibility.zip",
+      "size": 897463,
+      "sha256": "2add0cdfef2d455f3af361ffcc3771bb9bfd1a6211cd3b9e009eeee6008dd9b2",
+      "entries": 95,
+      "crc": "PASS"
+    },
+    {
+      "workstream": "12",
+      "file": "WS12_Final_Closure_Archive.zip",
+      "size": 1253501,
+      "sha256": "2573d407efc91fad7eb5a847895de568681eb190ea200c25d6d6cb09e42d109a",
+      "entries": 27,
+      "crc": "PASS"
+    },
+    {
+      "workstream": "13",
+      "file": "WS13_Reproducibility.zip",
+      "size": 4913107,
+      "sha256": "5f8b233930a3f30d680fe82d122eab8dff40c2b5a6b387c268f64d4bb0e218c5",
+      "entries": 135,
+      "crc": "PASS"
+    },
+    {
+      "workstream": "14",
+      "file": "WS14_Reproducibility.zip",
+      "size": 10664423,
+      "sha256": "2f9fbb25ff5c5201b5ae9454a4511b6638eaac9c1ac6423cf8de28b0d1cd6bc4",
+      "entries": 224,
+      "crc": "PASS"
+    },
+    {
+      "workstream": "14R",
+      "file": "WS14_Reproducibility.zip",
+      "size": 10664423,
+      "sha256": "2f9fbb25ff5c5201b5ae9454a4511b6638eaac9c1ac6423cf8de28b0d1cd6bc4",
+      "entries": 224,
+      "crc": "PASS"
+    },
+    {
+      "workstream": "15",
+      "file": "WS15_Reproducibility.zip",
+      "size": 6069987,
+      "sha256": "8cea128f1a8807c02b66abe3e5a54ec007d3ce59306aa7d15da023c8d9081954",
+      "entries": 144,
+      "crc": "PASS"
+    },
+    {
+      "workstream": "15R2",
+      "file": "WS15_Independent_Framework_Rev02.zip",
+      "size": 24558970,
+      "sha256": "d1b69dead603db4fda485a52f5b0c7b302ddee51d87443f9ee46f12bff8b91e7",
+      "entries": 201,
+      "crc": "PASS"
+    }
+  ],
+  "commands": [
+    {
+      "location": "repository parent",
+      "command": "python -B tests/verification/check.py",
+      "exit_code": 0,
+      "evidence": [
+        "PASS | 271 publication digests, path map, both ZIPs, manifests and Office CRCs",
+        "PASS | WS-02–04 counts, 10,000 identities, 110 open cases, 50,000 design brackets, two STEP identities, 24 probes",
+        "PASS | 249 local Markdown references, 14 workstreams, 11 figures, 5 motion sequences"
+      ]
+    },
+    {
+      "location": "repository",
+      "command": "python -B tests/verification/replay.py --full --receipt ../WS14_check.json",
+      "exit_code": 0,
+      "evidence": [
+        "PASS | WS-14 archive SHA-256, 224 entries and CRC",
+        "PASS | SHA-256 coverage 223",
+        "PASS | independent arithmetic, original classifications, report and workbook controls",
+        "PASS | WS-01",
+        "PASS | WS-02",
+        "PASS | WS-03",
+        "PASS | WS-04",
+        "PASS | WS-05",
+        "PASS | WS-06",
+        "PASS | WS-11",
+        "PASS | WS-12",
+        "PASS | WS-13 FULL",
+        "PASS | WS-14 FULL digital verification"
+      ]
+    },
+    {
+      "location": "Original WS-07 ZIP root",
+      "command": "python -B verify_ws07.py --workbook WS07_Monte_Carlo_Results.xlsx --full-replay --workers 4 --evidence full_verification.json",
+      "exit_code": 0,
+      "evidence": "verification/reproducibility/WS07/verification.json"
+    },
+    {
+      "location": "Original WS-08 ZIP root",
+      "command": "python -B verify_ws08.py --gate evidence --workers 3",
+      "exit_code": 0,
+      "evidence": "verification/reproducibility/WS08/verification.json"
+    },
+    {
+      "location": "Original WS-09 ZIP root",
+      "command": "python -B verify_ws09.py --workers 2 --out replay_check",
+      "exit_code": 0,
+      "evidence": "verification/reproducibility/WS09/verification.json"
+    },
+    {
+      "location": "Original WS-10 ZIP root",
+      "command": "python -B verify_ws10.py",
+      "exit_code": 0,
+      "evidence": "verification/reproducibility/WS10/verification.json"
+    },
+    {
+      "location": "Original WS-09 ZIP root",
+      "command": "python -B check_package.py",
+      "exit_code": 0,
+      "evidence": "Verified 59 WS-09 payloads."
+    },
+    {
+      "location": "repository",
+      "command": "python -B tests/verification/ws16.py --full --receipt ../WS16_check.json",
+      "exit_code": 0,
+      "evidence": "WS16_integrated"
+    },
+    {
+      "location": "Extracted primary issue",
+      "command": "python -B run.py --out ../replay",
+      "exit_code": 0,
+      "evidence": "20 tests passed. 7 probes on 10,000 assemblies. Output and test log names are excluded from the deterministic comparison only where timing differs."
+    },
+    {
+      "location": "Extracted primary issue",
+      "command": "python -B verification/verify.py --against ../replay",
+      "exit_code": 0,
+      "evidence": "primary.replay"
+    },
+    {
+      "location": "Extracted primary issue",
+      "command": "python -B verification/compare_panels.py --out ../panels",
+      "exit_code": 0,
+      "evidence": "comparison.csv and summary.json matched the original digests."
+    },
+    {
+      "location": "Extracted primary issue",
+      "command": "python -B verification/check_workbook.py",
+      "exit_code": 0,
+      "evidence": "primary.workbook"
+    },
+    {
+      "location": "Extracted primary issue",
+      "command": "node verification/dashboard_test.cjs",
+      "exit_code": 0,
+      "evidence": "PASS | data bindings, 13 histograms, 3536 facet calls per draw and 4 draws with stub graphics. No browser validation."
+    },
+    {
+      "location": "Original independent Rev02 root",
+      "command": "python -B verify_archive.py",
+      "exit_code": 0,
+      "evidence": "PASS | 200 issued payload hashes; extra generated files: 0"
+    },
+    {
+      "location": "Original independent Rev02 root",
+      "command": "python -B -m unittest discover -s tests -v",
+      "exit_code": 0,
+      "evidence": "16 unit tests"
+    },
+    {
+      "location": "Original independent Rev02 root",
+      "command": "python -B verify_partition.py --out ../partition",
+      "exit_code": 0,
+      "evidence": "companion.partition"
+    },
+    {
+      "location": "Original independent Rev02 root",
+      "command": "python -B run.py --without-cad --out ../replay",
+      "exit_code": 0,
+      "evidence": "companion.numeric"
+    },
+    {
+      "location": "Original independent Rev02 root",
+      "command": "python -B -c \"from framework.cad import run_cad;from pathlib import Path;run_cad(Path('../cad_rebuilt'))\"",
+      "exit_code": 0,
+      "evidence": "companion.CAD_rebuild_and_probe"
+    },
+    {
+      "location": "repository",
+      "command": "node tests/verification/viewer.js",
+      "exit_code": 0,
+      "evidence": "PASS | 11 mesh digests, depth rendering, variants, labels, selection, views, pan, rotate, zoom, visibility and explosion (Node DOM adapter)"
+    },
+    {
+      "location": "repository",
+      "command": "node tests/verification/dashboard.cjs",
+      "exit_code": 0,
+      "evidence": "PASS | 13 distinct histograms, assembly, explode, rotate, exact pixel reset, resize. Skia + DOM adapter."
+    }
+  ],
+  "WS14_replay": {
+    "receipt_sha256": "0bcec26be67a6a0fd9c63c4a83f845ed565de9d0a75d88cfa0a89e2225a277fa",
+    "started": "2026-12-14T04:13:16.392557+00:00",
+    "finished": "2026-12-14T04:17:10.873931+00:00",
+    "stages": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "11",
+      "12",
+      "13"
+    ],
+    "archive": {
+      "payload": 223,
+      "manifest_sha256": "b6c6e61827d22e9b99b38ac0f70d6f5cc8ace2fc28295747f567cf72dc299fd7"
+    },
+    "registers": {
+      "workbooks": 5,
+      "sheets": 16,
+      "verified_formula_cells": 19,
+      "carried_issues": 27,
+      "actions": {
+        "PENDING": 8,
+        "NOT ESTABLISHED": 6,
+        "DEFERRED": 4
+      }
+    },
+    "references": 411,
+    "CAD": {
+      "Round": {
+        "geometry": "PASS",
+        "files": 12,
+        "byte_matches": 12,
+        "differences": []
+      },
+      "E": {
+        "geometry": "PASS",
+        "files": 12,
+        "byte_matches": 12,
+        "differences": []
+      }
+    },
+    "WS13_analytic": {
+      "independent_max_absolute_error_mm": 7.702172233337023e-14,
+      "corner_residual_mm": 0.012,
+      "guide_by_clipped_arc_mm": {
+        "1024": 0.19188435429413242,
+        "2048": 0.19168236407452127,
+        "4096": 0.19158134229086998
+      },
+      "strict_legacy_mm": 0.14,
+      "negative_C_upper_mm": 0.18512579956060798
+    },
+    "regressions": [
+      "test_01_sources_and_scope",
+      "test_02_zero_run_recovers_circle",
+      "test_03_reachable_original_failure",
+      "test_04_slot_keeps_transverse_limit",
+      "test_05_insufficient_or_invalid_relief",
+      "test_06_synthetic_control_mapping",
+      "test_07_transfer_sensitivity",
+      "test_08_side_sign",
+      "test_09_inadmissible_part",
+      "test_10_legacy_evidence"
+    ],
+    "identical_numerical_exports": [
+      "mathematical_models/alternatives.csv",
+      "mathematical_models/enclosure.json",
+      "mathematical_models/profile_sensitivity.csv",
+      "simulations/b3_summary.csv",
+      "simulations/partition.csv",
+      "simulations/prior_unresolved.csv",
+      "simulations/reachable_x_case.csv",
+      "simulations/replay.json",
+      "simulations/sensitivity.json",
+      "simulations/stations.csv",
+      "simulations/transfer.csv",
+      "simulations/trials.csv",
+      "registers/decision.csv",
+      "registers/paired_witness.csv",
+      "registers/selection.json"
+    ],
+    "population": {
+      "trials": 10000,
+      "brackets": 50000,
+      "station_values": 160000,
+      "spot_ids": [
+        1,
+        2,
+        89,
+        223,
+        2997,
+        6503,
+        6762,
+        9959,
+        9978,
+        10000
+      ],
+      "normals": 32768,
+      "station_residual_mm": 4.547473508864641e-13
+    }
+  },
+  "historical_verifiers": {
+    "07": {
+      "groups_passed": 19,
+      "manifest_payloads": 25,
+      "sha256": "3b0446424345f1d8d9466210464462f96d2046f3d9dbd48006a13ebb9dfa95bb",
+      "comparison": "Fresh JSON bytes equal published receipt",
+      "scope": "Digital verification only"
+    },
+    "08": {
+      "groups_passed": 22,
+      "manifest_payloads": 31,
+      "sha256": "56d5eec363eb608925e11f655d07189bb68ad022a1994ac98b64ff6987200da4",
+      "comparison": "Fresh JSON bytes equal published receipt",
+      "scope": "Reused the supplied WS-07 gate at WS-08. WS-07 was independently rerun in its own clean directory."
+    },
+    "09": {
+      "groups_passed": 21,
+      "manifest_payloads": 59,
+      "sha256": "782327d70975e6947d2759aa3046b59e284102282dc7c2e2ed26cd285973f10c",
+      "comparison": "Fresh JSON bytes equal published receipt",
+      "scope": "Digital verification only"
+    },
+    "10": {
+      "groups_passed": 9,
+      "manifest_payloads": 65,
+      "sha256": "f3dd87b9e2a1aae16e4bb8634e2173df888eebebce8bb4e24b479894812c7267",
+      "comparison": "Re-executed verifier with all groups passing. Digest identifies issued record.",
+      "scope": "Digital verification only"
+    }
+  },
+  "WS16_integrated": {
+    "scope": "digital only",
+    "full": true,
+    "comparison": {
+      "station_fields": 40,
+      "max_station_stack_delta_mm": 1.1102230246251565e-16,
+      "guide_bound_deltas_mm": {
+        "A": -3.440809354104957e-08,
+        "E": -3.440809359656072e-08
+      },
+      "governing_E_mm": 0.22138752553869256,
+      "probe_failure_events": {
+        "B3": 34,
+        "B3_A": 0,
+        "B3_E": 0
+      },
+      "selected_point_rows": 3072
+    },
+    "primary_matrix_sha256": "65ac25924dfd1021bdfd62cef28119b666f2be7f3d1560bbe930ee0971f710bb",
+    "companion": {
+      "matrix_sha256": "577de254e6938b1e09138e520349573bd2ec321b31858d0f724d276371337bfa",
+      "exact_result_files": 12,
+      "numeric_drift_by_field": {
+        "b3_sensitivity.csv": {
+          "pearson_r_signed": 1.1102230246251565e-16,
+          "pearson_r_abs_driver": 1.6653345369377348e-16
+        },
+        "convergence.csv": {
+          "mean_mm": 8.944667923005412e-19
+        },
+        "monte_carlo.csv": {
+          "FLUSH-FL": 8.881784197001252e-16
+        },
+        "stackup_summary.csv": {
+          "independent_sd_mm": 3.469446951953614e-18,
+          "correlated_sd_mm": 3.469446951953614e-18,
+          "rss_half_mm": 2.7755575615628914e-17
+        },
+        "stackup_terms.csv": {
+          "covariance_contribution_mm2": 3.3881317890172014e-21,
+          "correlated_variance_share": 1.1102230246251565e-16
+        },
+        "summary.csv": {
+          "mean_mm": 8.673617379884035e-19,
+          "mean_ci_low_mm": 8.673617379884035e-19,
+          "mean_ci_high_mm": 8.673617379884035e-19
+        }
+      },
+      "cad": "OMITTED in companion replay"
+    },
+    "status": "PASS"
+  },
+  "primary": {
+    "archive_root": "WS15_3D_Dimensional_Variation",
+    "seed": 20261213,
+    "historical_seed": 20261203,
+    "replay": {
+      "payload_hashes": 143,
+      "locked_inputs": 59,
+      "result_hashes": 36,
+      "independent_arithmetic": {
+        "counts": {
+          "B3": 20,
+          "B3_A": 0,
+          "B3_E": 0
+        },
+        "summary_channels": 13,
+        "samples": 10000,
+        "cad_rows": 249,
+        "cad_pairs": 90,
+        "cad_witnesses": 3,
+        "chains": 20,
+        "ranks": [
+          3,
+          5,
+          6
+        ]
+      },
+      "deterministic_files_identical": 34,
+      "identical": [
+        "Dashboard.html",
+        "Run_report.md",
+        "WS15_A_witness.step",
+        "WS15_E_witness.step",
+        "WS15_Legacy_witness.step",
+        "cad_pairs.csv",
+        "cad_run.json",
+        "cad_sections.csv",
+        "cad_solids.csv",
+        "constraints.json",
+        "convergence.csv",
+        "counterfactuals.csv",
+        "effects.csv",
+        "full_bounds.csv",
+        "history_diagnostics.csv",
+        "history_states.csv",
+        "independent.csv",
+        "limiting_draw.json",
+        "linear.csv",
+        "mesh.json",
+        "nominal.csv",
+        "planar_bounds.csv",
+        "pose_screen.csv",
+        "probe_stats.csv",
+        "propagation.csv",
+        "receipt.json",
+        "screen_summary.csv",
+        "settings.json",
+        "statistics.csv",
+        "step_witness.csv",
+        "tracker.csv",
+        "trials.csv.gz",
+        "witness.csv",
+        "witness_checks.csv"
+      ],
+      "timed_logs_checked_separately": [
+        "execution.log",
+        "test_log.txt"
+      ],
+      "status": "PASS"
+    },
+    "workbook": {
+      "status": "PASS",
+      "formula_count": 758,
+      "verified": 758,
+      "sheets": 15
+    },
+    "historical_panels": {
+      "cases": 2505,
+      "poses": 20040,
+      "grid": 512,
+      "changed_winner": 95,
+      "scope": "Historical panel membership and guide eligibility inherited. New B3 geometry, two separate minima on each panel.",
+      "prior_delta": {
+        "mean": 0.09848570254159175,
+        "median": 0.09401618799501055
+      },
+      "updated_upper_delta": {
+        "mean": 0.09848505954841369,
+        "median": 0.0940140153927489
+      },
+      "single_pose_delta": {
+        "mean": 0.09861333715463043,
+        "median": 0.0940140153927489
+      },
+      "delta_min": {
+        "mean": 0.09848206591944457,
+        "median": 0.09401122197745743
+      },
+      "delta_max": {
+        "mean": 0.0984899074845761,
+        "median": 0.09401858548111275
+      }
+    },
+    "historical_comparison": {
+      "vector_hashes": 10000,
+      "station_values": 160000,
+      "max_station_error_mm": 5.115907697472721e-13,
+      "overlap_A_E": 20000,
+      "feasible": 10000,
+      "prior_WS08_groups": [
+        {
+          "prior_status": "PASS",
+          "n": 9701,
+          "tested_pose_pass": 9701,
+          "reachable_fail": 0,
+          "unclear": 0,
+          "excluded": 0
+        },
+        {
+          "prior_status": "FAIL",
+          "n": 189,
+          "tested_pose_pass": 0,
+          "reachable_fail": 189,
+          "unclear": 0,
+          "excluded": 0
+        },
+        {
+          "prior_status": "UNRESOLVED",
+          "n": 110,
+          "tested_pose_pass": 110,
+          "reachable_fail": 0,
+          "unclear": 0,
+          "excluded": 0
+        }
+      ],
+      "legacy_min_estimate": 0.15880945070118074,
+      "archived_pose_selection": "WS09 selected one witness per historical identity. A fixed-pose pass leaves universal status unchanged."
+    },
+    "cad": {
+      "python": "3.12.16",
+      "cadquery": "2.7.0",
+      "ocp": "7.8.1.1",
+      "checks": 249,
+      "pairs": 90,
+      "solids": 20,
+      "length_check_mm": 1e-06,
+      "overlap_check_mm3": 1e-06
+    }
+  },
+  "companion": {
+    "selection": "135 original payloads plus the original digest ledger, 136 members. The WS14 archive is shared. Two regenerated files are tested against the original ledger.",
+    "published_subset_sha256": "245557078a9747eba6477980b4bf4dba946e81bbf058c24c10f9caf6a567b4be",
+    "seed": 20261213,
+    "source_manifest": "PASS | 200 issued payload hashes; extra generated files: 0",
+    "source_inventory": 308,
+    "partition": {
+      "status": "PASS",
+      "alternatives": 5,
+      "max_bound_difference_mm": 0.0,
+      "guide_motion_mm": 0.19309978745722775,
+      "tiles": 12758,
+      "scope": "frozen WS13 partition code replay; not independent re-derivation or physical verification"
+    },
+    "numeric": {
+      "status": "PASS",
+      "revision": "02",
+      "samples": 1024,
+      "screening_samples": 10000,
+      "pose_cases": 16,
+      "drivers": 123,
+      "factor_count": 69,
+      "seed": 20261213,
+      "numpy": "2.3.5",
+      "scipy": "1.17.0",
+      "python": "3.12.16",
+      "input_array_sha256": "ebb8012d982285b9bcac258b632302b3a2ba35385a6f0ef62ac69d6526ce2891",
+      "max_stack_derivative_error": 6.824120362125541e-07,
+      "angular_grid": 128,
+      "cad": "OMITTED",
+      "elapsed_seconds": 16.25202208099995,
+      "classification": "synthetic point and conditional seated-pose evidence, no production or physical claim"
+    },
+    "CAD_separate": {
+      "status": "PASS",
+      "scope": "CAD regeneration and reimport; archive probe separately verified; native NX and 3DCS not executed"
+    },
+    "CAD_rebuild_and_probe": [
+      "WS13_Parametric_CAD_Generator.py",
+      "Round WS13_Round_Assembly.step 3bb2a362ff3e2300c3dd32d3c3e0a6f21c92db9b0e7053e9724cf2fedc747730",
+      "E WS13_E_Assembly.step 6e2da01ecb299da94a2cc7d886f6aeb6dd647f37345d5b46f5fe4ebfe9c4351a",
+      "",
+      "WS13_Geometry_Verification.py",
+      "PASS | Round and E AP242 | 26 nodes, 20 positioned solids, 90 pairs, 12 swept obstacles, 16 stations",
+      "PASS | 249 section and witness checks, 90 pair checks, 20 valid solids"
+    ]
+  },
+  "limits": {
+    "native_3DCS_runs": 0,
+    "physical_observations": 0,
+    "human_NX_confirmation": "OPEN",
+    "production_capability": "NOT ESTABLISHED",
+    "historical_unresolved": 110,
+    "host": "Linux only. No Windows project volume. No NX or 3DCS executable on PATH. Local Windows installations unknown.",
+    "interactive": "Executed embedded programs in a Node DOM adapter, including pixel tests. Browser layout and native operator actions are open.",
+    "archives": "Original WS07 through WS10 verifiers used the exact external packages described in archive/README.md. Their full historical runs require those packages."
+  },
+  "units": "mm, rad, mm² and mm³ unless otherwise specified. Micro-scale margins labelled µm."
+}
